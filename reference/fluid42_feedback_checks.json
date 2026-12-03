@@ -1,0 +1,94 @@
+{
+  "coarse": [
+    {
+      "dt": 0.04,
+      "initial_U": 0.06573122308268602,
+      "prediction_force_difference_over_dt2": 0.17064609964934552,
+      "measured_force_difference_over_dt2": 0.13252207795388318,
+      "frozen_force_difference_over_dt2": 0.1325572616494295,
+      "prediction_velocity_U_difference_over_dt3": 0.0568820332164485,
+      "measured_velocity_U_difference_over_dt3": 0.04639060042381126,
+      "finite_even_hard_even_force_diff": 0.0,
+      "ns_hard_odd_max_velocity_diff": 3.476216610979977e-18
+    },
+    {
+      "dt": 0.02,
+      "initial_U": 0.06573122308268602,
+      "prediction_force_difference_over_dt2": 0.17064609964934552,
+      "measured_force_difference_over_dt2": 0.14883771443910854,
+      "frozen_force_difference_over_dt2": 0.14881850050668588,
+      "prediction_velocity_U_difference_over_dt3": 0.0568820332164485,
+      "measured_velocity_U_difference_over_dt3": 0.051100419818612006,
+      "finite_even_hard_even_force_diff": 0.0,
+      "ns_hard_odd_max_velocity_diff": 0.0
+    },
+    {
+      "dt": 0.01,
+      "initial_U": 0.06573122308268602,
+      "prediction_force_difference_over_dt2": 0.17064609964934552,
+      "measured_force_difference_over_dt2": 0.1589034646711602,
+      "frozen_force_difference_over_dt2": 0.15888618057451065,
+      "prediction_velocity_U_difference_over_dt3": 0.0568820332164485,
+      "measured_velocity_U_difference_over_dt3": 0.05383880939122846,
+      "finite_even_hard_even_force_diff": 0.0,
+      "ns_hard_odd_max_velocity_diff": 3.469446951953614e-18
+    },
+    {
+      "dt": 0.005,
+      "initial_U": 0.06573122308268602,
+      "prediction_force_difference_over_dt2": 0.17064609964934552,
+      "measured_force_difference_over_dt2": 0.16454153680662761,
+      "frozen_force_difference_over_dt2": 0.16453151675805636,
+      "prediction_velocity_U_difference_over_dt3": 0.0568820332164485,
+      "measured_velocity_U_difference_over_dt3": 0.055319695555284286,
+      "finite_even_hard_even_force_diff": 0.0,
+      "ns_hard_odd_max_velocity_diff": 0.0
+    }
+  ],
+  "seed94": [
+    {
+      "dt": 0.04,
+      "initial_U": 0.024496948317961963,
+      "prediction_force_difference_over_dt2": 0.18944667451542402,
+      "measured_force_difference_over_dt2": 0.14700303852644087,
+      "frozen_force_difference_over_dt2": 0.14716147895532475,
+      "prediction_velocity_U_difference_over_dt3": 0.06314889150514134,
+      "measured_velocity_U_difference_over_dt3": 0.05146440387378481,
+      "finite_even_hard_even_force_diff": 0.0,
+      "ns_hard_odd_max_velocity_diff": 1.734723475976807e-18
+    },
+    {
+      "dt": 0.02,
+      "initial_U": 0.024496948317961963,
+      "prediction_force_difference_over_dt2": 0.18944667451542402,
+      "measured_force_difference_over_dt2": 0.16517025937238106,
+      "frozen_force_difference_over_dt2": 0.16521426557827498,
+      "prediction_velocity_U_difference_over_dt3": 0.06314889150514134,
+      "measured_velocity_U_difference_over_dt3": 0.05671194151418832,
+      "finite_even_hard_even_force_diff": 0.0,
+      "ns_hard_odd_max_velocity_diff": 3.469446951953614e-18
+    },
+    {
+      "dt": 0.01,
+      "initial_U": 0.024496948317961963,
+      "prediction_force_difference_over_dt2": 0.18944667451542402,
+      "measured_force_difference_over_dt2": 0.17637600523510943,
+      "frozen_force_difference_over_dt2": 0.17639113110789245,
+      "prediction_velocity_U_difference_over_dt3": 0.06314889150514134,
+      "measured_velocity_U_difference_over_dt3": 0.05976127428505482,
+      "finite_even_hard_even_force_diff": 0.0,
+      "ns_hard_odd_max_velocity_diff": 3.469446951953614e-18
+    },
+    {
+      "dt": 0.005,
+      "initial_U": 0.024496948317961963,
+      "prediction_force_difference_over_dt2": 0.18944667451542402,
+      "measured_force_difference_over_dt2": 0.18265195173256843,
+      "frozen_force_difference_over_dt2": 0.18265843032359147,
+      "prediction_velocity_U_difference_over_dt3": 0.06314889150514134,
+      "measured_velocity_U_difference_over_dt3": 0.0614098886082506,
+      "finite_even_hard_even_force_diff": 0.0,
+      "ns_hard_odd_max_velocity_diff": 1.734723475976807e-18
+    }
+  ]
+}

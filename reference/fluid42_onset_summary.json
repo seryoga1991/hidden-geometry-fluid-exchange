@@ -1,0 +1,302 @@
+{
+  "seed27": {
+    "size": 32,
+    "seed": 27,
+    "dt": 0.04,
+    "branches": {
+      "ns": {
+        "first_spanwise_crossing": 3.8955536992676363,
+        "first_crossplane_crossing": 3.742983846226325,
+        "initial_span": 0.0001793768682956827,
+        "additional_threshold_crossings": {
+          "0.05": 3.561802430852151,
+          "0.2": 4.234749501423553
+        },
+        "low_carrier_mode_share": {},
+        "eta_kmax_at_first_sample_after_crossing": 0.5948709819715937,
+        "tail_dissipation_at_first_sample_after_crossing": 6.473626618198176e-06,
+        "flux_8_to_12": 0.013626769913531055,
+        "max_late_tail_dissipation": 0.020263124103452376
+      },
+      "even": {
+        "first_spanwise_crossing": 3.8348274858547944,
+        "first_crossplane_crossing": 3.6961172475562,
+        "initial_span": 0.0001793768682956827,
+        "additional_threshold_crossings": {
+          "0.05": 3.515776801233837,
+          "0.2": 4.156235626499698
+        },
+        "low_carrier_mode_share": {
+          "0.2": {
+            "energy": 0.00091799114067015,
+            "lowest_eigenvalue_share": 1.0
+          },
+          "4.0": {
+            "energy": 0.05012882218671673,
+            "lowest_eigenvalue_share": 1.0
+          },
+          "12.0": {
+            "energy": 0.14338655749903814,
+            "lowest_eigenvalue_share": 1.0
+          }
+        },
+        "eta_kmax_at_first_sample_after_crossing": 0.5915075938836833,
+        "tail_dissipation_at_first_sample_after_crossing": 8.294774076580199e-05,
+        "flux_8_to_12": 0.026894580436395383,
+        "max_late_tail_dissipation": 0.03786475405203969
+      },
+      "odd": {
+        "first_spanwise_crossing": 3.876679162089374,
+        "first_crossplane_crossing": 3.7295399378959306,
+        "initial_span": 0.0001793768682956827,
+        "additional_threshold_crossings": {
+          "0.05": 3.5461207914584363,
+          "0.2": 4.21115213413241
+        },
+        "low_carrier_mode_share": {
+          "0.2": {
+            "energy": 0.0006789781181430329,
+            "lowest_eigenvalue_share": 0.9526465828129131
+          },
+          "4.0": {
+            "energy": 0.009627708618181633,
+            "lowest_eigenvalue_share": 0.9975701478182877
+          },
+          "12.0": {
+            "energy": 0.015595960297671229,
+            "lowest_eigenvalue_share": 0.9970710841121182
+          }
+        },
+        "eta_kmax_at_first_sample_after_crossing": 0.5941546946462544,
+        "tail_dissipation_at_first_sample_after_crossing": 2.601008253864681e-05,
+        "flux_8_to_12": 0.01786182488587709,
+        "max_late_tail_dissipation": 0.029184490250953384
+      }
+    }
+  },
+  "seed94": {
+    "size": 32,
+    "seed": 94,
+    "dt": 0.04,
+    "branches": {
+      "ns": {
+        "first_spanwise_crossing": 4.204198881861367,
+        "first_crossplane_crossing": 4.111628396894331,
+        "initial_span": 0.00017874170135907607,
+        "additional_threshold_crossings": {
+          "0.05": 3.867981094540733,
+          "0.2": 4.5425154108012835
+        },
+        "low_carrier_mode_share": {},
+        "eta_kmax_at_first_sample_after_crossing": 0.5948244520113986,
+        "tail_dissipation_at_first_sample_after_crossing": 9.073833283032784e-06,
+        "flux_8_to_12": 0.01985019067739039,
+        "max_late_tail_dissipation": 0.02380629670792346
+      },
+      "even": {
+        "first_spanwise_crossing": 4.179440070580664,
+        "first_crossplane_crossing": 4.082572334226694,
+        "initial_span": 0.00017874170135907607,
+        "additional_threshold_crossings": {
+          "0.05": 3.8603190110179573,
+          "0.2": 4.49906165781196
+        },
+        "low_carrier_mode_share": {
+          "0.2": {
+            "energy": 0.0009181509588589257,
+            "lowest_eigenvalue_share": 1.0
+          },
+          "4.2": {
+            "energy": 0.04741576957049494,
+            "lowest_eigenvalue_share": 1.0
+          },
+          "12.0": {
+            "energy": 0.14917593401034726,
+            "lowest_eigenvalue_share": 1.0
+          }
+        },
+        "eta_kmax_at_first_sample_after_crossing": 0.5910382014249209,
+        "tail_dissipation_at_first_sample_after_crossing": 4.499741937460252e-05,
+        "flux_8_to_12": 0.028016808459863977,
+        "max_late_tail_dissipation": 0.03647233627838655
+      },
+      "odd": {
+        "first_spanwise_crossing": 4.21399709077295,
+        "first_crossplane_crossing": 4.115285504317947,
+        "initial_span": 0.00017874170135907607,
+        "additional_threshold_crossings": {
+          "0.05": 3.8821382230283463,
+          "0.2": 4.548350737255886
+        },
+        "low_carrier_mode_share": {
+          "0.2": {
+            "energy": 0.0006790962310869659,
+            "lowest_eigenvalue_share": 0.9526466223986213
+          },
+          "4.4": {
+            "energy": 0.008945670575845936,
+            "lowest_eigenvalue_share": 0.9975695175966608
+          },
+          "12.0": {
+            "energy": 0.015232488384449525,
+            "lowest_eigenvalue_share": 0.997047621584907
+          }
+        },
+        "eta_kmax_at_first_sample_after_crossing": 0.5940121979406259,
+        "tail_dissipation_at_first_sample_after_crossing": 3.0168702383523894e-05,
+        "flux_8_to_12": 0.02034426231428208,
+        "max_late_tail_dissipation": 0.029405372124006252
+      }
+    }
+  },
+  "fine27": {
+    "size": 48,
+    "seed": 27,
+    "dt": 0.025,
+    "branches": {
+      "ns": {
+        "first_spanwise_crossing": 3.8588352144426525,
+        "first_crossplane_crossing": 3.6985953414661705,
+        "initial_span": 0.0001793768682956827,
+        "additional_threshold_crossings": {
+          "0.05": 3.5269094651624147,
+          "0.2": 4.19726105236359
+        },
+        "low_carrier_mode_share": {},
+        "eta_kmax_at_first_sample_after_crossing": 0.8924014375683244,
+        "tail_dissipation_at_first_sample_after_crossing": 3.835568833270322e-06,
+        "flux_8_to_12": null,
+        "max_late_tail_dissipation": null
+      },
+      "even": {
+        "first_spanwise_crossing": 3.796931179934702,
+        "first_crossplane_crossing": 3.6520422295164545,
+        "initial_span": 0.0001793768682956827,
+        "additional_threshold_crossings": {
+          "0.05": 3.4802725227163434,
+          "0.2": 4.117178973233774
+        },
+        "low_carrier_mode_share": {
+          "0.2": {
+            "energy": 0.0009179911429719513,
+            "lowest_eigenvalue_share": 1.0
+          },
+          "3.8": {
+            "energy": 0.05210861196439738,
+            "lowest_eigenvalue_share": 1.0
+          },
+          "8.0": {
+            "energy": 0.14764145184860203,
+            "lowest_eigenvalue_share": 1.0
+          }
+        },
+        "eta_kmax_at_first_sample_after_crossing": 0.8874943033392745,
+        "tail_dissipation_at_first_sample_after_crossing": 2.415580115207022e-05,
+        "flux_8_to_12": null,
+        "max_late_tail_dissipation": null
+      },
+      "odd": {
+        "first_spanwise_crossing": 3.83929372175651,
+        "first_crossplane_crossing": 3.684648816886364,
+        "initial_span": 0.0001793768682956827,
+        "additional_threshold_crossings": {
+          "0.05": 3.511171081051135,
+          "0.2": 4.173322894912992
+        },
+        "low_carrier_mode_share": {
+          "0.2": {
+            "energy": 0.0006789758061930944,
+            "lowest_eigenvalue_share": 0.9526502661961336
+          },
+          "4.0": {
+            "energy": 0.009643604593100775,
+            "lowest_eigenvalue_share": 0.9975594964567946
+          },
+          "8.0": {
+            "energy": 0.016688358971269694,
+            "lowest_eigenvalue_share": 0.9975693230396276
+          }
+        },
+        "eta_kmax_at_first_sample_after_crossing": 0.8913277175125748,
+        "tail_dissipation_at_first_sample_after_crossing": 1.6751654254184855e-05,
+        "flux_8_to_12": null,
+        "max_late_tail_dissipation": null
+      }
+    }
+  },
+  "fine94": {
+    "size": 48,
+    "seed": 94,
+    "dt": 0.025,
+    "branches": {
+      "ns": {
+        "first_spanwise_crossing": 4.165513200561981,
+        "first_crossplane_crossing": 4.06031063416525,
+        "initial_span": 0.00017874170135907607,
+        "additional_threshold_crossings": {
+          "0.05": 3.831989452342454,
+          "0.2": 4.502755904619584
+        },
+        "low_carrier_mode_share": {},
+        "eta_kmax_at_first_sample_after_crossing": 0.8920838686812944,
+        "tail_dissipation_at_first_sample_after_crossing": 3.3720538230657105e-06,
+        "flux_8_to_12": null,
+        "max_late_tail_dissipation": null
+      },
+      "even": {
+        "first_spanwise_crossing": 4.139237251471201,
+        "first_crossplane_crossing": 4.032184135855241,
+        "initial_span": 0.00017874170135907607,
+        "additional_threshold_crossings": {
+          "0.05": 3.823096687775804,
+          "0.2": 4.457206912355715
+        },
+        "low_carrier_mode_share": {
+          "0.2": {
+            "energy": 0.0009181509611610249,
+            "lowest_eigenvalue_share": 1.0
+          },
+          "4.2": {
+            "energy": 0.04745551403163777,
+            "lowest_eigenvalue_share": 1.0
+          },
+          "5.2": {
+            "energy": 0.048604660449738685,
+            "lowest_eigenvalue_share": 1.0
+          }
+        },
+        "eta_kmax_at_first_sample_after_crossing": 0.8865898431266581,
+        "tail_dissipation_at_first_sample_after_crossing": 3.470840270627823e-05,
+        "flux_8_to_12": null,
+        "max_late_tail_dissipation": null
+      },
+      "odd": {
+        "first_spanwise_crossing": 4.175045167350517,
+        "first_crossplane_crossing": 4.063850160318677,
+        "initial_span": 0.00017874170135907607,
+        "additional_threshold_crossings": {
+          "0.05": 3.845342296924889,
+          "0.2": 4.507838693283248
+        },
+        "low_carrier_mode_share": {
+          "0.2": {
+            "energy": 0.0006790939187479798,
+            "lowest_eigenvalue_share": 0.952650305762958
+          },
+          "4.2": {
+            "energy": 0.009246905781307617,
+            "lowest_eigenvalue_share": 0.9975956823730777
+          },
+          "5.2": {
+            "energy": 0.010145441580576176,
+            "lowest_eigenvalue_share": 0.9959520230145019
+          }
+        },
+        "eta_kmax_at_first_sample_after_crossing": 0.8909335501119526,
+        "tail_dissipation_at_first_sample_after_crossing": 9.672658493502622e-06,
+        "flux_8_to_12": null,
+        "max_late_tail_dissipation": null
+      }
+    }
+  }
+}

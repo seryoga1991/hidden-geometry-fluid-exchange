@@ -1,0 +1,158 @@
+[
+  {
+    "case": "turbulent",
+    "source": "https://www.openpipeflow.org/index.php?title=File:Re5300.Retau180.5D.tgz",
+    "Re_b": 5300.0,
+    "archive_time": 507.0225297012659,
+    "pipe_length_over_R": 9.99999253114992,
+    "control_exact": {
+      "wall_derivative_stencil": 9,
+      "darcy_wall": 0.012075471698113358,
+      "darcy_poiseuille_at_nominal_bulk": 0.012075471698113207,
+      "native_trapezoid": {
+        "bulk_over_Ub": 0.9996606615137049,
+        "bulk_acceleration_code_units": 5.760938871869298e-18,
+        "darcy_viscous": 0.01207137402582587,
+        "darcy_reynolds_stress": 0.0,
+        "darcy_storage_from_mean_equation": 1.6332362556198823e-16,
+        "darcy_storage_from_wall_balance": 4.097672287487614e-06,
+        "darcy_balance_residual": 4.09767228732429e-06
+      },
+      "spline_gauss": {
+        "bulk_over_Ub": 0.9999999999999999,
+        "bulk_acceleration_code_units": 3.777378427199016e-19,
+        "darcy_viscous": 0.012075471698113205,
+        "darcy_reynolds_stress": 0.0,
+        "darcy_storage_from_mean_equation": 1.5326090027264018e-16,
+        "darcy_storage_from_wall_balance": 1.5265566588595902e-16,
+        "darcy_balance_residual": -6.052343866811507e-19
+      }
+    },
+    "snapshot": [
+      {
+        "wall_derivative_stencil": 7,
+        "darcy_wall": 0.036425430424620334,
+        "darcy_poiseuille_at_nominal_bulk": 0.012075471698113207,
+        "native_trapezoid": {
+          "bulk_over_Ub": 0.9997427577035031,
+          "bulk_acceleration_code_units": -2.9463626276373588e-08,
+          "darcy_viscous": 0.012072365376042301,
+          "darcy_reynolds_stress": 0.02427644859831246,
+          "darcy_storage_from_mean_equation": 6.394465245590446e-05,
+          "darcy_storage_from_wall_balance": 7.661645026556946e-05,
+          "darcy_balance_residual": 1.2671797809665e-05
+        },
+        "spline_gauss": {
+          "bulk_over_Ub": 1.0000744182537369,
+          "bulk_acceleration_code_units": 3.2526065174565133e-19,
+          "darcy_viscous": 0.01207637033363003,
+          "darcy_reynolds_stress": 0.024284143750488537,
+          "darcy_storage_from_mean_equation": 6.491634050176604e-05,
+          "darcy_storage_from_wall_balance": 6.491634050176734e-05,
+          "darcy_balance_residual": 1.3010426069826053e-18
+        }
+      },
+      {
+        "wall_derivative_stencil": 9,
+        "darcy_wall": 0.03642543125963855,
+        "darcy_poiseuille_at_nominal_bulk": 0.012075471698113207,
+        "native_trapezoid": {
+          "bulk_over_Ub": 0.9997427577035031,
+          "bulk_acceleration_code_units": -3.033740587370898e-08,
+          "darcy_viscous": 0.012072365376042301,
+          "darcy_reynolds_stress": 0.02427644859831246,
+          "darcy_storage_from_mean_equation": 6.394827034585961e-05,
+          "darcy_storage_from_wall_balance": 7.661728528378375e-05,
+          "darcy_balance_residual": 1.2669014937924145e-05
+        },
+        "spline_gauss": {
+          "bulk_over_Ub": 1.0000744182537287,
+          "bulk_acceleration_code_units": 7.318364664277155e-19,
+          "darcy_viscous": 0.01207637033362993,
+          "darcy_reynolds_stress": 0.024284143750488537,
+          "darcy_storage_from_mean_equation": 6.491717552007835e-05,
+          "darcy_storage_from_wall_balance": 6.491717552007878e-05,
+          "darcy_balance_residual": 4.336808689942018e-19
+        }
+      }
+    ]
+  },
+  {
+    "case": "puff",
+    "source": "https://www.openpipeflow.org/index.php?title=File:Re1900a0.0625.tgz",
+    "Re_b": 1900.0,
+    "archive_time": 4027.566735126578,
+    "pipe_length_over_R": 100.53096491487338,
+    "control_exact": {
+      "wall_derivative_stencil": 9,
+      "darcy_wall": 0.03368421052631555,
+      "darcy_poiseuille_at_nominal_bulk": 0.03368421052631579,
+      "native_trapezoid": {
+        "bulk_over_Ub": 0.9996108349524258,
+        "bulk_acceleration_code_units": 4.891212351142545e-18,
+        "darcy_viscous": 0.03367110180892381,
+        "darcy_reynolds_stress": 0.0,
+        "darcy_storage_from_mean_equation": -2.331925399239154e-16,
+        "darcy_storage_from_wall_balance": 1.310871739174102e-05,
+        "darcy_balance_residual": 1.3108717391974214e-05
+      },
+      "spline_gauss": {
+        "bulk_over_Ub": 0.9999999999999998,
+        "bulk_acceleration_code_units": 6.458145361910031e-19,
+        "darcy_viscous": 0.03368421052631578,
+        "darcy_reynolds_stress": 0.0,
+        "darcy_storage_from_mean_equation": -2.380345440763682e-16,
+        "darcy_storage_from_wall_balance": -2.2898349882893854e-16,
+        "darcy_balance_residual": 9.051045247429653e-18
+      }
+    },
+    "snapshot": [
+      {
+        "wall_derivative_stencil": 7,
+        "darcy_wall": 0.037896894886617565,
+        "darcy_poiseuille_at_nominal_bulk": 0.03368421052631579,
+        "native_trapezoid": {
+          "bulk_over_Ub": 0.9996294746650138,
+          "bulk_acceleration_code_units": -5.081981963020299e-09,
+          "darcy_viscous": 0.03367172967292678,
+          "darcy_reynolds_stress": 0.0034594925615422517,
+          "darcy_storage_from_mean_equation": 0.0007509265552660123,
+          "darcy_storage_from_wall_balance": 0.0007656726521485316,
+          "darcy_balance_residual": 1.4746096882519311e-05
+        },
+        "spline_gauss": {
+          "bulk_over_Ub": 1.000016784361662,
+          "bulk_acceleration_code_units": -2.358139725155972e-18,
+          "darcy_viscous": 0.03368477589428756,
+          "darcy_reynolds_stress": 0.00346075948303537,
+          "darcy_storage_from_mean_equation": 0.0007513595092946306,
+          "darcy_storage_from_wall_balance": 0.0007513595092946339,
+          "darcy_balance_residual": 3.2526065174565133e-18
+        }
+      },
+      {
+        "wall_derivative_stencil": 9,
+        "darcy_wall": 0.03789689518226991,
+        "darcy_poiseuille_at_nominal_bulk": 0.03368421052631579,
+        "native_trapezoid": {
+          "bulk_over_Ub": 0.9996294746650138,
+          "bulk_acceleration_code_units": -4.865819836074289e-09,
+          "darcy_viscous": 0.03367172967292678,
+          "darcy_reynolds_stress": 0.0034594925615422517,
+          "darcy_storage_from_mean_equation": 0.00075092621353071,
+          "darcy_storage_from_wall_balance": 0.0007656729478008745,
+          "darcy_balance_residual": 1.474673427016447e-05
+        },
+        "spline_gauss": {
+          "bulk_over_Ub": 1.0000167843616605,
+          "bulk_acceleration_code_units": 2.5139937874507634e-18,
+          "darcy_viscous": 0.03368477589428751,
+          "darcy_reynolds_stress": 0.00346075948303537,
+          "darcy_storage_from_mean_equation": 0.0007513598049470284,
+          "darcy_storage_from_wall_balance": 0.0007513598049470253,
+          "darcy_balance_residual": -3.0357660829594124e-18
+        }
+      }
+    ]
+  }
+]

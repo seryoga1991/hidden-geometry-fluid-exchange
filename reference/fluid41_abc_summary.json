@@ -1,0 +1,1143 @@
+[
+  {
+    "case": "stable",
+    "grid": 32,
+    "reynolds": 8.0,
+    "seed": 23,
+    "dt": 0.0625,
+    "snapshots": 31,
+    "window": [
+      35.0,
+      65.0
+    ],
+    "departure_final": 0.0011237354292875253,
+    "minimum_kmax_eta": 2.6864326523432247,
+    "maximum_edge_dissipation_fraction": 3.825415757874991e-13,
+    "maximum_advective_cancellation_error": 6.071532165918825e-18,
+    "maximum_divergence_rms": 2.1364822385136624e-16,
+    "energy_budget_residual_per_time": 3.1271572657753933e-11,
+    "energy_std": 0.00010769218493041591,
+    "winding_ranks_fraction": {
+      "0.1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "0.2": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "0.3": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "mean_topology_components": {
+      "0.1": 1.0,
+      "0.2": 1.0,
+      "0.3": 1.0
+    },
+    "mean_topology_coverage": {
+      "0.1": 0.10009765625,
+      "0.2": 0.2001953125,
+      "0.3": 0.300048828125
+    },
+    "mean_energy": 1.4998720251879714,
+    "mean_input": 0.37498088331427504,
+    "mean_loss": 0.3749681645622381,
+    "mean_relative_eulerian_activity": 0.00022747196280380836,
+    "mean_vertical_velocity_energy_fraction": 0.3343763921303573,
+    "mean_z_dependent_energy_fraction": 0.3315058039843789,
+    "mean_non_axis_energy_fraction": 2.402011403093635e-07,
+    "mean_relative_helicity": 0.9999996298405008,
+    "mean_gaussian_flux": [
+      2.836194974057185e-08,
+      5.306543097423433e-08,
+      7.387873351986079e-08
+    ],
+    "mean_shell_flux": [
+      1.990641476029823e-07,
+      5.074883616793241e-08,
+      1.0438185802681594e-08,
+      4.6208215473372715e-09,
+      9.814405334992496e-10,
+      1.8125569656072635e-10,
+      9.043005543907676e-12,
+      1.2480577852351447e-13,
+      2.3723744558008223e-15
+    ],
+    "mean_shell_high_budget_dissipation": [
+      2.48412691389903e-07,
+      5.5377366532656634e-08,
+      1.0833580544496973e-08,
+      4.747826673671862e-09,
+      9.98830571958791e-10,
+      1.8350158301297027e-10,
+      9.114584549649468e-12,
+      1.254363644069036e-13,
+      2.3779902029400915e-15
+    ],
+    "mean_edge_dissipation_fraction": 9.488064632937554e-14,
+    "block_energy_means": [
+      1.4997356271572542,
+      1.499902984194931,
+      1.4999678788459327
+    ],
+    "block_flux_means_at_k3": [
+      2.4479350974738063e-08,
+      6.2338609138904835e-09,
+      1.4956037269858191e-09
+    ],
+    "samples_positive_shell_flux": [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+    ],
+    "peak_positive_flux_after_t100_at_k3": null,
+    "minimum_consecutive_block_length": 10,
+    "rank3_conditional_flux_at_k3": [
+      [
+        {
+          "rank_three": false,
+          "count": 0,
+          "mean_flux": null
+        },
+        {
+          "rank_three": true,
+          "count": 31,
+          "mean_flux": 1.0438185802681596e-08
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 0,
+          "mean_flux": null
+        },
+        {
+          "rank_three": true,
+          "count": 10,
+          "mean_flux": 2.4479350974738063e-08
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 0,
+          "mean_flux": null
+        },
+        {
+          "rank_three": true,
+          "count": 10,
+          "mean_flux": 6.2338609138904835e-09
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 0,
+          "mean_flux": null
+        },
+        {
+          "rank_three": true,
+          "count": 11,
+          "mean_flux": 1.4956037269858191e-09
+        }
+      ]
+    ],
+    "block_growth_means": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "case": "exact",
+    "grid": 32,
+    "reynolds": 35.0,
+    "seed": 23,
+    "dt": 0.0625,
+    "snapshots": 46,
+    "window": [
+      0.0,
+      45.0
+    ],
+    "departure_final": 0.0,
+    "minimum_kmax_eta": 1.2843567252460062,
+    "maximum_edge_dissipation_fraction": 0.0,
+    "maximum_advective_cancellation_error": 0.0,
+    "maximum_divergence_rms": 0.0,
+    "energy_budget_residual_per_time": 0.0,
+    "energy_std": 0.0,
+    "winding_ranks_fraction": {
+      "0.1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "0.2": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "0.3": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "mean_topology_components": {
+      "0.1": 1.0,
+      "0.2": 1.0,
+      "0.3": 1.0
+    },
+    "mean_topology_coverage": {
+      "0.1": 0.1044921875,
+      "0.2": 0.2080078125,
+      "0.3": 0.3017578125
+    },
+    "mean_energy": 1.5,
+    "mean_input": 0.08571428571428574,
+    "mean_loss": 0.08571428571428574,
+    "mean_relative_eulerian_activity": 0.0,
+    "mean_vertical_velocity_energy_fraction": 0.33333333333333337,
+    "mean_z_dependent_energy_fraction": 0.33333333333333337,
+    "mean_non_axis_energy_fraction": 0.0,
+    "mean_relative_helicity": 1.0,
+    "mean_gaussian_flux": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_shell_flux": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_shell_high_budget_dissipation": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_edge_dissipation_fraction": 0.0,
+    "block_energy_means": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "block_flux_means_at_k3": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "samples_positive_shell_flux": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_positive_flux_after_t100_at_k3": null,
+    "minimum_consecutive_block_length": 15,
+    "rank3_conditional_flux_at_k3": [
+      [
+        {
+          "rank_three": false,
+          "count": 0,
+          "mean_flux": null
+        },
+        {
+          "rank_three": true,
+          "count": 46,
+          "mean_flux": 0.0
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 0,
+          "mean_flux": null
+        },
+        {
+          "rank_three": true,
+          "count": 15,
+          "mean_flux": 0.0
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 0,
+          "mean_flux": null
+        },
+        {
+          "rank_three": true,
+          "count": 15,
+          "mean_flux": 0.0
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 0,
+          "mean_flux": null
+        },
+        {
+          "rank_three": true,
+          "count": 16,
+          "mean_flux": 0.0
+        }
+      ]
+    ],
+    "block_growth_means": [
+      0.11935015167554451,
+      0.15902574713833997,
+      0.17783042726116255
+    ]
+  },
+  {
+    "case": "pilot",
+    "grid": 32,
+    "reynolds": 35.0,
+    "seed": 23,
+    "dt": 0.05555555555555555,
+    "snapshots": 51,
+    "window": [
+      45.0,
+      95.0
+    ],
+    "departure_final": 0.42214228859180336,
+    "minimum_kmax_eta": 1.5681134766845979,
+    "maximum_edge_dissipation_fraction": 0.000862590726293758,
+    "maximum_advective_cancellation_error": 7.28583859910259e-17,
+    "maximum_divergence_rms": 6.810080210477515e-16,
+    "energy_budget_residual_per_time": 2.429599725850551e-09,
+    "energy_std": 0.106785158566612,
+    "winding_ranks_fraction": {
+      "0.1": [
+        0.9411764705882353,
+        0.0392156862745098,
+        0.0196078431372549,
+        0.0
+      ],
+      "0.2": [
+        0.17647058823529413,
+        0.3333333333333333,
+        0.35294117647058826,
+        0.13725490196078433
+      ],
+      "0.3": [
+        0.0,
+        0.0392156862745098,
+        0.19607843137254902,
+        0.7647058823529411
+      ]
+    },
+    "mean_topology_components": {
+      "0.1": 3.176470588235294,
+      "0.2": 1.3529411764705883,
+      "0.3": 1.0980392156862746
+    },
+    "mean_topology_coverage": {
+      "0.1": 0.10009765625,
+      "0.2": 0.2001953125,
+      "0.3": 0.300048828125
+    },
+    "mean_energy": 0.4341470109174681,
+    "mean_input": 0.03824316572203536,
+    "mean_loss": 0.029937714056625524,
+    "mean_relative_eulerian_activity": 0.0545277933639655,
+    "mean_vertical_velocity_energy_fraction": 0.4131283320963638,
+    "mean_z_dependent_energy_fraction": 0.19531326216733497,
+    "mean_non_axis_energy_fraction": 0.0677494310112037,
+    "mean_relative_helicity": 0.8917291755608049,
+    "mean_gaussian_flux": [
+      0.0019002902798106807,
+      0.002874997773770245,
+      0.003073325629498896
+    ],
+    "mean_shell_flux": [
+      0.006061060587906535,
+      0.004187242801375957,
+      0.0020724315504314157,
+      0.0010385155576927909,
+      0.0004270456951538594,
+      0.00016007306668373722,
+      2.5802779088414213e-05,
+      3.4859706644450663e-06,
+      3.321031547260281e-07
+    ],
+    "mean_shell_high_budget_dissipation": [
+      0.006666673527709485,
+      0.004385293299554529,
+      0.0021089620077437247,
+      0.0010482238064515505,
+      0.00042926916270643245,
+      0.00016044796530698566,
+      2.580345888054153e-05,
+      3.4816445619424135e-06,
+      3.313568939692445e-07
+    ],
+    "mean_edge_dissipation_fraction": 0.00032461389157550447,
+    "block_energy_means": [
+      0.30483761034496804,
+      0.4605601449361487,
+      0.5370432774712878
+    ],
+    "block_flux_means_at_k3": [
+      0.0021852047267575357,
+      0.003017588071504217,
+      0.0010145018530324957
+    ],
+    "samples_positive_shell_flux": [
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "peak_positive_flux_after_t100_at_k3": null,
+    "minimum_consecutive_block_length": 17,
+    "rank3_conditional_flux_at_k3": [
+      [
+        {
+          "rank_three": false,
+          "count": 44,
+          "mean_flux": 0.002146909636972953
+        },
+        {
+          "rank_three": true,
+          "count": 7,
+          "mean_flux": 0.0016042835778846104
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 16,
+          "mean_flux": 0.002153734509530372
+        },
+        {
+          "rank_three": true,
+          "count": 1,
+          "mean_flux": 0.002688728202392151
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 15,
+          "mean_flux": 0.0030757972966749896
+        },
+        {
+          "rank_three": true,
+          "count": 2,
+          "mean_flux": 0.0025810188827234196
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 13,
+          "mean_flux": 0.0010667163403230112
+        },
+        {
+          "rank_three": true,
+          "count": 4,
+          "mean_flux": 0.0008448047693383206
+        }
+      ]
+    ],
+    "block_growth_means": [
+      0.08240824071770475,
+      0.11709119208055963,
+      -0.013579276278689996
+    ]
+  },
+  {
+    "case": "fine",
+    "grid": 48,
+    "reynolds": 35.0,
+    "seed": 23,
+    "dt": 0.04,
+    "snapshots": 51,
+    "window": [
+      45.0,
+      95.0
+    ],
+    "departure_final": 0.46363469789849276,
+    "minimum_kmax_eta": 2.366646725117647,
+    "maximum_edge_dissipation_fraction": 1.2526164201439638e-05,
+    "maximum_advective_cancellation_error": 4.5102810375396984e-17,
+    "maximum_divergence_rms": 6.7690234161714315e-16,
+    "energy_budget_residual_per_time": 1.0017966367570352e-09,
+    "energy_std": 0.10596493859388051,
+    "winding_ranks_fraction": {
+      "0.1": [
+        0.9607843137254902,
+        0.0392156862745098,
+        0.0,
+        0.0
+      ],
+      "0.2": [
+        0.11764705882352941,
+        0.35294117647058826,
+        0.39215686274509803,
+        0.13725490196078433
+      ],
+      "0.3": [
+        0.0,
+        0.0392156862745098,
+        0.13725490196078433,
+        0.8235294117647058
+      ]
+    },
+    "mean_topology_components": {
+      "0.1": 3.3137254901960786,
+      "0.2": 1.411764705882353,
+      "0.3": 1.1176470588235294
+    },
+    "mean_topology_coverage": {
+      "0.1": 0.10009765625,
+      "0.2": 0.2001953125,
+      "0.3": 0.300048828125
+    },
+    "mean_energy": 0.441835298718553,
+    "mean_input": 0.03842160443605433,
+    "mean_loss": 0.030619820897738948,
+    "mean_relative_eulerian_activity": 0.05795587545056547,
+    "mean_vertical_velocity_energy_fraction": 0.4084046921588529,
+    "mean_z_dependent_energy_fraction": 0.19430265596358381,
+    "mean_non_axis_energy_fraction": 0.06726320129596802,
+    "mean_relative_helicity": 0.8896297812965042,
+    "mean_gaussian_flux": [
+      0.0020184670475440146,
+      0.0030466125325018076,
+      0.003257388895137722
+    ],
+    "mean_shell_flux": [
+      0.006456105582522238,
+      0.004398908364113821,
+      0.0021922322431856176,
+      0.0011017069265395064,
+      0.00046324981336682614,
+      0.00017947280065007962,
+      3.0004862761909633e-05,
+      4.087655478178015e-06,
+      5.586228438296835e-07
+    ],
+    "mean_shell_high_budget_dissipation": [
+      0.006966076965197213,
+      0.004597267796623786,
+      0.002226297709667204,
+      0.001110546548661031,
+      0.0004650052673159052,
+      0.00017969678494056648,
+      2.9982057715152815e-05,
+      4.080011554022465e-06,
+      5.577963709743714e-07
+    ],
+    "mean_edge_dissipation_fraction": 3.13410514408371e-06,
+    "block_energy_means": [
+      0.30778412076963263,
+      0.4820437643069097,
+      0.5356780110791166
+    ],
+    "block_flux_means_at_k3": [
+      0.002114401789821054,
+      0.002811349974027165,
+      0.0016509449657086343
+    ],
+    "samples_positive_shell_flux": [
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "peak_positive_flux_after_t100_at_k3": null,
+    "minimum_consecutive_block_length": 17,
+    "rank3_conditional_flux_at_k3": [
+      [
+        {
+          "rank_three": false,
+          "count": 44,
+          "mean_flux": 0.002197301411337997
+        },
+        {
+          "rank_three": true,
+          "count": 7,
+          "mean_flux": 0.0021603689005135172
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 15,
+          "mean_flux": 0.0020575576117025643
+        },
+        {
+          "rank_three": true,
+          "count": 2,
+          "mean_flux": 0.002540733125709728
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 15,
+          "mean_flux": 0.002871432866693322
+        },
+        {
+          "rank_three": true,
+          "count": 2,
+          "mean_flux": 0.002360728279030986
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 14,
+          "mean_flux": 0.0016247432087809707
+        },
+        {
+          "rank_three": true,
+          "count": 3,
+          "mean_flux": 0.0017732198313710641
+        }
+      ]
+    ],
+    "block_growth_means": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "case": "other",
+    "grid": 32,
+    "reynolds": 35.0,
+    "seed": 94,
+    "dt": 0.0625,
+    "snapshots": 51,
+    "window": [
+      45.0,
+      95.0
+    ],
+    "departure_final": 0.6969871217093404,
+    "minimum_kmax_eta": 1.6333934460294954,
+    "maximum_edge_dissipation_fraction": 0.0007194701871775752,
+    "maximum_advective_cancellation_error": 7.632783294297951e-17,
+    "maximum_divergence_rms": 6.460567831286936e-16,
+    "energy_budget_residual_per_time": 2.811186359252815e-09,
+    "energy_std": 0.042668577895129726,
+    "winding_ranks_fraction": {
+      "0.1": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "0.2": [
+        0.6274509803921569,
+        0.3333333333333333,
+        0.0392156862745098,
+        0.0
+      ],
+      "0.3": [
+        0.0196078431372549,
+        0.19607843137254902,
+        0.3137254901960784,
+        0.47058823529411764
+      ]
+    },
+    "mean_topology_components": {
+      "0.1": 5.745098039215686,
+      "0.2": 3.156862745098039,
+      "0.3": 1.6470588235294117
+    },
+    "mean_topology_coverage": {
+      "0.1": 0.10009765625,
+      "0.2": 0.2001953125,
+      "0.3": 0.300048828125
+    },
+    "mean_energy": 0.23725003804045278,
+    "mean_input": 0.025787907465292078,
+    "mean_loss": 0.025041061980927,
+    "mean_relative_eulerian_activity": 0.04704398453605027,
+    "mean_vertical_velocity_energy_fraction": 0.3007463198966545,
+    "mean_z_dependent_energy_fraction": 0.47673178612533923,
+    "mean_non_axis_energy_fraction": 0.26319184559648184,
+    "mean_relative_helicity": 0.6848686995139034,
+    "mean_gaussian_flux": [
+      0.004007218674377916,
+      0.006380431645583918,
+      0.007147875499273079
+    ],
+    "mean_shell_flux": [
+      0.014396600271913466,
+      0.00957849241486909,
+      0.0035663001709850066,
+      0.0015911870121782224,
+      0.0006150639934159627,
+      0.00022477383835053282,
+      3.922660965937099e-05,
+      6.015623388187052e-06,
+      7.814685852590246e-07
+    ],
+    "mean_shell_high_budget_dissipation": [
+      0.015011212620669042,
+      0.009845764647061874,
+      0.0036070240553337084,
+      0.0015982531301117063,
+      0.0006170691870269227,
+      0.000225445613387213,
+      3.935627448010012e-05,
+      6.03255279234654e-06,
+      7.83582590459712e-07
+    ],
+    "mean_edge_dissipation_fraction": 0.00043914715138038043,
+    "block_energy_means": [
+      0.2597189545466562,
+      0.19167607410745394,
+      0.26035508546724817
+    ],
+    "block_flux_means_at_k3": [
+      0.005341813995633953,
+      0.003383621932891018,
+      0.0019734645844300468
+    ],
+    "samples_positive_shell_flux": [
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "peak_positive_flux_after_t100_at_k3": null,
+    "minimum_consecutive_block_length": 17,
+    "rank3_conditional_flux_at_k3": [
+      [
+        {
+          "rank_three": false,
+          "count": 51,
+          "mean_flux": 0.0035663001709850053
+        },
+        {
+          "rank_three": true,
+          "count": 0,
+          "mean_flux": null
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 17,
+          "mean_flux": 0.005341813995633953
+        },
+        {
+          "rank_three": true,
+          "count": 0,
+          "mean_flux": null
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 17,
+          "mean_flux": 0.003383621932891018
+        },
+        {
+          "rank_three": true,
+          "count": 0,
+          "mean_flux": null
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 17,
+          "mean_flux": 0.0019734645844300468
+        },
+        {
+          "rank_three": true,
+          "count": 0,
+          "mean_flux": null
+        }
+      ]
+    ],
+    "block_growth_means": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "case": "strong",
+    "grid": 32,
+    "reynolds": 50.0,
+    "seed": 94,
+    "dt": 0.05,
+    "snapshots": 51,
+    "window": [
+      45.0,
+      95.0
+    ],
+    "departure_final": 0.5761658354343161,
+    "minimum_kmax_eta": 1.4011684301110598,
+    "maximum_edge_dissipation_fraction": 0.0027822156661999743,
+    "maximum_advective_cancellation_error": 1.1102230246251565e-16,
+    "maximum_divergence_rms": 9.787579266028407e-16,
+    "energy_budget_residual_per_time": 1.815016448247775e-09,
+    "energy_std": 0.06117635914732388,
+    "winding_ranks_fraction": {
+      "0.1": [
+        0.9215686274509803,
+        0.0784313725490196,
+        0.0,
+        0.0
+      ],
+      "0.2": [
+        0.23529411764705882,
+        0.4117647058823529,
+        0.27450980392156865,
+        0.0784313725490196
+      ],
+      "0.3": [
+        0.0,
+        0.0392156862745098,
+        0.2549019607843137,
+        0.7058823529411765
+      ]
+    },
+    "mean_topology_components": {
+      "0.1": 3.7450980392156863,
+      "0.2": 1.6274509803921569,
+      "0.3": 1.1568627450980393
+    },
+    "mean_topology_coverage": {
+      "0.1": 0.10009765625,
+      "0.2": 0.2001953125,
+      "0.3": 0.300048828125
+    },
+    "mean_energy": 0.3054171009908424,
+    "mean_input": 0.020999399662974778,
+    "mean_loss": 0.015961647495243175,
+    "mean_relative_eulerian_activity": 0.04799482267560482,
+    "mean_vertical_velocity_energy_fraction": 0.11033115330705154,
+    "mean_z_dependent_energy_fraction": 0.7738479583176703,
+    "mean_non_axis_energy_fraction": 0.09388387241062712,
+    "mean_relative_helicity": 0.8619037223125869,
+    "mean_gaussian_flux": [
+      0.0015160501170741658,
+      0.002259023581965834,
+      0.0024281537925565505
+    ],
+    "mean_shell_flux": [
+      0.005015018786251773,
+      0.003120100710582018,
+      0.0016582774952459735,
+      0.0008836078602696134,
+      0.00041479485636300857,
+      0.00017650016694813021,
+      3.731647519333786e-05,
+      6.897386930396889e-06,
+      8.526775621693569e-07
+    ],
+    "mean_shell_high_budget_dissipation": [
+      0.004886073546619437,
+      0.003102953006201146,
+      0.0016594744470194121,
+      0.0008811897319473362,
+      0.00041295441557401996,
+      0.0001756424135354076,
+      3.709600869213167e-05,
+      6.85938848407499e-06,
+      8.459803128014368e-07
+    ],
+    "mean_edge_dissipation_fraction": 0.0011046747124372296,
+    "block_energy_means": [
+      0.2379760309196472,
+      0.30621878375951583,
+      0.3720564882933641
+    ],
+    "block_flux_means_at_k3": [
+      0.0016438702283001398,
+      0.0019876580076702644,
+      0.001343304249767516
+    ],
+    "samples_positive_shell_flux": [
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "peak_positive_flux_after_t100_at_k3": null,
+    "minimum_consecutive_block_length": 17,
+    "rank3_conditional_flux_at_k3": [
+      [
+        {
+          "rank_three": false,
+          "count": 47,
+          "mean_flux": 0.001683867921424587
+        },
+        {
+          "rank_three": true,
+          "count": 4,
+          "mean_flux": 0.0013575899876472615
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 17,
+          "mean_flux": 0.0016438702283001398
+        },
+        {
+          "rank_three": true,
+          "count": 0,
+          "mean_flux": null
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 15,
+          "mean_flux": 0.0020784172396737873
+        },
+        {
+          "rank_three": true,
+          "count": 2,
+          "mean_flux": 0.0013069637676438452
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 15,
+          "mean_flux": 0.0013346493220497608
+        },
+        {
+          "rank_three": true,
+          "count": 2,
+          "mean_flux": 0.001408216207650678
+        }
+      ]
+    ],
+    "block_growth_means": [
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "case": "long",
+    "grid": 32,
+    "reynolds": 35.0,
+    "seed": 94,
+    "dt": 0.0625,
+    "snapshots": 111,
+    "window": [
+      110.0,
+      220.0
+    ],
+    "departure_final": 0.5651653396172063,
+    "minimum_kmax_eta": 1.3980707272971251,
+    "maximum_edge_dissipation_fraction": 0.0032852152840310567,
+    "maximum_advective_cancellation_error": 7.632783294297951e-17,
+    "maximum_divergence_rms": 6.460567831286936e-16,
+    "energy_budget_residual_per_time": 7.762876422487156e-09,
+    "energy_std": 0.10488417771939199,
+    "winding_ranks_fraction": {
+      "0.1": [
+        0.7657657657657657,
+        0.2072072072072072,
+        0.02702702702702703,
+        0.0
+      ],
+      "0.2": [
+        0.13513513513513514,
+        0.2702702702702703,
+        0.2702702702702703,
+        0.32432432432432434
+      ],
+      "0.3": [
+        0.0,
+        0.07207207207207207,
+        0.13513513513513514,
+        0.7927927927927928
+      ]
+    },
+    "mean_topology_components": {
+      "0.1": 2.918918918918919,
+      "0.2": 1.5585585585585586,
+      "0.3": 1.1261261261261262
+    },
+    "mean_topology_coverage": {
+      "0.1": 0.10009765625,
+      "0.2": 0.2001953125,
+      "0.3": 0.300048828125
+    },
+    "mean_energy": 0.5533749451452644,
+    "mean_input": 0.04142353953100089,
+    "mean_loss": 0.03854568051608538,
+    "mean_relative_eulerian_activity": 0.07541949557223558,
+    "mean_vertical_velocity_energy_fraction": 0.3211771728735491,
+    "mean_z_dependent_energy_fraction": 0.3776523976176619,
+    "mean_non_axis_energy_fraction": 0.06621921856373651,
+    "mean_relative_helicity": 0.9040245881003506,
+    "mean_gaussian_flux": [
+      0.0027335305449332943,
+      0.004127028668277948,
+      0.004485282313231165
+    ],
+    "mean_shell_flux": [
+      0.00933528551673182,
+      0.0057444818015660705,
+      0.002928019941534958,
+      0.0015063984916800983,
+      0.0006837352718657094,
+      0.00029303702791551555,
+      6.0606692599078575e-05,
+      1.0692905778911416e-05,
+      1.2938893225165713e-06
+    ],
+    "mean_shell_high_budget_dissipation": [
+      0.009085855161758784,
+      0.005727641160140392,
+      0.00291644824231182,
+      0.001501443403583743,
+      0.0006822498315110305,
+      0.0002924838738718783,
+      6.054692134834952e-05,
+      1.0684073590099598e-05,
+      1.2924496542920786e-06
+    ],
+    "mean_edge_dissipation_fraction": 0.0006061826228843944,
+    "block_energy_means": [
+      0.5568729063724049,
+      0.5729664044742646,
+      0.530285524589124
+    ],
+    "block_flux_means_at_k3": [
+      0.0014242390432805357,
+      0.005546014508988958,
+      0.0018138062723353787
+    ],
+    "samples_positive_shell_flux": [
+      110,
+      111,
+      111,
+      111,
+      111,
+      111,
+      111,
+      111,
+      111
+    ],
+    "peak_positive_flux_after_t100_at_k3": 0.011225518941125584,
+    "minimum_consecutive_block_length": 37,
+    "rank3_conditional_flux_at_k3": [
+      [
+        {
+          "rank_three": false,
+          "count": 75,
+          "mean_flux": 0.003438909177452443
+        },
+        {
+          "rank_three": true,
+          "count": 36,
+          "mean_flux": 0.001863667366706863
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 23,
+          "mean_flux": 0.0015264895096486076
+        },
+        {
+          "rank_three": true,
+          "count": 14,
+          "mean_flux": 0.0012562561342472755
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 27,
+          "mean_flux": 0.006193727538068025
+        },
+        {
+          "rank_three": true,
+          "count": 10,
+          "mean_flux": 0.003797189330475475
+        }
+      ],
+      [
+        {
+          "rank_three": false,
+          "count": 25,
+          "mean_flux": 0.002223131442367142
+        },
+        {
+          "rank_three": true,
+          "count": 12,
+          "mean_flux": 0.0009610455014358706
+        }
+      ]
+    ],
+    "block_growth_means": [
+      0.06680631928897951,
+      0.07574233879517256,
+      0.0471760887367415
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the manuscript."
+type: software
+title: "The Hidden Geometry of Fluid Exchange — Reproduction code"
+authors:
+  - family-names: Trenkenschu
+    given-names: Sergej
+version: 0.1.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/seryoga1991/hidden-geometry-fluid-exchange"
+preferred-citation:
+  type: report
+  title: "The Hidden Geometry of Fluid Exchange"
+  authors:
+    - family-names: Trenkenschu
+      given-names: Sergej
+  year: 2026
+  url: "https://github.com/seryoga1991/hidden-geometry-fluid-exchange/blob/main/docs/paper.pdf"

@@ -1,0 +1,80 @@
+{
+  "case": "coarse",
+  "checkpoint": {
+    "time": 50.0,
+    "energy": 0.42672914814263363,
+    "input": 0.27131502221158976,
+    "dissipation": 0.2729094772936957,
+    "stretching": 2.6805441988292924,
+    "spanwise_mode_energy": 0.4131843308999431,
+    "spanwise_velocity_energy": 0.09504586774475872,
+    "direction_ratio": 0.1509201403566288,
+    "departure": 0.9159708615849862,
+    "kinetic_flux": [
+      0.13985264131142716,
+      0.08166210847627645,
+      0.04375832702948895,
+      0.018640505172050556,
+      0.007417409077562262,
+      0.00305346439169114
+    ],
+    "gaussian_flux": -0.00027631736363999994,
+    "circulation_source_rms": 0.12233190925684437,
+    "advective_cancellation": 6.938893903907228e-17,
+    "tail_dissipation_fraction": 0.0031948646608929068,
+    "eta_kmax": 1.3047929790717114,
+    "divergence_linf": 1.389512421408389e-16,
+    "activity": 0.502645377009067,
+    "energy_budget_error": -2.4543427162626585e-05
+  },
+  "results": [
+    {
+      "step": 0.02,
+      "background_circulation_rate": -0.08258778388462054,
+      "predicted_jump": -0.07600749005076682,
+      "one_step_difference_over_step": -0.07572587380063968,
+      "relative_error": 0.0037051118243615583,
+      "gate_loss": 0.375,
+      "branch_balance_errors": [
+        2.7407146671044305e-08,
+        1.4264076240167443e-08
+      ]
+    },
+    {
+      "step": 0.01,
+      "background_circulation_rate": -0.08258778388462054,
+      "predicted_jump": -0.07600749005076682,
+      "one_step_difference_over_step": -0.07586887841084504,
+      "relative_error": 0.001823657639914142,
+      "gate_loss": 0.375,
+      "branch_balance_errors": [
+        3.455889857063957e-09,
+        1.8000397514194037e-09
+      ]
+    },
+    {
+      "step": 0.005,
+      "background_circulation_rate": -0.08258778388462054,
+      "predicted_jump": -0.07600749005076682,
+      "one_step_difference_over_step": -0.0759387409879027,
+      "relative_error": 0.0009045037905896478,
+      "gate_loss": 0.375,
+      "branch_balance_errors": [
+        4.333554985686802e-10,
+        2.2556393003380618e-10
+      ]
+    },
+    {
+      "step": 0.0025,
+      "background_circulation_rate": -0.08258778388462054,
+      "predicted_jump": -0.07600749005076682,
+      "one_step_difference_over_step": -0.07597325566608559,
+      "relative_error": 0.00045040804081755145,
+      "gate_loss": 0.375,
+      "branch_balance_errors": [
+        5.42413335079294e-11,
+        2.8216801811414643e-11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "The Hidden Geometry of Fluid Exchange",
+  "description": "<p>A regional lift tested in three-dimensional flows and circular pipes.</p><p>A region-first lift separates measured volume and history averages from the comparisons carried by overlaps. Signed loop matching constrains coherent exchange. Matched three-dimensional flow simulations and public circular-pipe data test how that constraint relates to force, work and kinetic-energy transfer.</p><p>Includes the CC BY 4.0 working manuscript and its MIT-licensed original reproduction code. Third-party data retain their cited terms.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Trenkenschu, Sergej"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "non-Hausdorff topology",
+    "fluid dynamics",
+    "turbulence",
+    "circular pipe",
+    "energy transfer",
+    "signed gluing"
+  ]
+}

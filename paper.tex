@@ -1,0 +1,626 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,margin=21mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs,graphicx,xcolor,caption,fancyhdr,microtype}
+\usepackage{tikz,pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\usepackage[unicode,colorlinks=true,linkcolor=paperblue,citecolor=paperblue,urlcolor=paperblue]{hyperref}
+\definecolor{paperblue}{HTML}{183750}
+\definecolor{papermuted}{HTML}{475B69}
+\definecolor{paperorange}{HTML}{BD5430}
+\definecolor{papergreen}{HTML}{2C8075}
+\graphicspath{{../../figures/}{figures/}}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{14pt}
+\setcounter{secnumdepth}{2}
+\captionsetup{font=small,labelfont={bf,color=paperblue},margin=1em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{papermuted}The Hidden Geometry of Fluid Exchange}
+\fancyhead[R]{\small\color{papermuted}Working manuscript}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\hypersetup{pdftitle={The Hidden Geometry of Fluid Exchange},
+  pdfauthor={Sergej Trenkenschu},
+  pdfsubject={Non-Hausdorff regional lifts, signed comparisons, and steady and turbulent fluid benchmarks}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{papermuted} WORKING MANUSCRIPT \enspace / \enspace DECEMBER 2026\par}
+\vspace{8pt}
+{\LARGE\bfseries\color{paperblue} The Hidden Geometry of Fluid Exchange\par}
+\vspace{5pt}
+{\large Sergej Trenkenschu\par}
+\vspace{4pt}
+{\normalsize A regional lift tested in three-dimensional flows and circular pipes\par}
+\end{center}
+\vspace{4pt}
+\begin{abstract}
+We formulate a fluid lift in which regions and their overlaps carry data that can be invisible under ordinary measurements. A doubled contact has multiple microscopic limits over one measured limit, and signed matching around a loop can obstruct a coherent force carrier. We derive a reciprocal force law with memory, an exact wall-shape constraint, and controls distinguishing signed energy transfer from observed winding. In forced three-dimensional Kolmogorov flow the same disturbance gives mean forward flux at cutoff eight of \(0.02398\) and \(0.02281\) on \(48^3\) and \(64^3\) grids. The matched steady shear has zero transfer. A longer Arnold--Beltrami--Childress calculation shows positive late separation rates and forward flux in all 111 sampled frames. In a public pipe snapshot a near-wall shell can miss an axial connection in the volume. A velocity transformation preserves the excursion topology and wall drag while reversing the axial flux. In the coupled periodic runs an even loop sign delivers eight to nine times the carrier work of the finite odd sign under the same prescribed drive amplitude. These results identify a topological constraint on coherent exchange and quantify its effect in the specified fluid model.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+
+The starting hypothesis is that microscopic physics may be described by refinable regions, without taking isolated physical points as primitive. An experiment records positions and times in ordinary Hausdorff charts. A sequence of measured events can converge to one value even when its lifted histories have more than one limit. Macroscopic quantities then arise through integrals with respect to measured volume or a probability law. This leaves an inverse question: which different region histories are consistent with one measurement, and which of their differences can survive the averaging? Frames of opens provide an established mathematical language for the region-first part \cite{goubault}. The hypothesis concerns the physical interpretation of the additional data.
+
+The broader program asks how a dressed excitation can carry mass and how neighboring regions exchange momentum or phase. Its metric and phase benchmarks motivate the difference between local response and global transport around a closed path. A common long-wavelength metric can constrain how stress affects measured intervals. A local phase law can constrain curvature while allowing inequivalent flat comparisons around loops. The present paper takes up the fluid application, where exact steady states, conservation identities, and independent simulations can test the consequences of that distinction.
+
+The established background includes ideal material circulation \cite{arnoldkhesin}, coarse-grained circulation and transfer \cite{eyinkcirculation}, persistent homology of Kolmogorov flow \cite{kramar}, and momentum-transport measurements in wall-bounded flows \cite{fik,stylianou}. Our contribution combines a particular regional comparison and force carrier with tests that separate winding, signed work, and boundary geometry. The periodic experiments specify what a three-dimensional regime adds to the two-dimensional tests. The pipe analyses distinguish our postprocessing from the published simulations that supplied the data. A force comparison can first be tested as a mathematical restriction on an exchange channel, then as a dynamical change in a coupled model. Physical identification would require that second prediction to succeed on independently measured flows.
+
+\section{Regional description and measured histories}
+\label{sec:regional}
+
+We take open regions and their overlaps as the primitive description of the lift. The open-region algebra is a frame: arbitrary joins describe unions of observations, finite meets describe simultaneous restrictions, and finite meets distribute over arbitrary joins. Region data restrict to smaller opens, and matching local data can be glued on a cover. Describing the lift in this form requires no assignment of a microscopic particle position to every mathematical point. We use measured spatial coordinates after observation and allow a spatial presentation of the open-region algebra to verify particular constructions. The use of a frame alone places no constraint on the force, probability law, or measured constitutive coefficients.
+
+An elementary non-Hausdorff contact makes the distinction precise. Let \(J=(-L,L)\) be a measured contact interval and glue two copies of \(J\) along the common open \(O=J\setminus\{0\}\) by the identity. The frame of the result \(X\) is
+\begin{equation}
+ \mathcal O(X)=\{(U_1,U_2)\in\mathcal O(J)^2:
+                       U_1\cap O=U_2\cap O\},
+ \qquad q^*(U)=(U,U).
+ \label{eq:doubled-open}
+\end{equation}
+Here \(q:X\to J\) is the map to the measured coordinate. In the spatial presentation, a sequence in the common open tending to zero converges to both seam copies. Every continuous record with values in a Hausdorff space agrees at these copies by uniqueness of the measured limit. Such a record factors through \(q\), which is a quotient map since the restrictions to both charts are identities. A measured open containing zero pulls back to neighborhoods of both copies. Ordinary bulk integration on \(J\) counts the common overlap once and assigns no atom to the seam. It therefore supplies no rule for allocating a hidden contact record among the allowed lifts.
+
+The same open regions admit different comparisons of internal exchange orientations. For example, take a continuous real amplitude \(a_i\) on each chart and require \(a_2=a_1\) on the negative shared half and \(a_2=\sigma a_1\) on the positive shared half, where \(\sigma=\pm1\). With \(\sigma=+1\) the section has an ordinary common trace. With \(\sigma=-1\) continuity forces both seam traces to vanish. A change of sign convention in one chart changes both comparison signs, leaving their product invariant. The open gluing specifies where the comparisons have to agree. The comparison signs and the regularity of the exchanged amplitude are additional inputs. For a derivative-energy closure on this interval, the zero trace survives in the \(H^1\) form domain. A measured interval with the same internal Dirichlet condition reproduces this response, so the resulting operator does not identify the microscopic topology uniquely. In higher dimensions survival of a trace condition also depends on the capacity of the selected contact. An isolated duplicated point in a ball does not provide the two connected overlap components used in this example.
+
+We keep two measures throughout. Within a measured history, physical volume \(dx\) supplies spatial averages and, at unit density, the mass weighting in momentum and energy balances. Across histories a probability law \(\mathbb P\) on full regional records is mapped by a whole-history observation \(\Phi\) to \(\lambda=\Phi_*\mathbb P\) on measured velocity and force histories. For an integrable measured observable \(A\),
+\begin{equation}
+ \int A\,d\lambda=\int A\circ\Phi\,d\mathbb P .
+ \label{eq:history-observation}
+\end{equation}
+The pullback \(A\circ\Phi\) gives the measured test on each compatible microscopic record. It is defined even when \(\Phi^{-1}(u)\) has more than one element. A conditional law of records given a measured history, when it exists, depends on the specified probability law. Neither the pullback of a test nor the multiple seam limits select such a law. For nonlinear diagnostics we apply spatial operations within each history before taking statistical expectations. Averaging velocities before forming products can discard the covariance responsible for measured work.
+
+\section{Force matching, measured transfer, and winding}
+\label{sec:force-winding}
+
+On a finite decomposition into cells of physical volumes \(V_i\), a regional exchange uses a common oriented impulse across a shared face. If \(F_{ij}=-F_{ji}\) is its outward momentum flux and \(b_i\) a body acceleration, the momentum balance at unit density is
+\begin{equation}
+ \frac{d}{dt}(V_i u_i)=-\sum_j F_{ij}+V_i b_i .
+ \label{eq:cell-momentum}
+\end{equation}
+For fixed control volumes this identity retains cancellation on internal faces under aggregation. It fixes the conservation structure while leaving stress closure open. To model a component of the local exchange, let the two sides prefer \(a_i\) and \(s_{ij}a_j\) in the same orientation, where \(s_{ij}\in\{-1,+1\}\) is the comparison of local conventions. If both sides have quadratic compliance \(\chi>0\), minimizing \(\{(F-a_i)^2+(F-s_{ij}a_j)^2\}/(2\chi)\) gives the shared value \(F=(a_i+s_{ij}a_j)/2\) and the residual cost \((a_i-s_{ij}a_j)^2/(4\chi)\). Quadratic compliance and the calibration between the amplitude and the physical face flux are constitutive choices.
+
+For the continuum diagnostics we assume smooth incompressible Navier--Stokes histories at positive viscosity. This supplies a measured reference for any proposed regional law. On a periodic chart let a positive, derivative-commuting filter \(G_\ell\) give \(u_\ell=G_\ell u\). Its unresolved momentum stress and forward kinetic-energy transfer are
+\begin{equation}
+ \tau_\ell=G_\ell(u\otimes u)-u_\ell\otimes u_\ell,
+ \qquad
+ \Pi_\ell=-\nabla u_\ell:\tau_\ell .
+ \label{eq:stress-flux}
+\end{equation}
+The force from the eliminated momentum transport is \(-\nabla\cdot\tau_\ell\). Its integrated work on \(u_\ell\) equals \(-\int\Pi_\ell\,dx\) in the absence of boundary contributions. Positivity of the filter makes \(\tau_\ell\) a positive semidefinite covariance. The contraction with the resolved strain is signed, so the covariance magnitude alone does not determine the direction of transfer. Integrating the flux over physical volume gives one scalar per history and time. A subsequent average under \(\lambda\) requires control of this cubic observable. In the pipe below we use axial Fourier projection to keep the divergence and wall conditions, and evaluate its flux directly from the projected advective work.
+
+The eliminated force also appears in a circulation measurement. For \(C_t\) transported by \(u_\ell\) on the periodic chart,
+\begin{equation}
+ \frac{d}{dt}\oint_{C_t}u_\ell\cdot dx
+ =\oint_{C_t}(\nu\Delta u_\ell+G_\ell b-\nabla\cdot\tau_\ell)\cdot dx .
+ \label{eq:filtered-circulation}
+\end{equation}
+The pressure and the gradient from differentiating the material loop integral vanish on the closed curve. In smooth ideal motion the unfiltered circulation is conserved \cite{arnoldkhesin}. At finite viscosity or filter width the loop need not conserve circulation, even when its winding class stays fixed \cite{eyinkcirculation}. This distinguishes the mechanical circulation budget from the sign comparison assigned to a regional carrier.
+
+On the graph of regions in an observed excursion, a coherent carrier satisfies \(a_j=s_{ij}a_i\) along each link. A connected component admits one free amplitude precisely when every loop product of the comparison signs is \(+1\). To prove this, transport one reference amplitude along paths. Positive loop products make the result path independent. A negative loop product instead sends the reference amplitude to its negative and forces zero on that component. We use a flat comparison with sign \((-1)^m\) for axial winding \(m\). Its restriction can obstruct a coherent carrier on a solid periodic pipe, whose only essential ambient cycle is axial. An azimuthal loop in a shell contracts through the disk and cannot carry a negative sign from a flat comparison on the whole pipe. Excursion topology is measured on the classical fields \cite{kramar}. The restriction of the comparison character determines eligibility in the model, while the measured field by itself does not fix that character.
+
+Finite compliance turns this eligibility condition into a response law. Let the signed comparison operator \(L_s\) have form
+\begin{equation}
+ \langle a,L_s a\rangle=\sum_{\{i,j\}}w_{ij}|a_j-s_{ij}a_i|^2
+ \label{eq:signed-form}
+\end{equation}
+in the volume-weighted regional norm, with \(w_{ij}>0\). Couple a measured velocity mode \(U\) to the carrier by \(g\langle c,a\rangle\) in \(\dot U\) and \(-gcU\) in \(\dot a\), where \(c\) is the contact profile. These reciprocal terms cancel in the derivative of \((U^2+\|a\|^2)/2\). With carrier relaxation \(\gamma I+\kappa L_s\), \(\gamma>0\), and zero initial carrier amplitude, eliminating \(a\) gives a retarded negative response with Laplace kernel
+\begin{equation}
+ \widehat M_s(p)=g^2\langle c,(p+\gamma+\kappa L_s)^{-1}c\rangle,
+ \qquad
+ \lim_{\kappa\to\infty}\widehat M_s(p)=\frac{g^2\|P_sc\|^2}{p+\gamma},
+ \quad p\geq0 ,
+ \label{eq:carrier-admittance}
+\end{equation}
+where \(P_s\) projects onto \(\ker L_s\). The limit follows by diagonalizing the finite positive operator. On eligible components the response still requires a nonzero signed overlap of \(c\) with the coherent mode. At finite stiffness an obstructed component can respond through positive comparison eigenvalues. In a refining family, their gap controls whether the hard comparison is a uniform approximation. A sustained energy supply requires its own forcing or reservoir. Accordingly, the numerical excursion tests measure eligibility under a prescribed comparison and the independent Navier--Stokes work. Establishing their dynamical coupling would require specifying the physical contact profile, stiffness and energy supply.
+
+\section{A contact model for persistent transfer and temporal memory}
+\label{sec:contact}
+
+A reciprocal carrier can drive measured transfer without inserting net impulse into every cell. Let \(G_h\) take the signed carrier averages on faces, weight them by a measured face profile, and apply the discrete divergence. With cell-volume norms, the paired increments \(gG_h a\) in the fluid and \(-gG_h^*u\) in the carrier are skew in the total-energy inner product. The carrier bath supplies energy and the fluid can transfer it across scales. At fixed viscosity, a refining model with sufficiently fast signed alignment retains only the kernel of its comparison operator in the observed force. This mechanism requires a uniform lower bound on the positive comparison spectrum and an alignment rate that dominates the growth of the discrete force operator. It is an assumption on the contact dynamics, distinct from increasing the number of carriers while keeping their individual rates fixed.
+
+The order of this restricted continuum limit matters. First take the many-carrier fluctuation limit at fixed measured mesh, then refine that mesh at fixed viscosity. On the prepared shear grids the fast carrier covariance has time integral bounded by a constant times \(1/D_h\) when the positive comparison gap stays uniform. Pairing it with the contractive fluid response bounds the fast-noise error in mean squared velocity by a constant times \(\|G_h\|_{\mathrm{HS}}^2/D_h\), with a separate \(O_\nu(\|G_h\|^2/D_h)\) estimate for the reaction. With \(\|G_h\|_{\mathrm{HS}}^2=O(h^{-4})\), \(\|G_h\|=O(h^{-1})\), and \(D_h=h^{-6}\), the squared error is \(O_\nu(h^2)\). The retained coherent mode then approaches the filtered continuum shear calculation. Ordinary ballistic crossing at fixed thermal speed gives a different rate, so this is a sufficient conditional refinement, not a derivation of the rate from molecular physics. Refining the DNS grid later in the paper instead checks a discretization of the already assumed continuum fluid equation.
+
+An exact measured test is the invariant velocity family \(u=(\sin y,0,w(x,y,t))\) on a periodic cube. The body force \(\nu\sin y\,e_x\) maintains the first component and the vertical field solves a linear shear-advection equation. A real sine and cosine pair of normalized \(k_x=1\) carrier forces couples reciprocally to that vertical field. In the complex half-wave representation the measured shear generator is \(L_\nu=\nu(\partial_y^2-1)-i\sin y\), and its scalar response to the carrier is \(R_\nu(z)=\langle 1,(z-L_\nu)^{-1}1\rangle\) with normalized \(y\)-measure. For \(\nu>0\), testing the resolvent equation gives
+\[
+ \operatorname{Re}R_\nu(i\omega)=\nu\big(\|v\|_2^2+\|\partial_y v\|_2^2\big),
+ \qquad v=(i\omega-L_\nu)^{-1}1.
+\]
+With bath damping \(\alpha>0\), variance \(T>0\), and the same reciprocal coupling \(g>0\), the two real channels give the mean cold transmission
+\[
+ I_\nu=\frac{2\alpha T g^2}{\pi}
+ \int_{\mathbb R}
+ \frac{\operatorname{Re}R_\nu(i\omega)}
+ {|\alpha+i\omega+g^2 R_\nu(i\omega)|^2}\,d\omega>0 .
+\]
+This follows by solving the linear forced bath and shear system in temporal frequency and integrating its variance. Shear moves energy from the forced wave to higher transverse modes. The expression is an analytic example of sustained transport in a prescribed shear sector with a reciprocal reservoir. Its invariant velocity restriction and calibrated carrier law limit its interpretation as a model for general turbulence.
+
+Time can also be presented by regional gluing. Two time charts glued over the complement of a locally finite set of cuts have a common measured time, while a prescribed matching operation can change the carrier at a cut. For a test reset \(a^+=\zeta a^-\), a reciprocal force profile \(g a b\), and continuous fluid velocity, the instantaneous change in the rate of filtered circulation on a fixed loop \(C\) is
+\[
+ [\dot\Gamma_\ell]_C = g(\zeta-1)a^-\oint_C G_\ell b\cdot dx .
+\]
+The reset removes \((1-\zeta^2)(a^-)^2/2\) of carrier energy. In a forced three-dimensional checkpoint the analytic jump was \(-0.0760075\), and a paired cut and uncut continuation at step \(0.0025\) measured \(-0.0759733\). The error decreases as the observed interval shortens. An ordinary hidden reset gives the same measured continuations, so this test reads out a particular memory event without identifying the topology of time. The long-time periodic and pipe comparisons below use ordinary measured time.
+
+\section{A shape constraint and a force identity for no-slip ducts}
+\label{sec:duct}
+
+Let \(D\) be a bounded cross-section of area \(A\). The straight duct is periodic along its axis, has a no-slip wall, and is operated at fixed bulk speed \(U_b>0\). Average along the periodic direction and write \(U\) for the mean axial velocity and \(J=\overline{u_\perp u_z}\) for the transverse flux of axial momentum. Secondary mean circulation can contribute to \(J\). Let \(\psi\) solve \(-\Delta_\perp\psi=1\) on \(D\) and \(\psi=0\) on its boundary. The equation for \(U\) is \(\partial_t U=g+\nu\Delta_\perp U-\nabla_\perp\cdot J\). Multiplying by \(\psi\) and integrating by parts with \(U=\psi=0\) at the wall gives
+\begin{equation}
+ g(t)=\frac{\nu U_b+\langle \psi\,\partial_t U\rangle_D-
+                   \langle\nabla_\perp\psi\cdot J\rangle_D}
+                  {\langle\psi\rangle_D},
+ \qquad
+ g_L(D)=\frac{\nu U_b}{\langle\psi\rangle_D}.
+ \label{eq:duct}
+\end{equation}
+Here \(g\) is the uniform pressure drive per unit mass, \(g_L\) is its exact laminar value, and \(\langle\cdot\rangle_D\) is the disk or duct area average. The wall shapes the laminar baseline and the weight \(-\nabla_\perp\psi\) applied to transported momentum. For the circle \(\psi=(R^2-r^2)/4\), so the shape weight is radial. Its steady formula is the pipe form of the Fukagata--Iwamoto--Kasagi identity \cite{fik}. At fixed bulk speed the storage numerator is \(-\tfrac14\,d\langle r^2 U\rangle_D/dt\). Over a finite time window its average is the corresponding endpoint difference divided by the duration.
+
+The circular shape minimizes the laminar pressure drive among ducts of equal area. To see the Saint-Venant inequality in this notation, let \(m(s)=|\{\psi>s\}|\) and \(P(s)\) be the perimeter of that superlevel set. At regular positive levels, the divergence theorem and coarea give \(\int_{\psi=s}|\nabla\psi|=m(s)\) and \(\int_{\psi=s}|\nabla\psi|^{-1}=-m'(s)\). Cauchy--Schwarz and planar isoperimetry give \(4\pi m(s)\le P(s)^2\le-m(s)m'(s)\). Integrating the resulting bound \(m(s)\le(A-4\pi s)_+\) gives \(\int_D\psi\le A^2/(8\pi)\), with equality for the disk \cite{saintvenant}. Hence \(g_L(D)\ge 8\pi\nu U_b/A\). The sine-series solution for an equal-area square gives a laminar pressure drive \(1.13215\) times the circular value.
+
+The full kinetic-energy balance gives a further constraint on any averaged force model. Put \(u_L=U_b\psi e_z/\langle\psi\rangle_D\). The common bulk speed and integration by parts imply \(\langle\nabla u_L:\nabla(u-u_L)\rangle=0\) for the duct volume mean. For \(E=\langle|u|^2\rangle/2\),
+\begin{equation}
+ (g-g_L)U_b=\frac{dE}{dt}+
+              \nu\langle|\nabla(u-u_L)|^2\rangle .
+ \label{eq:duct-power}
+\end{equation}
+For a statistically steady flow the derivative averages to zero. The mean drive is therefore bounded below by \(g_L(D)\) for that shape and by the disk's laminar value at the same area. At an instant the storage term can matter. No-slip symmetry of the disk organizes the weights, and the inequality shows how a wall matters even for flows sharing the same possible axial loop signs.
+
+\section{Forced periodic simulations}
+\label{sec:periodic-results}
+
+We integrate incompressible Navier--Stokes on the $2\pi$-periodic cube with two-thirds Fourier dealiasing and fourth-order integrating-factor time stepping. The viscosity parameter is $R=\nu^{-1}$ in the stated forcing units. Brackets denote a volume average, and $E=\langle |u|^2\rangle/2$ and $\varepsilon=\nu\langle|\omega|^2\rangle$ are the kinetic energy and dissipation per unit volume. With $N$ the projected advective contribution to $\partial_tu$, define the sharp flux by
+\[
+\Pi_E(K)=-\sum_{|k|\le K}\operatorname{Re}\big(\widehat u(k)^*\cdot\widehat N(k)\big).
+\]
+Positive flux transfers kinetic energy toward finer scales. Above the forcing shell, advective cancellation gives $\Pi_E(K)=dE_{>K}/dt+\nu\langle|\omega_{>K}|^2\rangle$. We average over the stated late snapshots, which are temporally dependent.
+
+As a two-dimensional audit of the Kolmogorov setting \cite{chandler}, upper-fifth filtered positive-vorticity regions wrapped horizontally in $41/41$ exact-steady snapshots, $0/41$ perturbed-square snapshots and $35/41$ free-slip snapshots at $R=40$, with corresponding mean Gaussian-filtered enstrophy fluxes at length $1/8$ of $0$, $0.206$ on the $128^2$ square, and $0.819$ in the channel.
+
+\subsection{Three-dimensional Kolmogorov flow}
+
+The force is $f=\cos(4y)e_x$, with exact equilibrium $u_b=(R/16)\cos(4y)e_x$. Three-dimensional periodic Kolmogorov flow is a standard test of scale-dependent energy transfer \cite{musacchio}. We integrate the departure from $u_b$. The perturbed runs start with a seeded finite Fourier polynomial of RMS amplitude $0.02\langle|u_b|^2\rangle^{1/2}$. The $48^3$ and $64^3$ runs of seed 27 use the same polynomial and steps $0.04$ and $0.025$. At $R=40$ the steady and perturbed cases share the force and viscosity. Stretching is $S_\omega=\langle\omega_i\omega_j\partial_j u_i\rangle$. A separate rank test uses $M_{ij}=\sum_k k_i k_j|\widehat u(k)|^2$. A positive smallest eigenvalue rules out an invariant spatial direction, including one oblique to the coordinate axes.
+
+\begin{table}[tb]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Kolmogorov flow. Perturbed $R=40$ means use 26 unit-spaced frames over $25\le t\le50$. The relaxing control uses $15\le t\le30$. $F_z$ is the energy fraction at $k_z\ne0$.}
+\label{tab:kolm-periodic}
+\begin{tabular}{lrrrrr}
+\hline
+Case & Grid & $E$ & $F_z$ & $S_\omega$ & $\Pi_E(8)$\\
+\hline
+Exact, $R=40$ & $48^3$ & $1.56250$ & $0$ & $0$ & $0$\\
+Relaxing, $R=10$ & $32^3$ & $0.09766$ & $2.36\times10^{-7}$ & $3.71\times10^{-8}$ & $5.74\times10^{-12}$\\
+Seed 27, $R=40$ & $48^3$ & $0.45396$ & $0.402$ & $3.400$ & $0.02398$\\
+Seed 27, $R=40$ & $64^3$ & $0.44148$ & $0.430$ & $3.294$ & $0.02281$\\
+Seed 94, $R=40$ & $48^3$ & $0.39308$ & $0.372$ & $1.137$ & $0.00810$\\
+\hline
+\end{tabular}
+\end{table}
+
+Across all late fine snapshots, $\lambda_{\min}(M)/\operatorname{tr}M$ exceeds $0.1105$ and averages $0.1325$. The four consecutive means of $\Pi_E(8)$ are $0.02406$, $0.02162$, $0.02498$, and $0.02057$. The advective energy cancellation and maximum spectral divergence residual are below $3.4\times10^{-16}$, and the accumulated energy budget residual is at most $2.13\times10^{-5}$ through $t=50$. The late minimum $k_{\max}\eta$ is $1.71$ with $\eta=(\nu^3/\varepsilon)^{1/4}$, and at most $0.064\%$ of dissipation lies at $\max_i|k_i|>N/4$ on the $N^3$ grid. The mean flux declines from $0.14919$ at $K=4$ to $0.00395$ at $K=12$, with no resolved inertial plateau. Grid and step refinement changes the mean $K=8$ flux by $4.9\%$. The independent seed gives substantially lower flux despite three-dimensional activity (Figure~\ref{fig:periodic}).
+
+On the common $24^3$ diagnostic grid, use the upper excursions of the signed vorticity component filtered by the Gaussian multiplier $\exp(-0.32^2|k|^2/2)$. In the exact shear, selected slabs obstruct both $x$ and $z$ sign characters. At the nominal upper fifth, the refined seed 27 permits coherent exchange on $85.0\%$ of selected sites for the $x$ sign and $4.5\%$ for the $z$ sign. The independent seed gives $72.0\%$ and $5.4\%$. In the nearly steady $R=10$ run, breaking ties in a quantile selection gives $96.8\%$ compatibility for $x$ at the nominal upper tenth despite negligible flux. An amplitude threshold at $1.1$ times the RMS of the filtered component gives zero compatibility in that control and $99.1\%$ in the refined active run. The threshold and the measured amplitude therefore matter to the interpretation.
+
+\subsection{ABC flow and a longer independent trajectory}
+
+Use the equilateral Arnold--Beltrami--Childress field $b=(\sin z+\cos y,\sin x+\cos z,\sin y+\cos x)$ and the force $f=\nu b$ \cite{cameron}. Since $\operatorname{curl}b=b$ and $\Delta b=-b$, it is an exact Eulerian steady state with zero projected advection and $E=1.5$. It has spatial dependence in all three coordinate directions. Perturbations start at $6\%$ of the base RMS. On the common $16^3$ observation grid, we retain ties in the excursions of $|G_{0.4}\omega|$ and track the rank of the image of their periodic six-neighbor graph cycles in torus homology.
+
+\begin{table}[tb]
+\centering\small
+\caption{ABC flow at $R=35$. Counts give rank zero in the upper tenth of filtered intensity.}
+\label{tab:abc-periodic}
+\begin{tabular}{lrrrr}
+\hline
+Case & Grid & Window & $\Pi_E(3)$ & Rank zero\\
+\hline
+Exact steady & $32^3$ & $0$--$45$ & $0$ & $0/46$\\
+Seed 23 & $32^3$ & $45$--$95$ & $0.00207$ & $48/51$\\
+Seed 23 & $48^3$ & $45$--$95$ & $0.00219$ & $49/51$\\
+Seed 94 & $32^3$ & $45$--$95$ & $0.00357$ & $51/51$\\
+Seed 94 & $32^3$ & $110$--$220$ & $0.00293$ & $85/111$\\
+\hline
+\end{tabular}
+\end{table}
+
+In the later seed 94 window, the logarithmic growth of a nearby solution with separation renormalized each unit of time averages $+0.067$, $+0.076$, and $+0.047$ in successive blocks. All 111 frames have positive flux at each $K=2,\ldots,6$, and the energy budget residual is $7.8\times10^{-9}$ per unit time. This supports sustained chaotic dynamics over the observed window. The exact unstable equilibrium also has positive shadow growth, while its Eulerian velocity and zero transfer remain constant. For the seed 23 pair, minimum late $k_{\max}\eta$ is $1.57$ and $2.37$ on the coarse and fine grids, respectively. Their forward flux declines across the observed cutoffs.
+
+Winding depends on the selected intensity fraction (Figure~\ref{fig:abc}). In the later seed 94 window, upper-fifth rank below three corresponds to mean $K=3$ flux $0.00344$, compared with $0.00186$ at rank three. To test predictive value, we fit two linear forecasts of log flux four time units ahead on seed 23 at $32^3$. Both use current log flux, and the second also uses current upper-fifth winding rank. Adding rank changes the root-mean-square log-flux error from $0.390$ to $0.390$ at the shown precision on the fine repeat, $0.294$ to $0.270$ on the early seed 94 window, $0.307$ to $0.313$ at $R=50$, and $0.607$ to $0.635$ on the later seed 94 window. The additional predictive value varies across the held-out runs.
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1,horizontal sep=14mm},
+  width=.45\linewidth,height=49mm,
+  tick label style={font=\footnotesize},
+  label style={font=\footnotesize},
+  title style={font=\small\bfseries},
+  legend style={draw=none,fill=white,font=\scriptsize,
+      at={(.98,.97)},anchor=north east,cells={anchor=west}},
+  grid=major,grid style={black!11},tick align=outside,axis line style={black!75}
+]
+\nextgroupplot[title={Third-direction motion},xlabel={Time},ylabel={Energy share (\%)},xmin=0,xmax=50,ymin=-3,ymax=71,legend style={at={(.98,.97)},anchor=north east}]
+\addplot+[color=papergreen,line width=.95pt,mark=none] coordinates {(0,0.032117061) (1,0.28150776) (2,5.2256011) (3,59.480027) (4,40.613857) (5,53.205611) (6,54.560955) (7,52.514291) (8,50.413864) (9,53.77666) (10,55.123951) (11,51.450583) (12,47.79293) (13,46.43894) (14,43.175818) (15,40.811405) (16,39.778756) (17,41.964389) (18,41.656552) (19,38.581562) (20,36.835032) (21,35.818233) (22,39.375792) (23,44.045565) (24,43.577402) (25,41.697472) (26,39.7229) (27,38.506799) (28,37.478047) (29,38.300648) (30,39.680063) (31,40.33626) (32,41.621484) (33,41.533585) (34,39.309562) (35,37.532793) (36,37.838243) (37,39.760391) (38,39.717877) (39,38.98901) (40,39.852336) (41,42.238328) (42,43.405756) (43,42.083663) (44,40.04804) (45,38.665554) (46,39.988081) (47,41.901931) (48,41.598403) (49,42.283449) (50,41.318433)};
+\addlegendentry{\(48^3\), seed 27}
+\addplot+[color=paperblue,line width=.95pt,mark=none] coordinates {(0,0.032117061) (1,0.281145) (2,5.1969742) (3,59.948228) (4,40.873345) (5,53.094753) (6,54.517977) (7,52.646832) (8,50.729) (9,54.199305) (10,55.106208) (11,51.29112) (12,48.025083) (13,46.947949) (14,42.844103) (15,40.008795) (16,39.793369) (17,42.532448) (18,41.962636) (19,39.471536) (20,38.571241) (21,38.862794) (22,40.390733) (23,43.592344) (24,43.83419) (25,43.662054) (26,45.443333) (27,45.400635) (28,42.540591) (29,41.418283) (30,42.098812) (31,43.274035) (32,42.214267) (33,38.871941) (34,37.728142) (35,39.434821) (36,40.974216) (37,40.599777) (38,37.947508) (39,39.821141) (40,42.164432) (41,41.926516) (42,41.406401) (43,40.864063) (44,42.4433) (45,41.943977) (46,42.552054) (47,46.260889) (48,49.950498) (49,52.671147) (50,54.258943)};
+\addlegendentry{\(64^3\), seed 27}
+\addplot+[color=paperorange,line width=.95pt,mark=none] coordinates {(0,0.031849486) (1,0.27331038) (2,2.5133264) (3,43.108265) (4,44.982524) (5,50.935138) (6,51.932685) (7,51.022985) (8,50.983223) (9,50.212536) (10,47.231003) (11,45.650426) (12,46.533497) (13,48.181054) (14,48.666091) (15,47.828688) (16,45.790145) (17,43.257414) (18,41.477735) (19,41.168596) (20,41.782509) (21,42.08507) (22,42.050825) (23,43.174184) (24,44.497751) (25,43.267052) (26,42.157179) (27,40.750744) (28,38.34561) (29,36.168391) (30,33.98086) (31,32.631088) (32,31.942688) (33,31.696265) (34,31.404443) (35,31.311176) (36,32.614029) (37,34.420793) (38,34.526057) (39,33.983062) (40,34.110409) (41,35.003973) (42,35.838123) (43,37.099678) (44,38.577903) (45,40.312254) (46,42.027079) (47,43.248044) (48,44.343756) (49,44.287426) (50,43.842488)};
+\addlegendentry{\(48^3\), seed 94}
+\addplot+[color=papermuted,line width=.95pt,dashed] coordinates {(0,0) (50,0)};
+\addlegendentry{Exact shear}
+\nextgroupplot[title={Forward transfer},xlabel={Spherical cutoff \(K\)},ylabel={Mean \(\Pi_E(K)\)},xtick={4,6,8,10,12},xmin=3.8,xmax=12.2,ymin=-.004,ymax=.174]
+\addplot+[color=papergreen,line width=.95pt,mark=*] coordinates {(4,0.15587342) (5,0.091893928) (6,0.056236082) (8,0.023983696) (10,0.0097956117) (12,0.004115497)};
+\addlegendentry{\(48^3\), seed 27}
+\addplot+[color=paperblue,line width=.95pt,mark=*] coordinates {(4,0.14919359) (5,0.090014626) (6,0.054318708) (8,0.022810391) (10,0.0093235924) (12,0.0039495164)};
+\addlegendentry{\(64^3\), seed 27}
+\addplot+[color=paperorange,line width=.95pt,mark=*] coordinates {(4,0.094867503) (5,0.043125165) (6,0.023577082) (8,0.0080956213) (10,0.0027262166) (12,0.00098197961)};
+\addlegendentry{\(48^3\), seed 94}
+\addplot+[color=papermuted,line width=.95pt,dashed] coordinates {(4,0) (12,0)};
+\addlegendentry{Exact shear}
+\end{groupplot}
+\end{tikzpicture}
+\caption{Three-dimensional periodic Kolmogorov flow. Left, kinetic-energy fraction in modes with \(k_z\ne0\). Right, late mean \(\Pi_E(K)\). The exact control is zero in both diagnostics.}
+\label{fig:periodic}
+\end{figure}
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1,horizontal sep=14mm},
+  width=.45\linewidth,height=49mm,
+  tick label style={font=\footnotesize},
+  label style={font=\footnotesize},
+  title style={font=\small\bfseries},
+  legend style={draw=none,fill=white,font=\scriptsize,
+      at={(.98,.97)},anchor=north east,cells={anchor=west}},
+  grid=major,grid style={black!11},tick align=outside,axis line style={black!75}
+]
+\nextgroupplot[title={ABC flux in time},xlabel={Time},ylabel={\(10^3\Pi_E(3)\)},xmin=43,xmax=222,ymin=-.6,ymax=17.5]
+\addplot+[color=paperblue,line width=.95pt,mark=none] coordinates {(45,2.1685061) (46,2.1527748) (47,2.3483882) (48,2.5675527) (49,2.5845363) (50,2.5692635) (51,2.6130391) (52,2.4684271) (53,2.1043618) (54,1.821243) (55,1.9043366) (56,2.0745143) (57,2.0327481) (58,1.824958) (59,1.5921737) (60,1.5497447) (61,1.5682624) (62,1.526856) (63,1.6245929) (64,1.8330535) (65,2.0254892) (66,2.2719059) (67,2.4495507) (68,2.5918355) (69,2.7738705) (70,2.9526131) (71,3.2447201) (72,3.6182876) (73,3.8468448) (74,3.9444713) (75,3.8760866) (76,3.4984474) (77,3.131271) (78,2.5830535) (79,1.9069701) (80,1.8579167) (81,2.3494077) (82,3.208932) (83,3.3707687) (84,2.0682904) (85,1.052566) (86,0.82549592) (87,1.1117852) (88,1.6947322) (89,1.8179131) (90,1.4591854) (91,1.3226261) (92,1.1056027) (93,0.95930871) (94,0.98958205) (95,0.9649814)};
+\addlegendentry{\(48^3\), seed 23}
+\addplot+[color=paperorange,line width=.95pt,mark=none] coordinates {(110,2.2847483) (111,2.6804269) (112,3.151986) (113,3.2690226) (114,2.6962655) (115,1.7457648) (116,0.98161263) (117,0.73912071) (118,0.92298187) (119,1.0429588) (120,1.1001153) (121,1.339771) (122,1.4763898) (123,1.3236438) (124,1.1239515) (125,0.9919519) (126,0.78439607) (127,0.64617179) (128,0.6161494) (129,0.57461945) (130,0.69657128) (131,0.97401692) (132,1.2179531) (133,1.2708013) (134,1.1070591) (135,0.88490809) (136,0.80126509) (137,0.97128918) (138,1.185501) (139,1.2577183) (140,1.3820653) (141,1.4877327) (142,1.4481658) (143,1.492403) (144,1.7085854) (145,2.1903046) (146,3.1284562) (147,4.3965524) (148,5.9467232) (149,8.1791979) (150,10.449817) (151,11.225519) (152,9.4297699) (153,6.0881899) (154,4.1227626) (155,6.407091) (156,6.7498573) (157,7.7010229) (158,7.6158647) (159,6.0657587) (160,4.3335281) (161,3.2965183) (162,2.8289597) (163,3.148356) (164,2.9959408) (165,2.4703468) (166,1.8997884) (167,2.0083335) (168,3.5231668) (169,4.5204792) (170,3.7883991) (171,3.5938581) (172,3.7396752) (173,4.036865) (174,5.1708546) (175,4.9825074) (176,4.3453986) (177,4.5614907) (178,4.6129481) (179,5.0260392) (180,6.4273607) (181,8.6592936) (182,10.103601) (183,10.750701) (184,8.4040945) (185,5.0341424) (186,4.1670413) (187,2.8909079) (188,2.7578832) (189,3.8971895) (190,4.6557483) (191,3.5131766) (192,1.7485306) (193,1.2246877) (194,1.0081899) (195,0.7594871) (196,0.64157879) (197,0.68993201) (198,0.51640448) (199,0.52745863) (200,0.64323022) (201,0.7664849) (202,0.71003768) (203,0.55366822) (204,0.48427501) (205,0.44629728) (206,0.47964478) (207,0.66925578) (208,0.91847632) (209,1.1047934) (210,1.2306692) (211,1.3039938) (212,1.3011349) (213,1.1983271) (214,1.0863005) (215,1.027168) (216,1.027443) (217,1.2776467) (218,1.9698632) (219,2.8393465) (220,3.6363226)};
+\addlegendentry{\(32^3\), seed 94}
+\addplot+[color=papermuted,line width=.95pt,dashed] coordinates {(45,0) (220,0)};
+\addlegendentry{Exact}
+\nextgroupplot[title={Loss of ambient winding},xlabel={Upper excursion (\%)},ylabel={Rank-zero frames (\%)},xtick={10,20,30},xmin=9,xmax=31,ymin=-4,ymax=105]
+\addplot+[color=paperblue,line width=.95pt,mark=*] coordinates {(10,96.078431) (20,11.764706) (30,0)};
+\addlegendentry{\(48^3\), seed 23}
+\addplot+[color=paperorange,line width=.95pt,mark=square*] coordinates {(10,76.576577) (20,13.513514) (30,0)};
+\addlegendentry{\(32^3\), seed 94}
+\addplot+[color=papermuted,line width=.95pt,dashed,mark=none] coordinates {(10,0) (20,0) (30,0)};
+\addlegendentry{Exact}
+\end{groupplot}
+\end{tikzpicture}
+\caption{ABC forcing at \(R=35\). Left, forward kinetic-energy flux at \(K=3\) for the refined seed 23 and longer independent seed 94. Right, fraction of late frames with zero ambient winding rank at each upper vorticity threshold.}
+\label{fig:abc}
+\end{figure}
+
+\section{Drag, winding, and signed work in circular pipes}
+\label{sec:pipe-results}
+
+The circular-pipe tests reanalyze published direct numerical simulations and public restart fields. The periodic-box calculations reported separately were run for this study. Each exact Poiseuille control matches the circular geometry, viscosity, and bulk speed \(U_b\) of its comparison case. The pressure drive can differ at fixed bulk speed. We use the radius \(R\), \(Re_b=2RU_b/\nu\), and the Darcy factor \(f=8u_\tau^2/U_b^2\).
+
+\subsection{Mean drag and fluctuation production}
+
+At \(Re_b=5300\), the published developed-flow profile gives \(f=0.03700\), about \(3.06\) times the exact Poiseuille value \(64/Re_b=0.01208\) \cite{pirozzoli,pipedata}. The covariance \(\tau(r)=\overline{u'_r u'_z}\), taken with \(u_r\) positive toward the wall, is the observed transverse transport of axial momentum. The stationary pipe formula from Sec.~\ref{sec:duct} is
+\[
+ f=\frac{64}{Re_b}+32\int_0^1 x^2\frac{\tau(Rx)}{U_b^2}\,dx ,
+ \qquad x=r/R .
+\]
+Numerical integration of seven archived profiles from \(Re_b=5300\) to \(612000\) recovers the reported factors to within \(0.61\%\) \cite{fik,pipedata}. Mean-flow energy production of fluctuations is instead \(P(r)=-\tau(r)U'(r)\), where \(U\) is the mean axial profile. Its volume integral uses the radial measure \(2r\,dr/R^2\). The wall distance containing half the excess drag decreases from \(0.223R\) to \(0.161R\) across the Reynolds-number range. The corresponding distance for production decreases from \(0.112R\) to \(0.0114R\). At the highest Reynolds number the layer within \(y^+=30\) accounts for \(27.5\%\) of measured production and \(0.55\%\) of excess drag (Fig.~\ref{fig:pipework}). These different radial weights are relevant when comparing where organized motion transports momentum and where it extracts energy from the mean shear.
+
+\subsection{One turbulent field observed on a shell and in the volume}
+
+An independent three-component spectral restart at \(Re_b=5300\) describes one turbulent instant in a periodic pipe of length \(10R\) \cite{openpipe5300}. Its Darcy factor is \(0.03643\), and its mean vortex stretching is \(5.926\,U_b^3/R^3\). The nonlinear kinetic-energy transfer toward higher axial harmonics is \(0.001071\,U_b^3/R\) across harmonic cutoff \(K=8\). Both stretching and transfer vanish in the exact steady control. Changing the radial differentiation stencil from nine to seven points gives \(5.915\,U_b^3/R^3\) for stretching and preserves forward transfer at the six sampled cutoffs. The flux is directional and the archive samples a single instant.
+
+On the shell \(r/R=0.95\), select the upper \(30\%\) by vorticity magnitude, or separately by positive axial departure from the instantaneous radial mean. Apply each resulting physical threshold unchanged to the solid volume. Both selected shell regions lack axial winding. Both corresponding volumetric regions wind on each of three measurement grids, from \(36^2\times144\) to \(64^2\times240\). For the axial-departure field, the fraction of selected sites admitting a coherent scalar under the fixed odd-axial sign falls from \(100\%\) on the shell to \(0.35\)--\(0.80\%\) in the volume. At the separate upper-\(20\%\)-by-volume vorticity threshold, the Poiseuille control and turbulent instant both have axial winding. Hence shell measurements can miss the volumetric obstruction, and winding alone can place the steady and transferring states in the same class.
+
+\subsection{Localized puff and transient drag}
+
+The public \(Re_b=1900\) restart contains a localized puff in a \(100.531R\) periodic pipe \cite{openpipe1900}. The shortest interval containing \(90\%\) of the disturbance kinetic energy relative to Poiseuille is \(27.75R\). The upper \(10\%\), \(20\%\), \(30\%\), and \(50\%\) of vorticity departure all leave empty axial sections on both measurement grids. A loop with nonzero axial degree must visit every axial coordinate, so even one such section excludes axial winding of that excursion.
+
+At constant bulk flux, the instantaneous drag includes a profile-storage term proportional to the negative time derivative of the radial moment \(\langle r^2 U\rangle_D\), as in Sec.~\ref{sec:duct}. In the developed \(Re_b=5300\) snapshot, the Darcy contributions from the baseline, covariance, and storage are \(0.0120764\), \(0.0242841\), and \(0.0000649\). In the puff snapshot they are \(0.0336848\), \(0.0034608\), and \(0.0007514\). Storage accounts for \(0.27\%\) and \(17.8\%\) of drag above baseline respectively. These derivatives come from the instantaneous mean momentum equation using each reconstructed velocity field. Native-grid quadrature changes the reconstructed storage by at most \(9.7\times10^{-7}\) in Darcy units. The long-pipe numbers are global in the axial direction.
+
+\subsection{A work-overlap test and a reflection control}
+
+In the developed snapshot, the upper \(20\%\) of volume by vorticity magnitude contains \(32.2\)--\(33.2\%\) of the positive part of local axial mean-shear production \(-U'u'_r u'_z\). The coherent-compatible components within that excursion contain only \(0.30\)--\(0.41\%\) of the total positive production. A single hard sign channel carrying work locally on those components would therefore account for very little of the measured production.
+
+An exact instantaneous control explains why even complete excursion topology cannot determine signed work. For axial reflection \(S=\operatorname{diag}(1,1,-1)\), set \(\widetilde u(x)=-S u(Sx)\). This preserves bulk speed, the mean axial profile, no slip, and viscous loss. The vorticity magnitude and signed axial departures compose with \(S\), giving isomorphic excursions and the same winding parity. The radial--axial covariance and the nonlinear axial energy flux reverse sign. In the archived field \(\Pi_z(8)\) accordingly changes from \(+0.00107116\) to \(-0.00107116\,U_b^3/R\). The instantaneous wall drag is unchanged, with the change in covariance contribution balanced by the profile-storage term. The reflected state is an instantaneous comparison. These controls delimit what a hard winding constraint determines about the geometry and what requires a signed dynamical observable.
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1,horizontal sep=14mm},
+  width=.45\linewidth,height=49mm,
+  tick label style={font=\footnotesize},
+  label style={font=\footnotesize},
+  title style={font=\small\bfseries},
+  legend style={draw=none,fill=white,font=\scriptsize,
+      at={(.98,.97)},anchor=north east,cells={anchor=west}},
+  grid=major,grid style={black!11},tick align=outside,axis line style={black!75}
+]
+\nextgroupplot[title={Where the wall matters},xlabel={Bulk Reynolds number},ylabel={Half-contribution depth (\% of \(R\))},xmode=log,xtick={5300,44000,133000,612000},xticklabels={5.3k,44k,133k,612k},xmin=4500,xmax=740000,ymin=0,ymax=24]
+\addplot+[color=paperblue,line width=.95pt,mark=*] coordinates {(5300,22.302456) (17000,18.352382) (44000,17.093599) (82500,16.639996) (133000,16.44133) (285000,16.155317) (612000,16.108838)};
+\addlegendentry{Excess drag}
+\addplot+[color=paperorange,line width=.95pt,mark=*] coordinates {(5300,11.195945) (17000,5.6481165) (44000,3.6873766) (82500,2.8473789) (133000,2.3081108) (285000,1.6436547) (612000,1.1445009)};
+\addlegendentry{Production}
+\nextgroupplot[title={Coherent overlap and work},xlabel={Upper vorticity excursion (\%)},ylabel={Share of positive production (\%)},xtick={10,20,30,50},xmin=8,xmax=52,ymode=log,ytick={.1,1,10,100},yticklabels={0.1,1,10,100},ymin=.04,ymax=180,legend style={at={(.02,.04)},anchor=south west}]
+\addplot+[color=papermuted,line width=.95pt,mark=*] coordinates {(10,11.938189) (20,32.20254) (30,53.936858) (50,77.967565)};
+\addlegendentry{Selected regions}
+\addplot+[color=papergreen,line width=.95pt,mark=*] coordinates {(10,0.23747226) (20,0.30175061) (30,0.26846043) (50,0.064072357)};
+\addlegendentry{Axial-sign compatible}
+\end{groupplot}
+\end{tikzpicture}
+\caption{Left, radial layer depth containing half the drag enhancement and half the production of fluctuations in the public pipe profiles. Right, share of the positive mean-shear production inside selected high-vorticity regions of the \(Re_b=5300\) volume, with and without restricting to the components compatible with the odd axial sign.}
+\label{fig:pipework}
+\end{figure}
+
+\section{Matched feedback with a driven regional ring}
+\label{sec:feedback}
+
+To test feedback, we restart the two $48^3$, $R=40$ Kolmogorov cases at their final three-dimensional checkpoints. For each checkpoint the initial measured velocity, ordinary force, and viscosity are identical across the ordinary Navier--Stokes and carrier-coupled continuations. The normalized divergence-free profile $b=\sqrt2\cos(3y)e_x$ defines $U=\langle b\cdot u\rangle$. Both the added profile and the ordinary force lie below the flux cutoff $K=8$.
+
+The carrier occupies a ring of $n=12$ equal regions along the measured $x$ direction. Write $h=2\pi/n$, $\langle a,d\rangle_r=n^{-1}\sum_j a_jd_j$, and
+\[
+\langle a,L_s a\rangle_r=(nh^2)^{-1}
+\sum_j(a_{j+1}-s_j a_j)^2 .
+\]
+The two cases differ by the sign on one seam. The loop product is $+1$ or $-1$. The physical drive and coupling use the same reference $c_j=1$. At finite stiffness let $P_s=I$, and in the hard comparison let $P_s$ project onto $\ker L_s$. We evolve
+\[
+\begin{aligned}
+ \partial_t u &= \mathcal N_\nu(u) + F_s b,
+ &F_s &= g\langle c,a\rangle_r,\\
+ \dot a &=P_s c(\rho-gU)-(\gamma+\lambda L_s)a,
+ &a(0)&=0,
+\end{aligned}
+\]
+with $(g,\rho,\gamma,\lambda)=(0.50,0.22,0.25,3)$. Here $\mathcal N_\nu$ is the forced Navier--Stokes vector field. The carrier stays in the physical reference direction in the even sector, so the finite and hard even paths agree exactly. The hard odd sector has zero kernel and agrees with ordinary Navier--Stokes. At finite stiffness the odd carrier can respond through damped modes.
+
+The fluid receives power $F_sU$ and the carrier loses the same power. The combined energy satisfies
+\[
+\frac{d}{dt}\left(E+\frac{\|a\|_r^2}{2}\right)
+=\langle f\cdot u\rangle-\varepsilon
++\rho\langle c,a\rangle_r-\gamma\|a\|_r^2
+-\lambda\langle a,L_s a\rangle_r.
+\]
+Both relaxations use integrating factors. We integrate the powers at the Runge--Kutta evaluation stages and measure spectral flux from the advective part of the fluid evolution.
+
+Eliminating the carrier for a prescribed history of \(U\) gives a force that is the convolution of \(\rho-gU\) with the kernel
+\[
+ g\langle P_sc,e^{-t(\gamma+\lambda L_s)}P_sc\rangle_r.
+\]
+Both finite sectors start with zero added force. Their short-time force difference is $Ct^2/2+O(t^3)$ and their corresponding difference of $U$ is $Ct^3/6+O(t^4)$, where
+\[
+ C=g\lambda(\rho-gU(0))\langle c,L_-c\rangle_r,\qquad
+ \langle c,L_-c\rangle_r=4/(nh^2).
+\]
+In one-step calculations at $\Delta t=0.005$, the two values of $(F_+-F_-)/\Delta t^2$ are $0.16454$ and $0.18265$, compared with limiting predictions $0.17065$ and $0.18945$. Exact frozen-velocity evaluation gives $0.16453$ and $0.18266$.
+
+\begin{table}[tb]
+\centering\small
+\caption{Matched feedback at the two saved checkpoints. $W_c$ is delivered carrier work through $t=14$. Flux means use $2\le t\le14$.}
+\label{tab:feedback}
+\begin{tabular}{lrrrr}
+\hline
+& \multicolumn{2}{c}{Seed 27} & \multicolumn{2}{c}{Seed 94}\\
+Continuation & $W_c$ & $\overline{\Pi_E(8)}$ & $W_c$ & $\overline{\Pi_E(8)}$\\
+\hline
+Ordinary / hard odd & $0$ & $0.022899$ & $0$ & $0.013270$\\
+Even & $0.438751$ & $0.024190$ & $0.452180$ & $0.018136$\\
+Finite odd & $0.049815$ & $0.021066$ & $0.053888$ & $0.014402$\\
+\hline
+\end{tabular}
+\end{table}
+
+In the matched runs at $\Delta t=0.04$, the even sector supplies about eight to nine times the fluid work of the finite odd sector (Table~\ref{tab:feedback}, Fig.~\ref{fig:feedback}). Its mean advective flux exceeds the finite odd value in each of three successive four-unit blocks for both seeds. The direction of the finite odd flux change relative to ordinary Navier--Stokes differs between seeds. The even flux also falls below ordinary flow in the last seed 27 block. Holding the reservoir force constant leaves its realized power free to vary. The odd comparison dissipates about $0.30$ energy units in each run, so the two signs deliver different energy to the fluid even though the driving amplitude is matched.
+
+The maximum combined energy budget residual is $2.67\times10^{-5}$. Halving the time step for seed 27 through $t=2$ changes the sampled flux by at most $4.33\times10^{-8}$ and delivered work by $1.29\times10^{-7}$. In the prescribed-velocity static problem, the odd/even force ratio is $0.20920$ on 12 sites and tends under ring refinement to $1-\tanh(\pi\sqrt{\gamma/\lambda})/(\pi\sqrt{\gamma/\lambda})=0.20648$. The coupled runs use 12 sites. They establish a force and transfer consequence for the specified reciprocal model, with the carrier law and its parameters still requiring independent physical validation.
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1,horizontal sep=14mm},
+  width=.45\linewidth,height=49mm,
+  tick label style={font=\footnotesize},
+  label style={font=\footnotesize},
+  title style={font=\small\bfseries},
+  legend style={draw=none,fill=white,font=\scriptsize,
+      at={(.98,.97)},anchor=north east,cells={anchor=west}},
+  grid=major,grid style={black!11},tick align=outside,axis line style={black!75}
+]
+\nextgroupplot[title={Energy delivered by the carrier},xlabel={Continuation time},ylabel={Cumulative work},xmin=0,xmax=14,ymin=-.03,ymax=.50,legend style={at={(.02,.97)},anchor=north west}]
+\addplot+[color=paperblue,line width=.95pt,mark=none] coordinates {(0,0) (0.2,0.0001190062) (0.4,0.00046956492) (0.6,0.0010600291) (0.8,0.0019155919) (1,0.0030686107) (1.2,0.004549925) (1.4,0.0063826367) (1.6,0.0085785517) (1.8,0.01113687) (2,0.014044817) (2.2,0.017279874) (2.4,0.020812779) (2.6,0.024610135) (2.8,0.028636189) (3,0.032854436) (3.2,0.037230082) (3.4,0.04173392) (3.6,0.046347191) (3.8,0.051066483) (4,0.055907624) (4.2,0.060906692) (4.4,0.066115928) (4.6,0.071594024) (4.8,0.077392405) (5,0.083539797) (5.2,0.090028283) (5.4,0.096806285) (5.6,0.10378393) (5.8,0.11084988) (6,0.11789286) (6.2,0.12482498) (6.4,0.13160606) (6.6,0.13826133) (6.8,0.14488655) (7,0.15163868) (7.2,0.15870744) (7.4,0.16626998) (7.6,0.17444491) (7.8,0.18326371) (8,0.19266578) (8.2,0.2025144) (8.4,0.21262762) (8.6,0.22281687) (8.8,0.23292226) (9,0.24283509) (9.2,0.25250552) (9.4,0.26193912) (9.6,0.2711842) (9.8,0.28031126) (10,0.28938959) (10.2,0.29846513) (10.4,0.30754451) (10.6,0.31659287) (10.8,0.32554834) (11,0.33434463) (11.2,0.34293083) (11.4,0.35128216) (11.6,0.35939993) (11.8,0.36730044) (12,0.37499732) (12.2,0.38248646) (12.4,0.3897422) (12.6,0.3967268) (12.8,0.40340754) (13,0.4097732) (13.2,0.41584444) (13.4,0.42167718) (13.6,0.42736024) (13.8,0.43300831) (14,0.43875076)};
+\addlegendentry{Seed 27, even}
+\addplot+[color=paperblue,line width=.95pt,dashed,mark=none] coordinates {(0,0) (0.2,0.00010353462) (0.4,0.00037544035) (0.6,0.00078541137) (0.8,0.0013160324) (1,0.0019528108) (1.2,0.0026803757) (1.4,0.003481466) (1.6,0.0043372713) (1.8,0.0052282516) (2,0.0061351069) (2.2,0.0070397735) (2.4,0.007926174) (2.6,0.0087803655) (2.8,0.0095900923) (3,0.010344251) (3.2,0.011032955) (3.4,0.011648539) (3.6,0.012187203) (3.8,0.012650851) (4,0.013048843) (4.2,0.013399026) (4.4,0.013726967) (4.6,0.014062939) (4.8,0.014437454) (5,0.014876722) (5.2,0.015398937) (5.4,0.016011497) (5.6,0.016709315) (5.8,0.017475054) (6,0.018281887) (6.2,0.019098185) (6.4,0.019893025) (6.6,0.020642084) (6.8,0.021333343) (7,0.021971007) (7.2,0.022575692) (7.4,0.023180055) (7.6,0.02382135) (7.8,0.024533308) (8,0.025339407) (8.2,0.026249295) (8.4,0.027258967) (8.6,0.028353952) (8.8,0.02951394) (9,0.030717298) (9.2,0.031944427) (9.4,0.033179507) (9.6,0.034410506) (9.8,0.035627665) (10,0.036821292) (10.2,0.037979763) (10.4,0.039088465) (10.6,0.040130241) (10.8,0.04108753) (11,0.041945524) (11.2,0.042695386) (11.4,0.043336984) (11.6,0.043880635) (11.8,0.044346977) (12,0.044764409) (12.2,0.045164426) (12.4,0.045575918) (12.6,0.04602005) (12.8,0.046507305) (13,0.047037161) (13.2,0.047599742) (13.4,0.048178516) (13.6,0.048753522) (13.8,0.049304662) (14,0.049814546)};
+\addlegendentry{Seed 27, odd}
+\addplot+[color=paperorange,line width=.95pt,mark=none] coordinates {(0,0) (0.2,5.4008838e-05) (0.4,0.00023935877) (0.6,0.0006043725) (0.8,0.0012008719) (1,0.0020748891) (1.2,0.0032641956) (1.4,0.0047978152) (1.6,0.0066946674) (1.8,0.0089611441) (2,0.011589216) (2.2,0.014556882) (2.4,0.017831596) (2.6,0.021376059) (2.8,0.02515529) (3,0.029143246) (3.2,0.033327034) (3.4,0.037707886) (3.6,0.042298828) (3.8,0.047119112) (4,0.052187152) (4.2,0.057515223) (4.4,0.063107519) (4.6,0.068960148) (4.8,0.075061233) (5,0.081390746) (5.2,0.087921118) (5.4,0.094619975) (5.6,0.10145607) (5.8,0.10840791) (6,0.11547086) (6.2,0.12265799) (6.4,0.12999252) (6.6,0.1374922) (6.8,0.14515159) (7,0.15293478) (7.2,0.16078379) (7.4,0.16863744) (7.6,0.17645108) (7.8,0.18420962) (8,0.19193292) (8.2,0.19967695) (8.4,0.20752861) (8.6,0.21558676) (8.8,0.22393099) (9,0.23259353) (9.2,0.24155199) (9.4,0.25074491) (9.6,0.26009545) (9.8,0.26952924) (10,0.2789831) (10.2,0.28840641) (10.4,0.29775752) (10.6,0.30699942) (10.8,0.31609947) (11,0.32503569) (11.2,0.33380615) (11.4,0.34243444) (11.6,0.35096686) (11.8,0.35946238) (12,0.36797851) (12.2,0.37655662) (12.4,0.38521124) (12.6,0.39392686) (12.8,0.40266137) (13,0.41135227) (13.2,0.41992592) (13.4,0.428315) (13.6,0.43648004) (13.8,0.44442182) (14,0.45218039)};
+\addlegendentry{Seed 94, even}
+\addplot+[color=paperorange,line width=.95pt,dashed,mark=none] coordinates {(0,0) (0.2,4.6794211e-05) (0.4,0.00018809827) (0.6,0.00043216366) (0.8,0.0007812143) (1,0.0012288069) (1.2,0.0017633964) (1.4,0.0023719522) (1.6,0.0030414975) (1.8,0.0037588371) (2,0.004509745) (2.2,0.0052787523) (2.4,0.0060499316) (2.6,0.0068084773) (2.8,0.0075427151) (3,0.0082459484) (3.2,0.0089173536) (3.4,0.0095615452) (3.6,0.010187004) (3.8,0.010803768) (4,0.011421058) (4.2,0.012045696) (4.4,0.012681806) (4.6,0.013331477) (4.8,0.013995716) (5,0.014675096) (5.2,0.01536975) (5.4,0.016078793) (5.6,0.016799722) (5.8,0.017528702) (6,0.018262135) (6.2,0.018998621) (6.4,0.019739904) (6.6,0.020490057) (6.8,0.021252917) (7,0.022028733) (7.2,0.022812085) (7.4,0.023592689) (7.6,0.024358783) (7.8,0.025101443) (8,0.025818139) (8.2,0.026514382) (8.4,0.027203024) (8.6,0.027901577) (8.8,0.028628467) (9,0.029399468) (9.2,0.030225442) (9.4,0.031111835) (9.6,0.032059566) (9.8,0.033066487) (10,0.034128767) (10.2,0.035241771) (10.4,0.03640024) (10.6,0.037597748) (10.8,0.038825764) (11,0.040072852) (11.2,0.041324674) (11.4,0.042565028) (11.6,0.043777501) (11.8,0.044946945) (12,0.046060301) (12.2,0.04710704) (12.4,0.048079968) (12.6,0.048976647) (12.8,0.049800547) (13,0.050560741) (13.2,0.051270114) (13.4,0.051943086) (13.6,0.052594105) (13.8,0.053237475) (14,0.053887887)};
+\addlegendentry{Seed 94, odd}
+\nextgroupplot[title={Change in forward flux},xlabel={Continuation time},ylabel={\(10^3(\Pi_{\rm even}-\Pi_{\rm odd})\)},xmin=0,xmax=14,ymin=-2.139,ymax=13.26]
+\addplot+[color=paperblue,line width=.95pt,mark=none] coordinates {(0,0) (0.2,0.00014694122) (0.4,0.00014779349) (0.6,-0.0019555903) (0.8,-0.0073105271) (1,-0.013730012) (1.2,-0.018033099) (1.4,-0.01634462) (1.6,0.00047783438) (1.8,0.047478478) (2,0.13976699) (2.2,0.27208087) (2.4,0.42023766) (2.6,0.57306069) (2.8,0.73527921) (3,0.88774944) (3.2,1.0178384) (3.4,1.1366287) (3.6,1.2572917) (3.8,1.3738322) (4,1.4620367) (4.2,1.5897748) (4.4,1.9237294) (4.6,2.5530083) (4.8,3.3391493) (5,4.0622292) (5.2,4.7288385) (5.4,5.2443751) (5.6,5.3187178) (5.8,5.1084804) (6,4.8893182) (6.2,4.8286602) (6.4,4.9543576) (6.6,5.1933637) (6.8,5.3095156) (7,5.0267468) (7.2,4.1389673) (7.4,2.7508662) (7.6,1.617061) (7.8,1.3134344) (8,1.7971606) (8.2,2.6880629) (8.4,3.4932568) (8.6,4.0195492) (8.8,4.2380184) (9,4.229532) (9.2,4.0347756) (9.4,3.7648924) (9.6,3.6248544) (9.8,3.7034486) (10,3.7778449) (10.2,3.5488756) (10.4,3.2362121) (10.6,3.290585) (10.8,3.6360672) (11,3.8520858) (11.2,3.854502) (11.4,3.8332187) (11.6,3.7699113) (11.8,3.563487) (12,3.3674098) (12.2,3.3015804) (12.4,3.0883461) (12.6,2.5299812) (12.8,2.1458103) (13,2.3936638) (13.2,2.9241052) (13.4,3.2986287) (13.6,3.564909) (13.8,3.7793758) (14,3.9307582)};
+\addlegendentry{Seed 27}
+\addplot+[color=paperorange,line width=.95pt,mark=none] coordinates {(0,0) (0.2,0.00011496399) (0.4,0.0012278414) (0.6,0.0042173663) (0.8,0.0077010771) (1,0.010625569) (1.2,0.015086432) (1.4,0.024750825) (1.6,0.043079755) (1.8,0.071111514) (2,0.11179641) (2.2,0.17812204) (2.4,0.27732591) (2.6,0.38034751) (2.8,0.44793348) (3,0.50266397) (3.2,0.61010714) (3.4,0.77720639) (3.6,0.9634434) (3.8,1.1452797) (4,1.3115843) (4.2,1.4438045) (4.4,1.5496842) (4.6,1.6273225) (4.8,1.6382355) (5,1.6461204) (5.2,1.8159727) (5.4,2.1574771) (5.6,2.4726377) (5.8,2.5435144) (6,2.4094554) (6.2,2.297476) (6.4,2.189807) (6.6,2.2202706) (6.8,2.7213024) (7,3.620285) (7.2,4.3934883) (7.4,4.6796972) (7.6,4.5738241) (7.8,4.3081491) (8,3.9067042) (8.2,3.4178653) (8.4,3.0215921) (8.6,2.880294) (8.8,3.0851394) (9,3.4773143) (9.2,3.8282153) (9.4,4.0959897) (9.6,4.3088177) (9.8,4.5181818) (10,4.7694173) (10.2,5.0763668) (10.4,5.4458708) (10.6,5.7796335) (10.8,5.9387448) (11,5.9523957) (11.2,6.0115477) (11.4,6.1922736) (11.6,6.2605657) (11.8,6.0715366) (12,5.8061698) (12.2,5.6455039) (12.4,5.5663897) (12.6,5.6548594) (12.8,5.9307885) (13,6.2540516) (13.2,6.6426864) (13.4,7.416232) (13.6,8.6211044) (13.8,9.8950496) (14,11.142955)};
+\addlegendentry{Seed 94}
+\addplot+[color=papermuted,line width=.95pt,dashed] coordinates {(0,0) (14,0)};
+\addlegendentry{Equal transfer}
+\end{groupplot}
+\end{tikzpicture}
+\caption{Matched coupled continuations. Left, cumulative work delivered to the fluid for the two finite sign sectors. Right, instantaneous difference in forward kinetic-energy flux across \(K=8\). The mean difference is positive in all six paired late blocks.}
+\label{fig:feedback}
+\end{figure}
+
+\subsection{Departure from near-steady shear}
+\label{sec:feedback-onset}
+
+We also start from the exact $R=40$ base shear plus a common divergence-free Fourier perturbation of RMS $2\times10^{-4}\|u_b\|_2$. We use the same carrier and standard forcing in the matched paths. The declared departure time is the first linearly interpolated crossing at which the RMS of $k_z\ne0$ velocity modes reaches $0.10\|u_b\|_2$ and remains above it for half a time unit. The added force acts on a $y$-dependent shear and cannot supply these modes directly.
+
+\begin{table}[tb]
+\centering\small
+\caption{First persistent crossing of the spanwise RMS threshold.}
+\label{tab:feedback-onset}
+\begin{tabular}{lrrrr}
+\hline
+Seed & Grid & Ordinary & Even & Finite odd\\
+\hline
+27 & $32^3$ & $3.89555$ & $3.83483$ & $3.87668$\\
+27 & $48^3$ & $3.85884$ & $3.79693$ & $3.83929$\\
+94 & $32^3$ & $4.20420$ & $4.17944$ & $4.21400$\\
+94 & $48^3$ & $4.16551$ & $4.13924$ & $4.17505$\\
+\hline
+\end{tabular}
+\end{table}
+
+Changing the grid and time step from $32^3$, $0.04$ to $48^3$, $0.025$ moves the absolute crossing times by about $0.04$. The fine paired shifts relative to ordinary flow are $-0.06190$ and $-0.02628$ for the even sign, and $-0.01954$ and $+0.00953$ for the odd sign. The directions are unchanged at $5\%$ and $20\%$ thresholds. On the $32^3$ grid, mean $\Pi_E(8)$ over $8\le t\le12$ is $0.01363/0.02689/0.01786$ for seed 27 and $0.01985/0.02802/0.02034$ for seed 94, ordered as in Table~\ref{tab:feedback-onset}. These late flux magnitudes were measured only on the coarse grid.
+
+The exact unperturbed contact solution consists of the original base plus $U_{\mathrm s}(t)b$, with $\dot U_{\mathrm s}=-9\nu U_{\mathrm s}+F_s$ and zero projected advection. Linearizing about this evolving shear reproduces every same-grid crossing above within $0.0031$ time units. The coupled model therefore shifts this finite-amplitude departure through the familiar instability of the modified measured shear. In the fixed carrier ring, the even branch occupies its coherent eigenspace and the odd branch already has $95.3\%$ of its carrier energy in the lowest eigenspace by $t=0.2$, rising to about $99.8\%$ by departure. This is redistribution in a fixed spectrum. A general criterion for the onset of turbulence remains open.
+
+\subsection{Which loops change during departure}
+
+We also tracked the topology of the measured vorticity during these departures. All fields were filtered at Gaussian length \(0.32\) and sampled every \(0.2\) time units on the same \(24^3\) lattice. In the excursion \(\omega_z\geq0.65B\), where \(B\) is the initial filtered shear's vorticity peak, the four initial layers have odd \(x\) and \(z\) windings. The first loss of every odd \(x\) loop occurred at \(t=5.0\) in all three seed-27 paths on \(32^3\) and at \(4.8\) on \(48^3\). For seed 94 on \(32^3\) it occurred at \(t=5.6,5.8,5.6\) in the ordinary, even, and odd paths. Full \(x\) eligibility persisted through the remaining observed time in each path. The events followed the ten-percent spanwise departures by \(0.94\)--\(1.62\) time units, with spanwise amplitudes already \(0.54\)--\(0.74\) of the initial shear RMS. The \(z\) bridges generally survived longer (Fig.~\ref{fig:onset}). In the ordinary seed-27 path, a \(y\) winding appeared after disruption of the shear layers, so at \(t=6\) the ambient rank was again two despite the loss of \(x\) winding. This change of directions was present on both solver grids.
+
+Percentile sets need an amplitude control near the exact shear. For seed 94, the initial perturbation at relative amplitude \(2\times10^{-4}\) splits tied planar scores and makes nearly \(20\%\) of the upper-quintile signed excursion \(x\)-eligible, while the fixed-amplitude set still has the four obstructed layers. We also used \(b_i=\max_{\gamma:\,w_i(\gamma)\ {\rm odd}}\min_{v\in\gamma}\omega_z(v)\) on the observation graph, the largest level preserving an odd loop in direction \(i\). It is \(1\)-Lipschitz in the maximum norm of the score and shows the later separation of \(x\) and \(z\) winding levels without a percentile cutoff. These statistics describe changing restrictions of a fixed sign character to observed vorticity excursions. The comparison graph acting back on the fluid is fixed throughout each run.
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1,horizontal sep=14mm},
+  width=.45\linewidth,height=49mm,
+  tick label style={font=\footnotesize},
+  label style={font=\footnotesize},
+  title style={font=\small\bfseries},
+  legend style={draw=none,fill=white,font=\scriptsize,
+      at={(.98,.97)},anchor=north east,cells={anchor=west}},
+  grid=major,grid style={black!11},tick align=outside,axis line style={black!75}
+]
+\nextgroupplot[title={Growth of spanwise motion},xlabel={Time from perturbed shear},ylabel={Spanwise RMS / base RMS},xmin=0,xmax=8,ymode=log,ymin=.00005,ymax=1.5,legend style={at={(.02,.97)},anchor=north west}]
+\addplot+[color=papermuted,line width=.95pt,mark=none] coordinates {(0,0.00017937687) (0.025,0.00017938251) (0.05,0.00018065066) (0.075,0.00018307069) (0.1,0.00018652084) (0.125,0.00019087571) (0.15,0.00019601271) (0.175,0.00020181691) (0.2,0.00020818418) (0.225,0.00021502278) (0.25,0.0002222538) (0.275,0.00022981077) (0.3,0.00023763884) (0.325,0.00024569359) (0.35,0.00025393986) (0.375,0.00026235051) (0.4,0.00027090531) (0.425,0.0002795899) (0.45,0.00028839495) (0.475,0.00029731533) (0.5,0.00030634955) (0.525,0.00031549921) (0.55,0.0003247686) (0.575,0.00033416443) (0.6,0.00034369555) (0.625,0.00035337281) (0.65,0.00036320897) (0.675,0.00037321862) (0.7,0.00038341816) (0.725,0.00039382575) (0.75,0.00040446134) (0.775,0.00041534664) (0.8,0.00042650517) (0.825,0.00043796219) (0.85,0.00044974479) (0.875,0.0004618818) (0.9,0.00047440386) (0.925,0.00048734341) (0.95,0.00050073468) (0.975,0.00051461375) (1,0.00052901855) (1.025,0.0005439889) (1.05,0.00055956661) (1.075,0.00057579549) (1.1,0.00059272147) (1.125,0.00061039267) (1.15,0.0006288595) (1.175,0.00064817478) (1.2,0.00066839384) (1.225,0.00068957464) (1.25,0.00071177793) (1.275,0.00073506735) (1.3,0.00075950958) (1.325,0.0007851745) (1.35,0.00081213534) (1.375,0.00084046885) (1.4,0.0008702555) (1.425,0.00090157962) (1.45,0.00093452966) (1.475,0.00096919838) (1.5,0.0010056831) (1.525,0.0010440859) (1.55,0.001084514) (1.575,0.0011270799) (1.6,0.0011719018) (1.625,0.0012191039) (1.65,0.0012688168) (1.675,0.0013211775) (1.7,0.0013763303) (1.725,0.001434427) (1.75,0.0014956272) (1.775,0.0015600989) (1.8,0.0016280187) (1.825,0.0016995728) (1.85,0.0017749571) (1.875,0.0018543779) (1.9,0.0019380524) (1.925,0.0020262095) (1.95,0.0021190902) (1.975,0.0022169485) (2,0.002320052) (2.025,0.0024286826) (2.05,0.0025431375) (2.075,0.0026637298) (2.1,0.0027907896) (2.125,0.0029246647) (2.15,0.0030657219) (2.175,0.0032143476) (2.2,0.0033709494) (2.225,0.0035359566) (2.25,0.0037098223) (2.275,0.0038930238) (2.3,0.0040860643) (2.325,0.0042894746) (2.35,0.0045038141) (2.375,0.0047296726) (2.4,0.0049676721) (2.425,0.0052184683) (2.45,0.0054827526) (2.475,0.005761254) (2.5,0.0060547411) (2.525,0.0063640242) (2.55,0.006689958) (2.575,0.0070334433) (2.6,0.0073954302) (2.625,0.0077769203) (2.65,0.0081789698) (2.675,0.0086026922) (2.7,0.0090492616) (2.725,0.009519916) (2.75,0.010015961) (2.775,0.010538772) (2.8,0.0110898) (2.825,0.011670575) (2.85,0.01228271) (2.875,0.012927905) (2.9,0.013607953) (2.925,0.014324744) (2.95,0.015080269) (2.975,0.015876629) (3,0.016716036) (3.025,0.017600826) (3.05,0.018533457) (3.075,0.01951652) (3.1,0.020552749) (3.125,0.021645021) (3.15,0.02279637) (3.175,0.024009993) (3.2,0.025289258) (3.225,0.026637711) (3.25,0.028059089) (3.275,0.029557327) (3.3,0.031136571) (3.325,0.032801182) (3.35,0.034555754) (3.375,0.03640512) (3.4,0.038354367) (3.425,0.040408845) (3.45,0.042574179) (3.475,0.044856286) (3.5,0.047261381) (3.525,0.049795994) (3.55,0.052466981) (3.575,0.05528154) (3.6,0.058247216) (3.625,0.061371922) (3.65,0.064663944) (3.675,0.068131957) (3.7,0.071785029) (3.725,0.075632635) (3.75,0.079684659) (3.775,0.083951405) (3.8,0.088443589) (3.825,0.093172346) (3.85,0.098149221) (3.875,0.10338616) (3.9,0.10889549) (3.925,0.11468989) (3.95,0.12078238) (3.975,0.12718626) (4,0.13391506) (4.025,0.14098248) (4.05,0.14840231) (4.075,0.15618831) (4.1,0.16435414) (4.125,0.17291314) (4.15,0.18187826) (4.175,0.19126178) (4.2,0.20107513) (4.225,0.21132861) (4.25,0.22203111) (4.275,0.23318975) (4.3,0.24480951) (4.325,0.25689282) (4.35,0.26943906) (4.375,0.2824441) (4.4,0.29589972) (4.425,0.30979303) (4.45,0.32410591) (4.475,0.33881439) (4.5,0.35388802) (4.525,0.36928936) (4.55,0.38497347) (4.575,0.40088749) (4.6,0.41697039) (4.625,0.43315288) (4.65,0.44935753) (4.675,0.46549916) (4.7,0.48148552) (4.725,0.49721828) (4.75,0.51259433) (4.775,0.52750737) (4.8,0.54184981) (4.825,0.55551479) (4.85,0.56839837) (4.875,0.58040172) (4.9,0.59143327) (4.925,0.60141056) (4.95,0.61026199) (4.975,0.61792815) (5,0.6243628) (5.025,0.62953354) (5.05,0.63342208) (5.075,0.63602429) (5.1,0.63734996) (5.125,0.63742232) (5.15,0.63627756) (5.175,0.63396405) (5.2,0.63054167) (5.225,0.62608093) (5.25,0.62066204) (5.275,0.61437392) (5.3,0.607313) (5.325,0.59958193) (5.35,0.59128805) (5.375,0.58254172) (5.4,0.57345445) (5.425,0.56413694) (5.45,0.55469704) (5.475,0.54523767) (5.5,0.53585492) (5.525,0.52663629) (5.55,0.51765916) (5.575,0.50898961) (5.6,0.50068172) (5.625,0.49277711) (5.65,0.48530508) (5.675,0.47828311) (5.7,0.47171769) (5.725,0.4656056) (5.75,0.45993546) (5.775,0.4546894) (5.8,0.44984491) (5.825,0.44537666) (5.85,0.44125815) (5.875,0.43746318) (5.9,0.43396698) (5.925,0.43074704) (5.95,0.4277835) (5.975,0.42505934) (6,0.42256014) (6.025,0.42027373) (6.05,0.41818963) (6.075,0.4162985) (6.1,0.41459156) (6.125,0.41306014) (6.15,0.41169522) (6.175,0.41048724) (6.2,0.40942587) (6.225,0.40849996) (6.25,0.40769757) (6.275,0.40700605) (6.3,0.40641216) (6.325,0.40590227) (6.35,0.40546255) (6.375,0.40507919) (6.4,0.40473862) (6.425,0.40442774) (6.45,0.40413409) (6.475,0.40384607) (6.5,0.40355305) (6.525,0.40324556) (6.55,0.40291537) (6.575,0.40255556) (6.6,0.40216062) (6.625,0.4017264) (6.65,0.4012502) (6.675,0.40073068) (6.7,0.40016781) (6.725,0.39956283) (6.75,0.39891813) (6.775,0.39823714) (6.8,0.39752422) (6.825,0.39678451) (6.85,0.39602378) (6.875,0.39524833) (6.9,0.39446477) (6.925,0.39367995) (6.95,0.39290077) (6.975,0.39213408) (7,0.39138652) (7.025,0.39066444) (7.05,0.38997378) (7.075,0.38931997) (7.1,0.38870788) (7.125,0.38814173) (7.15,0.38762506) (7.175,0.3871607) (7.2,0.38675074) (7.225,0.38639651) (7.25,0.38609859) (7.275,0.38585684) (7.3,0.38567036) (7.325,0.38553757) (7.35,0.38545619) (7.375,0.38542332) (7.4,0.38543543) (7.425,0.38548846) (7.45,0.38557782) (7.475,0.38569852) (7.5,0.38584516) (7.525,0.38601207) (7.55,0.38619336) (7.575,0.38638303) (7.6,0.38657505) (7.625,0.38676342) (7.65,0.38694234) (7.675,0.38710622) (7.7,0.38724981) (7.725,0.38736825) (7.75,0.38745717) (7.775,0.38751268) (7.8,0.38753148) (7.825,0.38751084) (7.85,0.38744864) (7.875,0.38734337) (7.9,0.38719411) (7.925,0.38700052) (7.95,0.38676282) (7.975,0.38648174) (8,0.38615849)};
+\addlegendentry{Ordinary}
+\addplot+[color=paperblue,line width=.95pt,mark=none] coordinates {(0,0.00017937687) (0.025,0.00017938251) (0.05,0.00018065066) (0.075,0.00018307066) (0.1,0.00018652075) (0.125,0.0001908755) (0.15,0.0001960123) (0.175,0.0002018162) (0.2,0.00020818304) (0.225,0.00021502109) (0.25,0.0002222514) (0.275,0.00022980753) (0.3,0.00023763461) (0.325,0.00024568825) (0.35,0.0002539333) (0.375,0.00026234266) (0.4,0.00027089611) (0.425,0.00027957937) (0.45,0.00028838313) (0.475,0.00029730236) (0.5,0.00030633564) (0.525,0.00031548466) (0.55,0.00032475383) (0.575,0.00033414998) (0.6,0.00034368212) (0.625,0.00035336126) (0.65,0.00036320037) (0.675,0.00037321426) (0.7,0.00038341959) (0.725,0.0003938348) (0.75,0.00040448017) (0.775,0.00041537779) (0.8,0.00042655157) (0.825,0.00043802724) (0.85,0.00044983239) (0.875,0.00046199641) (0.9,0.00047455056) (0.925,0.00048752794) (0.95,0.00050096353) (0.975,0.00051489418) (1,0.0005293587) (1.025,0.00054439784) (1.05,0.00056005441) (1.075,0.00057637332) (1.1,0.00059340166) (1.125,0.0006111888) (1.15,0.0006297865) (1.175,0.00064924903) (1.2,0.00066963324) (1.225,0.00069099879) (1.25,0.00071340818) (1.275,0.00073692697) (1.3,0.00076162389) (1.325,0.00078757101) (1.35,0.00081484393) (1.375,0.00084352194) (1.4,0.00087368824) (1.425,0.0009054301) (1.45,0.00093883913) (1.475,0.00097401152) (1.5,0.0010110483) (1.525,0.0010500554) (1.55,0.0010911446) (1.575,0.0011344328) (1.6,0.0011800434) (1.625,0.0012281059) (1.65,0.0012787569) (1.675,0.0013321398) (1.7,0.0013884059) (1.725,0.0014477143) (1.75,0.001510233) (1.775,0.0015761386) (1.8,0.0016456176) (1.825,0.0017188664) (1.85,0.0017960923) (1.875,0.0018775139) (1.9,0.0019633619) (1.925,0.0020538796) (1.95,0.0021493238) (1.975,0.0022499657) (2,0.0023560916) (2.025,0.0024680037) (2.05,0.0025860212) (2.075,0.0027104811) (2.1,0.0028417397) (2.125,0.002980173) (2.15,0.0031261785) (2.175,0.0032801761) (2.2,0.0034426095) (2.225,0.0036139476) (2.25,0.003794686) (2.275,0.0039853486) (2.3,0.0041864888) (2.325,0.0043986921) (2.35,0.0046225771) (2.375,0.0048587977) (2.4,0.0051080456) (2.425,0.0053710519) (2.45,0.0056485897) (2.475,0.0059414763) (2.5,0.0062505763) (2.525,0.0065768037) (2.55,0.0069211254) (2.575,0.0072845636) (2.6,0.0076681997) (2.625,0.0080731773) (2.65,0.0085007062) (2.675,0.0089520659) (2.7,0.0094286096) (2.725,0.0099317692) (2.75,0.010463059) (2.775,0.011024081) (2.8,0.011616529) (2.825,0.012242198) (2.85,0.012902982) (2.875,0.013600889) (2.9,0.014338041) (2.925,0.015116684) (2.95,0.015939194) (2.975,0.016808082) (3,0.017726008) (3.025,0.018695785) (3.05,0.019720386) (3.075,0.02080296) (3.1,0.021946834) (3.125,0.02315553) (3.15,0.024432771) (3.175,0.025782494) (3.2,0.027208864) (3.225,0.028716283) (3.25,0.030309406) (3.275,0.031993151) (3.3,0.033772719) (3.325,0.035653605) (3.35,0.037641611) (3.375,0.039742869) (3.4,0.041963852) (3.425,0.044311391) (3.45,0.046792696) (3.475,0.04941537) (3.5,0.05218743) (3.525,0.055117321) (3.55,0.058213938) (3.575,0.06148664) (3.6,0.064945267) (3.625,0.068600158) (3.65,0.072462164) (3.675,0.07654266) (3.7,0.080853555) (3.725,0.085407298) (3.75,0.090216883) (3.775,0.095295845) (3.8,0.10065825) (3.825,0.10631868) (3.85,0.11229222) (3.875,0.11859439) (3.9,0.12524114) (3.925,0.13224874) (3.95,0.13963373) (3.975,0.14741281) (4,0.15560271) (4.025,0.16422003) (4.05,0.17328105) (4.075,0.18280153) (4.1,0.19279641) (4.125,0.20327956) (4.15,0.21426334) (4.175,0.22575827) (4.2,0.23777252) (4.225,0.25031141) (4.25,0.26337681) (4.275,0.27696653) (4.3,0.29107361) (4.325,0.30568563) (4.35,0.32078392) (4.375,0.33634282) (4.4,0.35232895) (4.425,0.36870053) (4.45,0.38540678) (4.475,0.40238754) (4.5,0.41957299) (4.525,0.4368837) (4.55,0.45423097) (4.575,0.47151751) (4.6,0.48863848) (4.625,0.50548297) (4.65,0.52193576) (4.675,0.53787941) (4.7,0.55319657) (4.725,0.56777241) (4.75,0.58149706) (4.775,0.59426786) (4.8,0.60599156) (4.825,0.61658606) (4.85,0.62598189) (4.875,0.63412337) (4.9,0.64096929) (4.925,0.64649331) (4.95,0.65068401) (4.975,0.65354468) (5,0.65509289) (5.025,0.65535997) (5.05,0.65439032) (5.075,0.65224076) (5.1,0.64897978) (5.125,0.64468677) (5.15,0.63945113) (5.175,0.63337123) (5.2,0.62655318) (5.225,0.61910931) (5.25,0.61115651) (5.275,0.6028142) (5.3,0.59420221) (5.325,0.58543838) (5.35,0.57663609) (5.375,0.56790184) (5.4,0.55933283) (5.425,0.55101494) (5.45,0.54302108) (5.475,0.53541023) (5.5,0.52822701) (5.525,0.52150208) (5.55,0.51525294) (5.575,0.50948521) (5.6,0.5041941) (5.625,0.49936604) (5.65,0.49498037) (5.675,0.49101095) (5.7,0.48742783) (5.725,0.48419861) (5.75,0.48128973) (5.775,0.4786675) (5.8,0.47629889) (5.825,0.4741523) (5.85,0.4721982) (5.875,0.47040966) (5.9,0.46876283) (5.925,0.46723711) (5.95,0.46581531) (5.975,0.46448345) (6,0.46323048) (6.025,0.46204783) (6.05,0.46092894) (6.075,0.45986873) (6.1,0.45886315) (6.125,0.45790877) (6.15,0.45700247) (6.175,0.45614117) (6.2,0.45532163) (6.225,0.45454032) (6.25,0.4537933) (6.275,0.45307615) (6.3,0.45238396) (6.325,0.45171137) (6.35,0.4510526) (6.375,0.4504016) (6.4,0.44975215) (6.425,0.44909804) (6.45,0.4484332) (6.475,0.44775187) (6.5,0.44704875) (6.525,0.44631914) (6.55,0.44555902) (6.575,0.44476521) (6.6,0.44393542) (6.625,0.44306832) (6.65,0.44216357) (6.675,0.44122182) (6.7,0.44024469) (6.725,0.4392347) (6.75,0.43819522) (6.775,0.43713033) (6.8,0.43604473) (6.825,0.43494361) (6.85,0.43383252) (6.875,0.43271723) (6.9,0.43160359) (6.925,0.43049746) (6.95,0.42940451) (6.975,0.4283302) (7,0.42727964) (7.025,0.42625752) (7.05,0.42526808) (7.075,0.42431506) (7.1,0.42340167) (7.125,0.42253058) (7.15,0.42170394) (7.175,0.4209234) (7.2,0.42019011) (7.225,0.41950476) (7.25,0.41886761) (7.275,0.41827849) (7.3,0.41773684) (7.325,0.41724169) (7.35,0.41679169) (7.375,0.41638508) (7.4,0.41601975) (7.425,0.41569321) (7.45,0.41540267) (7.475,0.41514506) (7.5,0.41491712) (7.525,0.41471544) (7.55,0.41453655) (7.575,0.41437699) (7.6,0.41423339) (7.625,0.41410245) (7.65,0.41398109) (7.675,0.41386639) (7.7,0.41375566) (7.725,0.41364641) (7.75,0.41353643) (7.775,0.4134237) (7.8,0.41330646) (7.825,0.41318314) (7.85,0.41305239) (7.875,0.41291306) (7.9,0.41276417) (7.925,0.41260494) (7.95,0.41243475) (7.975,0.41225313) (8,0.41205976)};
+\addlegendentry{Even sign}
+\addplot+[color=paperorange,line width=.95pt,dashed,mark=none] coordinates {(0,0.00017937687) (0.025,0.00017938251) (0.05,0.00018065066) (0.075,0.00018307066) (0.1,0.00018652076) (0.125,0.00019087552) (0.15,0.00019601233) (0.175,0.00020181626) (0.2,0.00020818316) (0.225,0.00021502127) (0.25,0.00022225168) (0.275,0.00022980793) (0.3,0.00023763516) (0.325,0.00024568897) (0.35,0.00025393422) (0.375,0.00026234379) (0.4,0.00027089748) (0.425,0.00027958098) (0.45,0.00028838498) (0.475,0.00029730443) (0.5,0.00030633788) (0.525,0.00031548701) (0.55,0.0003247562) (0.575,0.00033415224) (0.6,0.00034368409) (0.625,0.00035336273) (0.65,0.00036320105) (0.675,0.00037321382) (0.7,0.00038341759) (0.725,0.00039383072) (0.75,0.00040447339) (0.775,0.00041536757) (0.8,0.00042653701) (0.825,0.00043800731) (0.85,0.00044980586) (0.875,0.00046196187) (0.9,0.00047450636) (0.925,0.00048747219) (0.95,0.00050089405) (0.975,0.00051480849) (1,0.00052925398) (1.025,0.00054427091) (1.05,0.00055990166) (1.075,0.00057619069) (1.1,0.00059318459) (1.125,0.0006109322) (1.15,0.00062948468) (1.175,0.00064889566) (1.2,0.00066922129) (1.225,0.00069052045) (1.25,0.00071285481) (1.275,0.00073628902) (1.3,0.00076089081) (1.325,0.00078673117) (1.35,0.00081388454) (1.375,0.0008424289) (1.4,0.00087244605) (1.425,0.00090402175) (1.45,0.00093724593) (1.475,0.00097221296) (1.5,0.0010090219) (1.525,0.0010477765) (1.55,0.0010885861) (1.575,0.0011315652) (1.6,0.0011768341) (1.625,0.0012245196) (1.65,0.0012747544) (1.675,0.0013276787) (1.7,0.0013834394) (1.725,0.0014421915) (1.75,0.0015040979) (1.775,0.00156933) (1.8,0.0016380685) (1.825,0.0017105036) (1.85,0.0017868356) (1.875,0.0018672755) (1.9,0.0019520458) (1.925,0.0020413806) (1.95,0.0021355272) (1.975,0.0022347456) (2,0.0023393105) (2.025,0.0024495111) (2.05,0.0025656526) (2.075,0.0026880566) (2.1,0.0028170625) (2.125,0.002953028) (2.15,0.0030963305) (2.175,0.0032473682) (2.2,0.0034065608) (2.225,0.0035743514) (2.25,0.0037512071) (2.275,0.0039376209) (2.3,0.0041341128) (2.325,0.0043412314) (2.35,0.0045595555) (2.375,0.0047896957) (2.4,0.0050322965) (2.425,0.0052880375) (2.45,0.0055576361) (2.475,0.0058418491) (2.5,0.006141475) (2.525,0.0064573565) (2.55,0.0067903824) (2.575,0.0071414911) (2.6,0.0075116723) (2.625,0.0079019705) (2.65,0.0083134879) (2.675,0.0087473873) (2.7,0.0092048959) (2.725,0.0096873085) (2.75,0.010195991) (2.775,0.010732386) (2.8,0.011298014) (2.825,0.01189448) (2.85,0.012523477) (2.875,0.013186794) (2.9,0.013886314) (2.925,0.014624027) (2.95,0.015402032) (2.975,0.016222543) (3,0.017087896) (3.025,0.018000555) (3.05,0.018963119) (3.075,0.019978331) (3.1,0.021049083) (3.125,0.022178425) (3.15,0.023369574) (3.175,0.024625923) (3.2,0.025951048) (3.225,0.027348722) (3.25,0.028822919) (3.275,0.03037783) (3.3,0.032017872) (3.325,0.033747698) (3.35,0.035572209) (3.375,0.03749657) (3.4,0.039526217) (3.425,0.041666873) (3.45,0.043924561) (3.475,0.046305617) (3.5,0.048816705) (3.525,0.051464826) (3.55,0.05425734) (3.575,0.057201972) (3.6,0.060306828) (3.625,0.063580409) (3.65,0.067031622) (3.675,0.070669791) (3.7,0.074504665) (3.725,0.078546429) (3.75,0.082805709) (3.775,0.087293571) (3.8,0.092021526) (3.825,0.097001518) (3.85,0.10224592) (3.875,0.10776752) (3.9,0.11357948) (3.925,0.11969533) (3.95,0.12612891) (3.975,0.13289429) (4,0.14000576) (4.025,0.1474777) (4.05,0.15532448) (4.075,0.16356035) (4.1,0.17219927) (4.125,0.18125475) (4.15,0.19073964) (4.175,0.20066589) (4.2,0.21104426) (4.225,0.221884) (4.25,0.23319251) (4.275,0.24497492) (4.3,0.25723366) (4.325,0.26996793) (4.35,0.28317319) (4.375,0.2968406) (4.4,0.31095639) (4.425,0.32550124) (4.45,0.34044971) (4.475,0.35576955) (4.5,0.37142124) (4.525,0.38735747) (4.55,0.40352276) (4.575,0.41985331) (4.6,0.43627696) (4.625,0.45271341) (4.65,0.46907477) (4.675,0.48526633) (4.7,0.5011877) (4.725,0.51673418) (4.75,0.53179852) (4.775,0.54627275) (4.8,0.56005026) (4.825,0.57302794) (4.85,0.58510827) (4.875,0.59620124) (4.9,0.60622623) (4.925,0.61511345) (4.95,0.62280522) (4.975,0.6292569) (5,0.63443744) (5.025,0.63832975) (5.05,0.6409307) (5.075,0.64225102) (5.1,0.64231489) (5.125,0.64115952) (5.15,0.63883454) (5.175,0.63540137) (5.2,0.63093241) (5.225,0.6255102) (5.25,0.61922639) (5.275,0.61218054) (5.3,0.60447871) (5.325,0.59623184) (5.35,0.58755385) (5.375,0.57855961) (5.4,0.5693627) (5.425,0.56007319) (5.45,0.5507954) (5.475,0.5416258) (5.5,0.53265119) (5.525,0.52394711) (5.55,0.51557678) (5.575,0.50759038) (5.6,0.50002495) (5.625,0.49290475) (5.65,0.48624215) (5.675,0.4800389) (5.7,0.47428776) (5.725,0.46897422) (5.75,0.46407827) (5.775,0.45957613) (5.8,0.45544186) (5.825,0.45164865) (5.85,0.44817006) (5.875,0.4449808) (5.9,0.44205734) (5.925,0.43937829) (5.95,0.43692449) (5.975,0.434679) (6,0.43262695) (6.025,0.43075534) (6.05,0.42905271) (6.075,0.42750885) (6.1,0.42611443) (6.125,0.42486073) (6.15,0.42373927) (6.175,0.42274158) (6.2,0.42185897) (6.225,0.42108239) (6.25,0.42040229) (6.275,0.41980861) (6.3,0.41929078) (6.325,0.41883778) (6.35,0.41843829) (6.375,0.4180808) (6.4,0.41775384) (6.425,0.41744614) (6.45,0.41714685) (6.475,0.41684576) (6.5,0.41653346) (6.525,0.41620151) (6.55,0.41584255) (6.575,0.41545044) (6.6,0.41502024) (6.625,0.41454829) (6.65,0.4140322) (6.675,0.4134708) (6.7,0.41286407) (6.725,0.41221312) (6.75,0.41152004) (6.775,0.41078785) (6.8,0.41002034) (6.825,0.40922201) (6.85,0.4083979) (6.875,0.4075535) (6.9,0.40669463) (6.925,0.40582729) (6.95,0.40495757) (6.975,0.40409153) (7,0.40323509) (7.025,0.40239396) (7.05,0.40157351) (7.075,0.40077872) (7.1,0.40001412) (7.125,0.39928371) (7.15,0.39859093) (7.175,0.39793865) (7.2,0.3973291) (7.225,0.39676388) (7.25,0.39624396) (7.275,0.3957697) (7.3,0.39534084) (7.325,0.39495654) (7.35,0.3946154) (7.375,0.39431551) (7.4,0.3940545) (7.425,0.39382959) (7.45,0.39363762) (7.475,0.39347514) (7.5,0.39333845) (7.525,0.39322367) (7.55,0.3931268) (7.575,0.39304379) (7.6,0.39297058) (7.625,0.3929032) (7.65,0.39283777) (7.675,0.3927706) (7.7,0.39269821) (7.725,0.3926174) (7.75,0.39252524) (7.775,0.39241915) (7.8,0.39229689) (7.825,0.39215655) (7.85,0.39199662) (7.875,0.39181594) (7.9,0.39161368) (7.925,0.39138939) (7.95,0.39114289) (7.975,0.39087435) (8,0.39058416)};
+\addlegendentry{Odd sign}
+\addplot+[color=papergreen,line width=.95pt,dotted] coordinates {(0,0.1) (8,0.1)};
+\addlegendentry{Departure threshold}
+\nextgroupplot[title={A later change in winding},xlabel={Time from perturbed shear},ylabel={Odd-winding threshold / base peak},xmin=0,xmax=8,ymin=.1,ymax=1.12,legend style={at={(.02,.04)},anchor=south west}]
+\addplot+[color=paperblue,line width=.95pt,mark=none] coordinates {(0,0.86605825) (0.2,0.86726986) (0.4,0.87099988) (0.6,0.87690982) (0.8,0.88465168) (1,0.89403736) (1.2,0.90482284) (1.4,0.91679656) (1.6,0.92971057) (1.8,0.94321783) (2,0.95715641) (2.2,0.97130691) (2.4,0.98543383) (2.6,0.99927937) (2.8,1.0125298) (3,1.0247614) (3.2,1.0353447) (3.4,1.0432581) (3.6,1.0474875) (3.8,1.0471185) (4,1.0355027) (4.2,1.002968) (4.4,0.93252734) (4.6,0.7920607) (4.8,0.58981399) (5,0.37803797) (5.2,0.20381945) (5.4,-0.024658597) (5.6,-0.22073219) (5.8,-0.2622835) (6,-0.26062076) (6.2,-0.27023106) (6.4,-0.2426346) (6.6,0.0018508942) (6.8,0.20377624) (7,0.34589606) (7.2,0.32379252) (7.4,0.2963553) (7.6,0.3300072) (7.8,0.42520833) (8,0.44003452)};
+\addlegendentry{Odd x winding}
+\addplot+[color=paperorange,line width=.95pt,dashed,mark=none] coordinates {(0,0.86606761) (0.2,0.86734088) (0.4,0.87103866) (0.6,0.87686093) (0.8,0.88462436) (1,0.89401438) (1.2,0.90482284) (1.4,0.91673565) (1.6,0.92957221) (1.8,0.94310857) (2,0.95714862) (2.2,0.97151386) (2.4,0.98604028) (2.6,1.0005723) (2.8,1.0149513) (3,1.0293163) (3.2,1.0452816) (3.4,1.0629037) (3.6,1.0834021) (3.8,1.1087416) (4,1.1425033) (4.2,1.1896371) (4.4,1.2532882) (4.6,1.2386889) (4.8,1.1008399) (5,0.95955561) (5.2,0.826158) (5.4,0.8012489) (5.6,0.80824545) (5.8,0.7747327) (6,0.79321324) (6.2,0.76494729) (6.4,0.69198019) (6.6,0.65805241) (6.8,0.63740342) (7,0.65072629) (7.2,0.67225651) (7.4,0.69386116) (7.6,0.70135961) (7.8,0.68557046) (8,0.66006638)};
+\addlegendentry{Odd z winding}
+\addplot+[color=papergreen,line width=.95pt,dotted] coordinates {(0,0.65) (8,0.65)};
+\addlegendentry{Declared physical cut}
+\end{groupplot}
+\end{tikzpicture}
+\caption{Near-steady restarts, seed 27 on \(48^3\). Left, onset criterion based on energy in \(k_z\ne0\) modes. Right, the highest vorticity level admitting each odd loop in the even feedback branch. Crossing below the declared cut removes that odd loop from the selected regions. The loop criterion changes after the spanwise departure in these runs.}
+\label{fig:onset}
+\end{figure}
+
+\section{Discussion and outlook}
+\label{sec:outlook}
+
+The regional lift defines which coherent exchanges are allowed for a fixed carrier and comparison. To evaluate its force, one also needs the part of the signed carrier overlap that survives averaging. Pipe data make this distinction observable. A shell can miss an axial connection in the volume, and an instantaneous transformation can preserve the full excursion topology and drag while reversing the transfer. The ordinary shear and energy budgets constrain the transformed flow. A hard obstruction alone cannot account for where most of the measured pipe production occurs. In the coupled periodic runs, the sign affects both carrier work and downstream flux for the imposed law. These differences follow in part from a change in the power accepted from the reservoir at the same drive amplitude. Comparisons at matched realized power would further separate changes in energy supply from changes in the distribution of transfer.
+
+Finite compliance weakens the effect of a small connecting set. Suppose removing links \(B\) makes a component balanced and that \(\sigma\) is its unit sign field on the retained graph. Then its comparison energy in Eq.~\eqref{eq:signed-form} is at most \(4\sum_{B}w_{ij}\), while its squared norm is the component volume \(\mu\). For real \(p\geq0\), testing the positive resolvent in Eq.~\eqref{eq:carrier-admittance} on \(\sigma\) yields
+\[
+ \widehat M_s(p)\geq
+ \frac{g^2|\langle\sigma,c\rangle|^2}
+ {(p+\gamma)\mu+4\kappa\sum_B w_{ij}} .
+\]
+Thus a weak bridge can restore a nontrivial loop without eliminating the finite response. Both the conductance of the bridge and the signed carrier overlap have to be measured or predicted. This provides a distinction between the topology of a selected region and the stiffness of the force law.
+
+The forced calculations cover modest Reynolds numbers and finite intervals. They identify persistent forward transfer and three-dimensional dynamics, while the measured scale ranges have no plateau from which to infer a universal inertial law. The pipe volume comparisons use individual states of independently published simulations. The seven mean profiles constrain drag and production but cannot supply time series of volumetric winding. The held-out periodic forecast shows that rank can help in some windows and offers no consistent improvement beyond a flux history. These constraints suggest testing comparison rules against a matched energy ledger and weighted stress before asking them to predict an onset time. Independent forcings, wall shapes, and sampled pipe histories are needed to distinguish a useful closure from a diagnostic that mostly follows the measured flow.
+
+At large scales, if a measured regional scalar has integrable covariance, its volume-mean variance is bounded by the covariance integral divided by the averaging volume. This allows fine regional distinctions to coexist with a continuous effective field. A loop comparison can in principle persist if a physically coupled carrier retains its transport phase. Neither the origin of the continuum nor a hierarchy of recurring changes in physical topology has been derived in the present model.
+
+\paragraph{Data and reproducibility.}
+The \href{https://github.com/seryoga1991/hidden-geometry-fluid-exchange}{public source repository} contains solver scripts, recorded diagnostics, sign-graph checks, and the manuscript source with vector plots. The ideal and steady comparisons use the same measured geometry as their matched perturbations. The pipe profiles and restart fields are publicly archived by the original providers \cite{pipedata,openpipe5300,openpipe1900}. The regional lift, coupled tests, and reanalysis in this manuscript are separate from the original pipe simulations.
+
+\paragraph{Licenses.}
+The manuscript is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The accompanying original numerical code is licensed under the \href{https://opensource.org/license/mit}{MIT License}. Third-party data retain their original attribution and terms.
+
+\begin{thebibliography}{16}
+\bibitem{goubault} J. Goubault-Larrecq, \emph{Non-Hausdorff Topology and Domain Theory}, Cambridge University Press (2013).
+\href{https://www.cambridge.org/core/books/nonhausdorff-topology-and-domain-theory/47A93B1951D60717E2E71030CB0A4441}{Publisher page}.
+\bibitem{arnoldkhesin} V. I. Arnold and B. A. Khesin, \emph{Topological Methods in Hydrodynamics}, 2nd ed., Springer (2021).
+\href{https://doi.org/10.1007/978-3-030-74278-2}{DOI}.
+\bibitem{eyinkcirculation} G. L. Eyink, Cascade of circulations in fluid turbulence, \emph{Phys. Rev. E} \textbf{74}, 066302 (2006).
+\href{https://doi.org/10.1103/PhysRevE.74.066302}{DOI}.
+\bibitem{kramar} M. Kramár et al., Analysis of Kolmogorov flow and Rayleigh--Bénard convection using persistent homology, \emph{Physica D} \textbf{334}, 82--98 (2016).
+\href{https://doi.org/10.1016/j.physd.2016.02.003}{DOI}.
+\bibitem{fik} K. Fukagata, K. Iwamoto, and N. Kasagi, Contribution of Reynolds stress distribution to the skin friction in wall-bounded flows, \emph{Phys. Fluids} \textbf{14}, L73--L76 (2002).
+\href{https://doi.org/10.1063/1.1516779}{DOI}.
+\bibitem{stylianou} F. S. Stylianou, R. Pecnik, and S. C. Kassinos, Analyzing a turbulent pipe flow via the one-point structure tensors, \emph{Comput. Fluids} \textbf{140}, 450--477 (2016).
+\href{https://doi.org/10.1016/j.compfluid.2016.10.010}{DOI}.
+\bibitem{saintvenant} B. Bogosel and D. Bucur, On the polygonal Faber--Krahn inequality, \emph{J. Éc. polytech. Math.} \textbf{11}, 43--119 (2024). See the discussion of the Saint-Venant torsion inequality.
+\href{https://doi.org/10.5802/jep.250}{DOI}.
+\bibitem{chandler} G. J. Chandler and R. R. Kerswell, Simple invariant solutions embedded in 2D Kolmogorov turbulence, \emph{J. Fluid Mech.} \textbf{722}, 554--595 (2013).
+\href{https://arxiv.org/abs/1207.4682}{Author manuscript}.
+\bibitem{musacchio} S. Musacchio and G. Boffetta, Turbulent channel without boundaries: The periodic Kolmogorov flow, \emph{Phys. Rev. E} \textbf{89}, 023004 (2014).
+\href{https://doi.org/10.1103/PhysRevE.89.023004}{DOI}.
+\bibitem{cameron} A. Cameron, A. Alexakis, and M.-E. Brachet, Large-scale instabilities of helical flows, \emph{Phys. Rev. Fluids} \textbf{1}, 063601 (2016).
+\href{https://doi.org/10.1103/PhysRevFluids.1.063601}{DOI}.
+\bibitem{pirozzoli} S. Pirozzoli et al., One-point statistics for turbulent pipe flow up to \(Re_\tau\approx6000\), \emph{J. Fluid Mech.} \textbf{926}, A28 (2021).
+\href{https://doi.org/10.1017/jfm.2021.727}{DOI}.
+\bibitem{pipedata} Sapienza CFD Group, turbulent pipe flow DNS profiles and fields.
+\href{https://newton.dma.uniroma1.it/pipe/}{Data archive}.
+\bibitem{openpipe5300} A. P. Willis, Openpipeflow turbulent restart, \(Re_b=5300\), periodic length \(5D\).
+\href{https://www.openpipeflow.org/index.php?title=File:Re5300.Retau180.5D.tgz}{Data archive}.
+\bibitem{openpipe1900} A. P. Willis, Openpipeflow localized-puff restart, \(Re_b=1900\).
+\href{https://www.openpipeflow.org/index.php?title=File:Re1900a0.0625.tgz}{Data archive}.
+\end{thebibliography}
+\appendix
+\section{Numerical implementation and reproduction}
+\label{app:reproduce}
+
+The accompanying source bundle contains the solvers, graph diagnostics, analysis scripts, profile inputs, saved checkpoints for the feedback test, and machine-readable reference results. The \LaTeX{} source contains the plotted coordinates. The numerical source is Python using NumPy's compiled FFT routines and SciPy for the pipe data and radial interpolation. The original periodic runs used NumPy 2.3.5. The pipe scripts were checked with NumPy 1.21.4 and SciPy 1.7.3. The code targets Python 3.9 or later and includes a driver for the groups below. Small floating-point changes can decorrelate late trajectories, so compare conservation, early-time controls and finite-window statistics separately. A long chaotic time series should not be judged by matching each late frame bit for bit.
+
+\subsection{Commands and inputs}
+
+Extract the source bundle, change to its numerical directory, and use an environment with NumPy and SciPy. On Windows, \texttt{python} can be replaced by the command for the chosen Python environment.
+\begin{verbatim}
+python -m pip install -r requirements.txt
+python reproduce_fluid_paper.py quick
+python reproduce_fluid_paper.py audit2d
+python reproduce_fluid_paper.py periodic
+python reproduce_fluid_paper.py pipe
+python reproduce_fluid_paper.py feedback
+python reproduce_fluid_paper.py onset
+\end{verbatim}
+
+The driver prints the individual solver and diagnostic commands. The quick group tests the sign graph on known and random grids and integrates the exact periodic shear to time two. The two-dimensional audit repeats the exact matched shear, the coarse and fine periodic runs, and the reflecting channel. The periodic group reruns the five three-dimensional Kolmogorov cases and the ABC cases, then recomputes the window summaries, held-out forecasts, and the temporal-cut readout. The feedback group can use the included \(t=50\) checkpoints or regenerate the same initial states with the periodic group. It computes the short-time identity, two full matched continuations, and a smaller-step control. The onset group runs both seeds on \(32^3\) and \(48^3\), tests the evolving-shear linearization on three grids, and measures winding on the common \(24^3\) observation lattice.
+
+The pipe group reads the seven attributed Sapienza radial profiles included in the bundle and retrieves the public instantaneous fields from the cited archives \cite{pipedata,openpipe5300,openpipe1900}. The two full restart archives and the shell data total about 101 MB. The driver checks their SHA-256 fingerprints before use. If a provider changes its URL, the same files can be placed in the numerical directory under the basenames in the driver's input list. The resulting JSON files contain the full derived statistics and explicit observation grids. The archived full-pipe fields are not generated by these scripts.
+
+\subsection{How the flow and topology calculations are done}
+
+The periodic solver stores the solenoidal Fourier coefficients of velocity. It evaluates \(P(u\times\omega)\) by transforming velocity and curl to physical space, multiplying there, filtering to the two-thirds retained region, and projecting away longitudinal Fourier components. The solver advances the departure from the exact steady field with fourth-order integrating-factor Runge--Kutta. It measures the energy budget from physical forcing work and viscous loss, separately from advective transfer. The 3D Kolmogorov time steps are \(0.04\) for \(48^3\) and \(0.025\) for \(64^3\). The matched initial fields are seeded finite Fourier polynomials, with identical low-mode coefficients on both grids. The relaxing \(32^3\) control uses \(\Delta t=0.05\). The ABC step, duration, seed and nearby-solution diagnostic for each case are specified in the driver. The carrier calculations propagate the linear signed relaxation in its eigenbasis and integrate the shared fluid--carrier work at the Runge--Kutta evaluations.
+
+For topology, selected sites are connected to their face neighbors. Traversing an edge across a periodic seam updates the unwrapped coordinate. Returning to a visited site with another lifted coordinate gives an integer winding vector. The rank uses these integer cycles, and the sign test uses their parity. In the solid pipe there is a guard region outside the sampled disk, so the two transverse coordinates have no periodic identification. Only the axial seam is joined. The cylindrical fields are evaluated by Fourier reconstruction in angle and axial position. Radial derivatives use seven- or nine-point stencils; advection is overintegrated in the periodic directions. Shell and volume comparisons retain the same scalar threshold. For the reported work overlap the two Cartesian measurement grids are \(48^2\times192\) and \(64^2\times240\). The separate radial drag calculation integrates the published Reynolds stress and differentiates a shape-preserving interpolation of the published mean velocity for production.
+
+\subsection{Checks to compare against the reference outputs}
+
+Start with analytic and deterministic checks before comparing the late means. The quick group tests 720 mask and sign-character comparisons against an independent seam calculation. The \(R=40\) steady cube has \(E=1.5625\), zero spanwise motion and zero advective transfer. The fixed ring's odd resolvent has a positive spectral gap. Its 12-site static odd/even response is \(0.20920\). Those checks should agree through the accuracy of the arithmetic and the stated time discretization.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{.28\linewidth}p{.63\linewidth}@{}}
+\toprule
+Numerical group & Reference check \\
+\midrule
+Periodic & Match the positive late \(K=8\) flux on both Kolmogorov grids and the nonzero vortex stretching. Check budget residuals before comparing individual statistical means. \\
+Pipe & Recover the steady friction factor \(64/Re_b\). At \(Re_b=5300\), compare the signed axial flux and the shell-to-volume winding at the identical physical threshold. The reflection reverses the six sampled fluxes while preserving the drag. \\
+Feedback & Compare the combined budget and realized carrier work in each sign sector, then the flux difference within each matched late block. Do not equate reservoir amplitude with realized power. \\
+Onset & Compare paired threshold shifts and the same-grid linearized crossing before comparing the absolute times across grids. Apply the fixed physical vorticity cut to test when the odd loop disappears. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The reference directory stores both means and time-resolved records for the two feedback seeds and the onset topology. The code keeps the ambient winding rank and the parity test as separate fields. A cycle that crosses the seam in the displayed coordinates can be contractible, and a component can contain cycles of even winding that do not obstruct an odd comparison. This distinction is checked on synthetic masks before applying it to velocity data.
+\end{document}

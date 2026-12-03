@@ -1,0 +1,1514 @@
+[
+  {
+    "label": "seed27",
+    "checkpoint": "coarse",
+    "grid": 48,
+    "dt": 0.04,
+    "initial_U": 0.06573122308268602,
+    "branches": {
+      "ns": {
+        "whole": {
+          "window": [
+            2.0,
+            14.0
+          ],
+          "mean_kinetic_flux": 0.02289912114702326,
+          "mean_fluid_energy": 0.43970517897141154,
+          "mean_carrier_energy": 0.0,
+          "mean_force": 0.0,
+          "mean_spanwise_energy_fraction": 0.4636278320538752,
+          "rates_from_accumulated_work": {
+            "ordinary_input": 0.2987512081499238,
+            "viscous_loss": 0.3018813104875207,
+            "reservoir_input": 0.0,
+            "carrier_drag": 0.0,
+            "comparison_loss": 0.0,
+            "carrier_to_fluid": 0.0
+          }
+        },
+        "blocks": [
+          {
+            "window": [
+              2.0,
+              6.0
+            ],
+            "mean_kinetic_flux": 0.01929767897693111,
+            "mean_fluid_energy": 0.45401889027364595,
+            "mean_carrier_energy": 0.0,
+            "mean_force": 0.0,
+            "mean_spanwise_energy_fraction": 0.3648499715766225,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.3093978779809011,
+              "viscous_loss": 0.29830824360957825,
+              "reservoir_input": 0.0,
+              "carrier_drag": 0.0,
+              "comparison_loss": 0.0,
+              "carrier_to_fluid": 0.0
+            }
+          },
+          {
+            "window": [
+              6.0,
+              10.0
+            ],
+            "mean_kinetic_flux": 0.023680350725118853,
+            "mean_fluid_energy": 0.44749230035591037,
+            "mean_carrier_energy": 0.0,
+            "mean_force": 0.0,
+            "mean_spanwise_energy_fraction": 0.4982947238301375,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.2941327483155126,
+              "viscous_loss": 0.30515377507184704,
+              "reservoir_input": 0.0,
+              "carrier_drag": 0.0,
+              "comparison_loss": 0.0,
+              "carrier_to_fluid": 0.0
+            }
+          },
+          {
+            "window": [
+              10.0,
+              14.0
+            ],
+            "mean_kinetic_flux": 0.0257193337390198,
+            "mean_fluid_energy": 0.4176043462846786,
+            "mean_carrier_energy": 0.0,
+            "mean_force": 0.0,
+            "mean_spanwise_energy_fraction": 0.5277388007548657,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.29272299815335767,
+              "viscous_loss": 0.3021819127811368,
+              "reservoir_input": 0.0,
+              "carrier_drag": 0.0,
+              "comparison_loss": 0.0,
+              "carrier_to_fluid": 0.0
+            }
+          }
+        ],
+        "cumulative_work": {
+          "ordinary_input": 4.129643663009457,
+          "viscous_loss": 4.167059401407243,
+          "reservoir_input": 0.0,
+          "carrier_drag": 0.0,
+          "comparison_loss": 0.0,
+          "carrier_to_fluid": 0.0
+        },
+        "peak_abs_energy_budget_error": 2.1908243076906864e-06,
+        "peak_abs_carrier_budget_error": 0.0,
+        "max_abs_advective_cancellation": 1.8041124150158794e-16,
+        "max_divergence_linf": 2.2247786310271853e-16,
+        "min_kmax_eta": 1.2516378149476908,
+        "max_tail_fraction": 0.004411040294774199,
+        "forecast": {
+          "force_rms": 0.0,
+          "same_branch_velocity_convolution_rms_error": 0.0,
+          "ordinary_velocity_convolution_rms_error": 0.0,
+          "frozen_initial_velocity_rms_error_first_unit": 0.0,
+          "ordinary_velocity_convolution_rms_error_first_unit": 0.0,
+          "branch_final_force": 0.0,
+          "prediction_final_force_for_ordinary_velocity": 0.0
+        }
+      },
+      "even": {
+        "whole": {
+          "window": [
+            2.0,
+            14.0
+          ],
+          "mean_kinetic_flux": 0.02418986795434379,
+          "mean_fluid_energy": 0.4638580828105204,
+          "mean_carrier_energy": 0.12469016598773654,
+          "mean_force": 0.24720550065455668,
+          "mean_spanwise_energy_fraction": 0.4342749426696677,
+          "rates_from_accumulated_work": {
+            "ordinary_input": 0.2608194776009429,
+            "viscous_loss": 0.29626871091869617,
+            "reservoir_input": 0.10877477707428111,
+            "carrier_drag": 0.06234684154057812,
+            "comparison_loss": 4.645415212244983e-33,
+            "carrier_to_fluid": 0.03539216193057389
+          }
+        },
+        "blocks": [
+          {
+            "window": [
+              2.0,
+              6.0
+            ],
+            "mean_kinetic_flux": 0.022409703805803798,
+            "mean_fluid_energy": 0.4792947335040062,
+            "mean_carrier_energy": 0.08702989446056673,
+            "mean_force": 0.20614854831313623,
+            "mean_spanwise_energy_fraction": 0.368485381693787,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.30348704625095346,
+              "viscous_loss": 0.3133252446287659,
+              "reservoir_input": 0.09071817068700666,
+              "carrier_drag": 0.043520796423069934,
+              "comparison_loss": 5.262541284611583e-33,
+              "carrier_to_fluid": 0.025962009814865118
+            }
+          },
+          {
+            "window": [
+              6.0,
+              10.0
+            ],
+            "mean_kinetic_flux": 0.026379247569778056,
+            "mean_fluid_energy": 0.47106005635363724,
+            "mean_carrier_energy": 0.13782158620251234,
+            "mean_force": 0.26246756014612227,
+            "mean_spanwise_energy_fraction": 0.4619671589724428,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.24294338083877698,
+              "viscous_loss": 0.29906664692695645,
+              "reservoir_input": 0.11548994800773581,
+              "carrier_drag": 0.06891554550257245,
+              "comparison_loss": 4.073959765530584e-33,
+              "carrier_to_fluid": 0.04287418262183547
+            }
+          },
+          {
+            "window": [
+              10.0,
+              14.0
+            ],
+            "mean_kinetic_flux": 0.023780652487449518,
+            "mean_fluid_energy": 0.44121945857391764,
+            "mean_carrier_energy": 0.14921901730013054,
+            "mean_force": 0.2730003935044116,
+            "mean_spanwise_energy_fraction": 0.47237228734277337,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.23602800571309812,
+              "viscous_loss": 0.2764142412003662,
+              "reservoir_input": 0.12011621252810084,
+              "carrier_drag": 0.07460418269609195,
+              "comparison_loss": 4.599744586592782e-33,
+              "carrier_to_fluid": 0.03734029335502108
+            }
+          }
+        ],
+        "cumulative_work": {
+          "ordinary_input": 3.6749700702437713,
+          "viscous_loss": 4.103280972877372,
+          "reservoir_input": 1.3738467750927172,
+          "carrier_drag": 0.763568712116275,
+          "comparison_loss": 6.614731437414596e-32,
+          "carrier_to_fluid": 0.43875076009900754
+        },
+        "peak_abs_energy_budget_error": 2.36240221956896e-06,
+        "peak_abs_carrier_budget_error": 8.631423353833156e-11,
+        "max_abs_advective_cancellation": 2.3592239273284576e-16,
+        "max_divergence_linf": 3.3343262483639976e-16,
+        "min_kmax_eta": 1.2345100423830881,
+        "max_tail_fraction": 0.005552486415254298,
+        "forecast": {
+          "force_rms": 0.23346835380291353,
+          "same_branch_velocity_convolution_rms_error": 7.603339509196822e-07,
+          "ordinary_velocity_convolution_rms_error": 0.10979192587298943,
+          "frozen_initial_velocity_rms_error_first_unit": 0.0002577436618344455,
+          "ordinary_velocity_convolution_rms_error_first_unit": 0.0012460424932688363,
+          "branch_final_force": 0.2928543178474146,
+          "prediction_final_force_for_ordinary_velocity": 0.4429052828080597
+        }
+      },
+      "odd": {
+        "whole": {
+          "window": [
+            2.0,
+            14.0
+          ],
+          "mean_kinetic_flux": 0.0210663339077693,
+          "mean_fluid_energy": 0.43156757623875636,
+          "mean_carrier_energy": 0.015504670705549938,
+          "mean_force": 0.08106455538137154,
+          "mean_spanwise_energy_fraction": 0.4578872553970134,
+          "rates_from_accumulated_work": {
+            "ordinary_input": 0.2790748822510425,
+            "viscous_loss": 0.2860701739391304,
+            "reservoir_input": 0.03566982924777915,
+            "carrier_drag": 0.00775277008486953,
+            "comparison_loss": 0.02374101146691519,
+            "carrier_to_fluid": 0.003639953273204859
+          }
+        },
+        "blocks": [
+          {
+            "window": [
+              2.0,
+              6.0
+            ],
+            "mean_kinetic_flux": 0.020133759755385432,
+            "mean_fluid_energy": 0.45840461374245145,
+            "mean_carrier_energy": 0.015024059756343073,
+            "mean_force": 0.07975412282895851,
+            "mean_spanwise_energy_fraction": 0.3673504755921125,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.3089881756615664,
+              "viscous_loss": 0.30198625945928803,
+              "reservoir_input": 0.035096731884744395,
+              "carrier_drag": 0.007513813816365959,
+              "comparison_loss": 0.02304765778954851,
+              "carrier_to_fluid": 0.003036695043190909
+            }
+          },
+          {
+            "window": [
+              6.0,
+              10.0
+            ],
+            "mean_kinetic_flux": 0.022626242306165313,
+            "mean_fluid_energy": 0.4366130278307813,
+            "mean_carrier_energy": 0.015766330536847558,
+            "mean_force": 0.08176094765357896,
+            "mean_spanwise_energy_fraction": 0.49260371943024756,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.26776061135785834,
+              "viscous_loss": 0.2881942683864787,
+              "reservoir_input": 0.03597469232724172,
+              "carrier_drag": 0.007883006682989226,
+              "comparison_loss": 0.024097490904563448,
+              "carrier_to_fluid": 0.004634851227641054
+            }
+          },
+          {
+            "window": [
+              10.0,
+              14.0
+            ],
+            "mean_kinetic_flux": 0.020438999661757152,
+            "mean_fluid_energy": 0.3996850871430363,
+            "mean_carrier_energy": 0.015723621823459183,
+            "mean_force": 0.08167859566157715,
+            "mean_spanwise_energy_fraction": 0.51370757116868,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.2604758597337027,
+              "viscous_loss": 0.2680299939716244,
+              "reservoir_input": 0.03593806353135133,
+              "carrier_drag": 0.007861489755253404,
+              "comparison_loss": 0.024077885706633613,
+              "carrier_to_fluid": 0.003248313548782614
+            }
+          }
+        ],
+        "cumulative_work": {
+          "ordinary_input": 3.8939014260907303,
+          "viscous_loss": 3.9791826429190484,
+          "reservoir_input": 0.46750168507315126,
+          "carrier_drag": 0.09848762908786537,
+          "comparison_loss": 0.30215469912636356,
+          "carrier_to_fluid": 0.04981454615170348
+        },
+        "peak_abs_energy_budget_error": 2.6662291527979054e-05,
+        "peak_abs_carrier_budget_error": 2.4725802350591963e-05,
+        "max_abs_advective_cancellation": 1.8041124150158794e-16,
+        "max_divergence_linf": 3.624866486587046e-16,
+        "min_kmax_eta": 1.250653392070659,
+        "max_tail_fraction": 0.0038705923117502163,
+        "forecast": {
+          "force_rms": 0.07730602718694377,
+          "same_branch_velocity_convolution_rms_error": 4.6765481085425524e-07,
+          "ordinary_velocity_convolution_rms_error": 0.011147097480130127,
+          "frozen_initial_velocity_rms_error_first_unit": 8.381376121147255e-05,
+          "ordinary_velocity_convolution_rms_error_first_unit": 0.0006861967084992539,
+          "branch_final_force": 0.08514488188138135,
+          "prediction_final_force_for_ordinary_velocity": 0.09735085246201881
+        }
+      }
+    },
+    "differences": [
+      {
+        "time": 0.0,
+        "even_minus_ns": 0.0,
+        "odd_minus_ns": 0.0,
+        "even_minus_odd": 0.0
+      },
+      {
+        "time": 0.2,
+        "even_minus_ns": 0.001967271084915953,
+        "odd_minus_ns": 0.0017132545593255954,
+        "even_minus_odd": 0.0002540640829650618
+      },
+      {
+        "time": 0.4,
+        "even_minus_ns": 0.007627916175198461,
+        "odd_minus_ns": 0.006148474192145579,
+        "even_minus_odd": 0.001480344409317592
+      },
+      {
+        "time": 0.6,
+        "even_minus_ns": 0.016589055394055002,
+        "odd_minus_ns": 0.012578846719967582,
+        "even_minus_odd": 0.004015134939202149
+      },
+      {
+        "time": 0.8,
+        "even_minus_ns": 0.028411843352089985,
+        "odd_minus_ns": 0.02043273195011322,
+        "even_minus_odd": 0.007995190774283819
+      },
+      {
+        "time": 1.0,
+        "even_minus_ns": 0.04263259505603782,
+        "odd_minus_ns": 0.029230548929868084,
+        "even_minus_odd": 0.01344150756250919
+      },
+      {
+        "time": 1.2,
+        "even_minus_ns": 0.058801620266383386,
+        "odd_minus_ns": 0.03858461358680797,
+        "even_minus_odd": 0.020297756459868165
+      },
+      {
+        "time": 1.4000000000000001,
+        "even_minus_ns": 0.07651231050824342,
+        "odd_minus_ns": 0.048199341964958724,
+        "even_minus_odd": 0.028458724935891914
+      },
+      {
+        "time": 1.6,
+        "even_minus_ns": 0.09540122323292374,
+        "odd_minus_ns": 0.057853707130661396,
+        "even_minus_odd": 0.03778772940978889
+      },
+      {
+        "time": 1.8,
+        "even_minus_ns": 0.1151273201601536,
+        "odd_minus_ns": 0.06737437158783273,
+        "even_minus_odd": 0.04812280849230251
+      },
+      {
+        "time": 2.0,
+        "even_minus_ns": 0.13535505543512352,
+        "odd_minus_ns": 0.07661773872940696,
+        "even_minus_odd": 0.05927823367942912
+      },
+      {
+        "time": 2.2,
+        "even_minus_ns": 0.1557512957188232,
+        "odd_minus_ns": 0.08546443917190323,
+        "even_minus_odd": 0.07104760062057494
+      },
+      {
+        "time": 2.4,
+        "even_minus_ns": 0.17599681937045347,
+        "odd_minus_ns": 0.09382210025592223,
+        "even_minus_odd": 0.08321234973506343
+      },
+      {
+        "time": 2.6,
+        "even_minus_ns": 0.1958222298896682,
+        "odd_minus_ns": 0.10163978667120434,
+        "even_minus_odd": 0.09556146587165455
+      },
+      {
+        "time": 2.8000000000000003,
+        "even_minus_ns": 0.2150666689295265,
+        "odd_minus_ns": 0.10893174788315058,
+        "even_minus_odd": 0.10792549571673993
+      },
+      {
+        "time": 3.0,
+        "even_minus_ns": 0.2337069781818184,
+        "odd_minus_ns": 0.1157793605148136,
+        "even_minus_odd": 0.12020616229364316
+      },
+      {
+        "time": 3.2,
+        "even_minus_ns": 0.2518261982717418,
+        "odd_minus_ns": 0.1223037440692894,
+        "even_minus_odd": 0.1323753203739142
+      },
+      {
+        "time": 3.4,
+        "even_minus_ns": 0.26958457040492345,
+        "odd_minus_ns": 0.12865528986288774,
+        "even_minus_odd": 0.14445686781252948
+      },
+      {
+        "time": 3.6,
+        "even_minus_ns": 0.28723343088807424,
+        "odd_minus_ns": 0.1350285326655092,
+        "even_minus_odd": 0.1565259321624158
+      },
+      {
+        "time": 3.8000000000000003,
+        "even_minus_ns": 0.30512247124451514,
+        "odd_minus_ns": 0.14166211773296256,
+        "even_minus_odd": 0.16872156486700923
+      },
+      {
+        "time": 4.0,
+        "even_minus_ns": 0.3236435200089595,
+        "odd_minus_ns": 0.1488051664020545,
+        "even_minus_odd": 0.1812309507345936
+      },
+      {
+        "time": 4.2,
+        "even_minus_ns": 0.34314376288137804,
+        "odd_minus_ns": 0.15667578588337527,
+        "even_minus_odd": 0.19424231733392183
+      },
+      {
+        "time": 4.4,
+        "even_minus_ns": 0.3638727457253224,
+        "odd_minus_ns": 0.16543818391737367,
+        "even_minus_odd": 0.20791123623841065
+      },
+      {
+        "time": 4.6000000000000005,
+        "even_minus_ns": 0.38597428956919144,
+        "odd_minus_ns": 0.17519384432897261,
+        "even_minus_odd": 0.22236081924418835
+      },
+      {
+        "time": 4.8,
+        "even_minus_ns": 0.4095173679870491,
+        "odd_minus_ns": 0.18598601178870086,
+        "even_minus_odd": 0.23769694639206773
+      },
+      {
+        "time": 5.0,
+        "even_minus_ns": 0.43449881338504875,
+        "odd_minus_ns": 0.1977989267710945,
+        "even_minus_odd": 0.2539901289531483
+      },
+      {
+        "time": 5.2,
+        "even_minus_ns": 0.46070749624937063,
+        "odd_minus_ns": 0.21048836298678933,
+        "even_minus_odd": 0.2711978713366148
+      },
+      {
+        "time": 5.4,
+        "even_minus_ns": 0.48753797440236085,
+        "odd_minus_ns": 0.22366181840470417,
+        "even_minus_odd": 0.2891146360059897
+      },
+      {
+        "time": 5.6000000000000005,
+        "even_minus_ns": 0.5140662973458434,
+        "odd_minus_ns": 0.23667941135276294,
+        "even_minus_odd": 0.30745239339298025
+      },
+      {
+        "time": 5.8,
+        "even_minus_ns": 0.5393942839585857,
+        "odd_minus_ns": 0.24887954505582502,
+        "even_minus_odd": 0.3259119543304654
+      },
+      {
+        "time": 6.0,
+        "even_minus_ns": 0.5628647696219163,
+        "odd_minus_ns": 0.2598953338003433,
+        "even_minus_odd": 0.34409988998957436
+      },
+      {
+        "time": 6.2,
+        "even_minus_ns": 0.5841512406558197,
+        "odd_minus_ns": 0.2698266591771327,
+        "even_minus_odd": 0.3615391081462764
+      },
+      {
+        "time": 6.4,
+        "even_minus_ns": 0.60334962667355,
+        "odd_minus_ns": 0.27916200394253005,
+        "even_minus_odd": 0.37788932769072975
+      },
+      {
+        "time": 6.6000000000000005,
+        "even_minus_ns": 0.6209965240544884,
+        "odd_minus_ns": 0.2885955244995546,
+        "even_minus_odd": 0.39318255365223126
+      },
+      {
+        "time": 6.8,
+        "even_minus_ns": 0.638011926781318,
+        "odd_minus_ns": 0.29885286599022814,
+        "even_minus_odd": 0.4079601549798694
+      },
+      {
+        "time": 7.0,
+        "even_minus_ns": 0.6554662328807959,
+        "odd_minus_ns": 0.3104323835426986,
+        "even_minus_odd": 0.4230874337236021
+      },
+      {
+        "time": 7.2,
+        "even_minus_ns": 0.6742380248473803,
+        "odd_minus_ns": 0.323482392815994,
+        "even_minus_odd": 0.4392069394228947
+      },
+      {
+        "time": 7.4,
+        "even_minus_ns": 0.6947702925951369,
+        "odd_minus_ns": 0.3379969283876073,
+        "even_minus_odd": 0.45639573959628665
+      },
+      {
+        "time": 7.6000000000000005,
+        "even_minus_ns": 0.716876113829516,
+        "odd_minus_ns": 0.3539356039544486,
+        "even_minus_odd": 0.47428506097953704
+      },
+      {
+        "time": 7.8,
+        "even_minus_ns": 0.739882115424449,
+        "odd_minus_ns": 0.37112532123874364,
+        "even_minus_odd": 0.4925445924021725
+      },
+      {
+        "time": 8.0,
+        "even_minus_ns": 0.7630732262732942,
+        "odd_minus_ns": 0.38923330215995844,
+        "even_minus_odd": 0.511140073303232
+      },
+      {
+        "time": 8.2,
+        "even_minus_ns": 0.7859296809898362,
+        "odd_minus_ns": 0.4078640198252707,
+        "even_minus_odd": 0.5302171956305954
+      },
+      {
+        "time": 8.4,
+        "even_minus_ns": 0.8081360968168139,
+        "odd_minus_ns": 0.4266138097141496,
+        "even_minus_odd": 0.5499367457406058
+      },
+      {
+        "time": 8.6,
+        "even_minus_ns": 0.8295764790517902,
+        "odd_minus_ns": 0.4450812160494417,
+        "even_minus_odd": 0.5703916459399901
+      },
+      {
+        "time": 8.8,
+        "even_minus_ns": 0.85032633798914,
+        "odd_minus_ns": 0.4629692007818797,
+        "even_minus_odd": 0.591530179414635
+      },
+      {
+        "time": 9.0,
+        "even_minus_ns": 0.8707341786756033,
+        "odd_minus_ns": 0.48020331967030516,
+        "even_minus_odd": 0.6131093887325066
+      },
+      {
+        "time": 9.200000000000001,
+        "even_minus_ns": 0.8913570006229791,
+        "odd_minus_ns": 0.4968628865169891,
+        "even_minus_odd": 0.6348748350123832
+      },
+      {
+        "time": 9.4,
+        "even_minus_ns": 0.9126612467556376,
+        "odd_minus_ns": 0.5130020086370148,
+        "even_minus_odd": 0.6567992088579122
+      },
+      {
+        "time": 9.6,
+        "even_minus_ns": 0.9347729149093903,
+        "odd_minus_ns": 0.528619584024863,
+        "even_minus_odd": 0.6789838802622187
+      },
+      {
+        "time": 9.8,
+        "even_minus_ns": 0.9573267200693683,
+        "odd_minus_ns": 0.543789539430309,
+        "even_minus_odd": 0.7012522894211873
+      },
+      {
+        "time": 10.0,
+        "even_minus_ns": 0.9795829840409733,
+        "odd_minus_ns": 0.5587547425082655,
+        "even_minus_odd": 0.7228791748612017
+      },
+      {
+        "time": 10.200000000000001,
+        "even_minus_ns": 1.0007108071315338,
+        "odd_minus_ns": 0.5738937023244021,
+        "even_minus_odd": 0.7428417507553621
+      },
+      {
+        "time": 10.4,
+        "even_minus_ns": 1.0198488613639831,
+        "odd_minus_ns": 0.589663546089168,
+        "even_minus_odd": 0.7603530090439602
+      },
+      {
+        "time": 10.6,
+        "even_minus_ns": 1.0362403601635308,
+        "odd_minus_ns": 0.6065919789905718,
+        "even_minus_odd": 0.7750580889597494
+      },
+      {
+        "time": 10.8,
+        "even_minus_ns": 1.0496081833136073,
+        "odd_minus_ns": 0.6250930980589167,
+        "even_minus_odd": 0.787058058675481
+      },
+      {
+        "time": 11.0,
+        "even_minus_ns": 1.0604666899459463,
+        "odd_minus_ns": 0.6451188946008343,
+        "even_minus_odd": 0.7970512676564051
+      },
+      {
+        "time": 11.200000000000001,
+        "even_minus_ns": 1.0699218964978254,
+        "odd_minus_ns": 0.6661052536618188,
+        "even_minus_odd": 0.806323325998168
+      },
+      {
+        "time": 11.4,
+        "even_minus_ns": 1.0791426592704199,
+        "odd_minus_ns": 0.6873403752556717,
+        "even_minus_odd": 0.8162996534805046
+      },
+      {
+        "time": 11.6,
+        "even_minus_ns": 1.0890229094603852,
+        "odd_minus_ns": 0.7083442564750224,
+        "even_minus_odd": 0.8278699737705238
+      },
+      {
+        "time": 11.8,
+        "even_minus_ns": 1.0999803376894806,
+        "odd_minus_ns": 0.7289159247100607,
+        "even_minus_odd": 0.8411782524865851
+      },
+      {
+        "time": 12.0,
+        "even_minus_ns": 1.1118593902964862,
+        "odd_minus_ns": 0.7490471738195992,
+        "even_minus_odd": 0.8559577214336
+      },
+      {
+        "time": 12.200000000000001,
+        "even_minus_ns": 1.1240703915693202,
+        "odd_minus_ns": 0.7689486294074822,
+        "even_minus_odd": 0.8717742144451279
+      },
+      {
+        "time": 12.4,
+        "even_minus_ns": 1.1359059949168888,
+        "odd_minus_ns": 0.7890992952328353,
+        "even_minus_odd": 0.8881491671402945
+      },
+      {
+        "time": 12.6,
+        "even_minus_ns": 1.1468079048564621,
+        "odd_minus_ns": 0.8101001690193235,
+        "even_minus_odd": 0.9047726999310138
+      },
+      {
+        "time": 12.8,
+        "even_minus_ns": 1.1565016755908057,
+        "odd_minus_ns": 0.8323528682822559,
+        "even_minus_odd": 0.921544366866751
+      },
+      {
+        "time": 13.0,
+        "even_minus_ns": 1.1650295835422155,
+        "odd_minus_ns": 0.85578526239106,
+        "even_minus_odd": 0.9383936941977273
+      },
+      {
+        "time": 13.200000000000001,
+        "even_minus_ns": 1.1726627699262397,
+        "odd_minus_ns": 0.8798215453355153,
+        "even_minus_odd": 0.9552261705054461
+      },
+      {
+        "time": 13.4,
+        "even_minus_ns": 1.1798355011887616,
+        "odd_minus_ns": 0.9036012986682518,
+        "even_minus_odd": 0.9719726663276713
+      },
+      {
+        "time": 13.6,
+        "even_minus_ns": 1.1871553569309954,
+        "odd_minus_ns": 0.9263455484322501,
+        "even_minus_odd": 0.988490492027148
+      },
+      {
+        "time": 13.8,
+        "even_minus_ns": 1.1952020227187758,
+        "odd_minus_ns": 0.9476551104857144,
+        "even_minus_odd": 1.0044337967145156
+      },
+      {
+        "time": 14.0,
+        "even_minus_ns": 1.2041180852073698,
+        "odd_minus_ns": 0.9675017522831407,
+        "even_minus_odd": 1.0192563052274206
+      }
+    ],
+    "mean_flux_even_minus_odd_by_block": [
+      0.002275944050418366,
+      0.003753005263612743,
+      0.0033416528256923657
+    ],
+    "mean_power_even_minus_odd_by_block": [
+      0.02292531477167421,
+      0.038239331394194415,
+      0.034091979806238466
+    ]
+  },
+  {
+    "label": "seed94",
+    "checkpoint": "seed94",
+    "grid": 48,
+    "dt": 0.04,
+    "initial_U": 0.024496948317961963,
+    "branches": {
+      "ns": {
+        "whole": {
+          "window": [
+            2.0,
+            14.0
+          ],
+          "mean_kinetic_flux": 0.013269618472509556,
+          "mean_fluid_energy": 0.39790370601826885,
+          "mean_carrier_energy": 0.0,
+          "mean_force": 0.0,
+          "mean_spanwise_energy_fraction": 0.4074932723595574,
+          "rates_from_accumulated_work": {
+            "ordinary_input": 0.21274358758707304,
+            "viscous_loss": 0.21359592557151616,
+            "reservoir_input": 0.0,
+            "carrier_drag": 0.0,
+            "comparison_loss": 0.0,
+            "carrier_to_fluid": 0.0
+          }
+        },
+        "blocks": [
+          {
+            "window": [
+              2.0,
+              6.0
+            ],
+            "mean_kinetic_flux": 0.01564766913316397,
+            "mean_fluid_energy": 0.4112655551089663,
+            "mean_carrier_energy": 0.0,
+            "mean_force": 0.0,
+            "mean_spanwise_energy_fraction": 0.42014883136585324,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.23537166227849163,
+              "viscous_loss": 0.23541442814484503,
+              "reservoir_input": 0.0,
+              "carrier_drag": 0.0,
+              "comparison_loss": 0.0,
+              "carrier_to_fluid": 0.0
+            }
+          },
+          {
+            "window": [
+              6.0,
+              10.0
+            ],
+            "mean_kinetic_flux": 0.01384425230840315,
+            "mean_fluid_energy": 0.3904356324252277,
+            "mean_carrier_energy": 0.0,
+            "mean_force": 0.0,
+            "mean_spanwise_energy_fraction": 0.41057319103025797,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.20403936858677457,
+              "viscous_loss": 0.2110138316542181,
+              "reservoir_input": 0.0,
+              "carrier_drag": 0.0,
+              "comparison_loss": 0.0,
+              "carrier_to_fluid": 0.0
+            }
+          },
+          {
+            "window": [
+              10.0,
+              14.0
+            ],
+            "mean_kinetic_flux": 0.010316933975961546,
+            "mean_fluid_energy": 0.39200993052061284,
+            "mean_carrier_energy": 0.0,
+            "mean_force": 0.0,
+            "mean_spanwise_energy_fraction": 0.39175779468256106,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.19881973189595292,
+              "viscous_loss": 0.19435951691548536,
+              "reservoir_input": 0.0,
+              "carrier_drag": 0.0,
+              "comparison_loss": 0.0,
+              "carrier_to_fluid": 0.0
+            }
+          }
+        ],
+        "cumulative_work": {
+          "ordinary_input": 2.9685930183491185,
+          "viscous_loss": 2.99248496060567,
+          "reservoir_input": 0.0,
+          "carrier_drag": 0.0,
+          "comparison_loss": 0.0,
+          "carrier_to_fluid": 0.0
+        },
+        "peak_abs_energy_budget_error": 1.078043229574277e-06,
+        "peak_abs_carrier_budget_error": 0.0,
+        "max_abs_advective_cancellation": 9.71445146547012e-17,
+        "max_divergence_linf": 2.2215299868541707e-16,
+        "min_kmax_eta": 1.3413161006840078,
+        "max_tail_fraction": 0.0028039541533991727,
+        "forecast": {
+          "force_rms": 0.0,
+          "same_branch_velocity_convolution_rms_error": 0.0,
+          "ordinary_velocity_convolution_rms_error": 0.0,
+          "frozen_initial_velocity_rms_error_first_unit": 0.0,
+          "ordinary_velocity_convolution_rms_error_first_unit": 0.0,
+          "branch_final_force": 0.0,
+          "prediction_final_force_for_ordinary_velocity": 0.0
+        }
+      },
+      "even": {
+        "whole": {
+          "window": [
+            2.0,
+            14.0
+          ],
+          "mean_kinetic_flux": 0.018135579200446162,
+          "mean_fluid_energy": 0.46641659418648224,
+          "mean_carrier_energy": 0.13055249646103176,
+          "mean_force": 0.2533663743935452,
+          "mean_spanwise_energy_fraction": 0.39427927437397575,
+          "rates_from_accumulated_work": {
+            "ordinary_input": 0.22703414049113058,
+            "viscous_loss": 0.2542890972255212,
+            "reservoir_input": 0.1114865481990474,
+            "carrier_drag": 0.06527946568297396,
+            "comparison_loss": 4.6586800110753384e-33,
+            "carrier_to_fluid": 0.036715930989572966
+          }
+        },
+        "blocks": [
+          {
+            "window": [
+              2.0,
+              6.0
+            ],
+            "mean_kinetic_flux": 0.017042265841561544,
+            "mean_fluid_energy": 0.43754257524256057,
+            "mean_carrier_energy": 0.09407538716619308,
+            "mean_force": 0.21471360764141198,
+            "mean_spanwise_energy_fraction": 0.4109516972618169,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.231029031944822,
+              "viscous_loss": 0.24732746359471988,
+              "reservoir_input": 0.094487889185237,
+              "carrier_drag": 0.047045115133384635,
+              "comparison_loss": 5.4878802393000675e-33,
+              "carrier_to_fluid": 0.025970411271637704
+            }
+          },
+          {
+            "window": [
+              6.0,
+              10.0
+            ],
+            "mean_kinetic_flux": 0.018004555134356996,
+            "mean_fluid_energy": 0.460577748090113,
+            "mean_carrier_energy": 0.1449162677814465,
+            "mean_force": 0.26910971942028666,
+            "mean_spanwise_energy_fraction": 0.3888830841942798,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.20971411366687592,
+              "viscous_loss": 0.24678393557328876,
+              "reservoir_input": 0.11841302357973654,
+              "carrier_drag": 0.07246369465478805,
+              "comparison_loss": 4.3874943238646686e-33,
+              "carrier_to_fluid": 0.04087806037185799
+            }
+          },
+          {
+            "window": [
+              10.0,
+              14.0
+            ],
+            "mean_kinetic_flux": 0.019359916625419943,
+            "mean_fluid_energy": 0.501129459226773,
+            "mean_carrier_energy": 0.1526658344354556,
+            "mean_force": 0.27627579611893693,
+            "mean_spanwise_energy_fraction": 0.3830030416658304,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.2403592758616938,
+              "viscous_loss": 0.2687558925085549,
+              "reservoir_input": 0.12155873183216864,
+              "carrier_drag": 0.0763295872607492,
+              "comparison_loss": 4.100665470061279e-33,
+              "carrier_to_fluid": 0.0432993213252232
+            }
+          }
+        ],
+        "cumulative_work": {
+          "ordinary_input": 3.139976018263441,
+          "viscous_loss": 3.4834978574786035,
+          "reservoir_input": 1.4116403094043344,
+          "carrier_drag": 0.8011163241930458,
+          "comparison_loss": 6.780283827978393e-32,
+          "carrier_to_fluid": 0.4521803878665253
+        },
+        "peak_abs_energy_budget_error": 1.5905059218557227e-06,
+        "peak_abs_carrier_budget_error": 8.439959842121425e-11,
+        "max_abs_advective_cancellation": 1.3877787807814457e-16,
+        "max_divergence_linf": 2.915161381400467e-16,
+        "min_kmax_eta": 1.2671371981105775,
+        "max_tail_fraction": 0.0042119839236625664,
+        "forecast": {
+          "force_rms": 0.23910745884594797,
+          "same_branch_velocity_convolution_rms_error": 4.622239265354501e-07,
+          "ordinary_velocity_convolution_rms_error": 0.09765439618267367,
+          "frozen_initial_velocity_rms_error_first_unit": 0.0014463267008111868,
+          "ordinary_velocity_convolution_rms_error_first_unit": 0.0013312582497753,
+          "branch_final_force": 0.28137483667624136,
+          "prediction_final_force_for_ordinary_velocity": 0.4201304659892359
+        }
+      },
+      "odd": {
+        "whole": {
+          "window": [
+            2.0,
+            14.0
+          ],
+          "mean_kinetic_flux": 0.014402225617418172,
+          "mean_fluid_energy": 0.4138560076960269,
+          "mean_carrier_energy": 0.01523144923145376,
+          "mean_force": 0.08038850667044585,
+          "mean_spanwise_energy_fraction": 0.4065303822258373,
+          "rates_from_accumulated_work": {
+            "ordinary_input": 0.2261098414270124,
+            "viscous_loss": 0.2275511489395227,
+            "reservoir_input": 0.035372164063291946,
+            "carrier_drag": 0.0076161029667635724,
+            "comparison_loss": 0.023315011120514012,
+            "carrier_to_fluid": 0.004114845172795907
+          }
+        },
+        "blocks": [
+          {
+            "window": [
+              2.0,
+              6.0
+            ],
+            "mean_kinetic_flux": 0.015804795403569466,
+            "mean_fluid_energy": 0.4160882707556694,
+            "mean_carrier_energy": 0.015099778736745718,
+            "mean_force": 0.08005048904034535,
+            "mean_spanwise_energy_fraction": 0.4180827820255851,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.23528885739474353,
+              "viscous_loss": 0.2373900296964351,
+              "reservoir_input": 0.03522608558933006,
+              "carrier_drag": 0.00755130794891067,
+              "comparison_loss": 0.023146498757994655,
+              "carrier_to_fluid": 0.0034380975458230788
+            }
+          },
+          {
+            "window": [
+              6.0,
+              10.0
+            ],
+            "mean_kinetic_flux": 0.014447862649226564,
+            "mean_fluid_energy": 0.402222321847389,
+            "mean_carrier_energy": 0.016038594225176134,
+            "mean_force": 0.08251357811156478,
+            "mean_spanwise_energy_fraction": 0.41013859345615383,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.2090576549327114,
+              "viscous_loss": 0.21884505665360243,
+              "reservoir_input": 0.03630721139849444,
+              "carrier_drag": 0.008019735483119364,
+              "comparison_loss": 0.024531146602021017,
+              "carrier_to_fluid": 0.003966657884731662
+            }
+          },
+          {
+            "window": [
+              10.0,
+              14.0
+            ],
+            "mean_kinetic_flux": 0.012954018799458499,
+            "mean_fluid_energy": 0.4232574304850219,
+            "mean_carrier_energy": 0.014555974732439428,
+            "mean_force": 0.07860145285942743,
+            "mean_spanwise_energy_fraction": 0.3913697711957729,
+            "rates_from_accumulated_work": {
+              "ordinary_input": 0.2339830119535823,
+              "viscous_loss": 0.2264183604685306,
+              "reservoir_input": 0.034583195202051345,
+              "carrier_drag": 0.007277265468260685,
+              "comparison_loss": 0.02226738800152636,
+              "carrier_to_fluid": 0.00493978008783298
+            }
+          }
+        ],
+        "cumulative_work": {
+          "ordinary_input": 3.1289258644879916,
+          "viscous_loss": 3.161186406687197,
+          "reservoir_input": 0.4668062149377736,
+          "carrier_drag": 0.09763709915935655,
+          "comparison_loss": 0.29953387124329783,
+          "carrier_to_fluid": 0.05388788702742058
+        },
+        "peak_abs_energy_budget_error": 2.565422767603076e-05,
+        "peak_abs_carrier_budget_error": 2.448039937176516e-05,
+        "max_abs_advective_cancellation": 1.249000902703301e-16,
+        "max_divergence_linf": 2.237726045655905e-16,
+        "min_kmax_eta": 1.3386519286394791,
+        "max_tail_fraction": 0.0028859579772598106,
+        "forecast": {
+          "force_rms": 0.07696341645409648,
+          "same_branch_velocity_convolution_rms_error": 3.0767476822196423e-07,
+          "ordinary_velocity_convolution_rms_error": 0.009132668563890823,
+          "frozen_initial_velocity_rms_error_first_unit": 0.0007994388399933458,
+          "ordinary_velocity_convolution_rms_error_first_unit": 0.0007301013505472134,
+          "branch_final_force": 0.08186837801148669,
+          "prediction_final_force_for_ordinary_velocity": 0.09222896078661827
+        }
+      }
+    },
+    "differences": [
+      {
+        "time": 0.0,
+        "even_minus_ns": 0.0,
+        "odd_minus_ns": 0.0,
+        "even_minus_odd": 0.0
+      },
+      {
+        "time": 0.2,
+        "even_minus_ns": 0.0021884748215179137,
+        "odd_minus_ns": 0.001905593466999353,
+        "even_minus_odd": 0.00028294410797974015
+      },
+      {
+        "time": 0.4,
+        "even_minus_ns": 0.008435849622440112,
+        "odd_minus_ns": 0.006795717418751628,
+        "even_minus_odd": 0.001641363035307856
+      },
+      {
+        "time": 0.6,
+        "even_minus_ns": 0.018213112133242105,
+        "odd_minus_ns": 0.013792871667870158,
+        "even_minus_odd": 0.004427148224993171
+      },
+      {
+        "time": 0.8,
+        "even_minus_ns": 0.03093416566476894,
+        "odd_minus_ns": 0.022198408064698964,
+        "even_minus_odd": 0.008758782001715232
+      },
+      {
+        "time": 1.0,
+        "even_minus_ns": 0.04598493519803067,
+        "odd_minus_ns": 0.031424094840036915,
+        "even_minus_odd": 0.014618106432462315
+      },
+      {
+        "time": 1.2,
+        "even_minus_ns": 0.06276056793818253,
+        "odd_minus_ns": 0.04098493543586427,
+        "even_minus_odd": 0.021893463090657164
+      },
+      {
+        "time": 1.4000000000000001,
+        "even_minus_ns": 0.08069938601001839,
+        "odd_minus_ns": 0.05049985895692228,
+        "even_minus_odd": 0.030411746269370748
+      },
+      {
+        "time": 1.6,
+        "even_minus_ns": 0.09930639968250918,
+        "odd_minus_ns": 0.05968886578232512,
+        "even_minus_odd": 0.039963886028876384
+      },
+      {
+        "time": 1.8,
+        "even_minus_ns": 0.11816542368973632,
+        "odd_minus_ns": 0.06836438296817314,
+        "even_minus_odd": 0.05032512086442281
+      },
+      {
+        "time": 2.0,
+        "even_minus_ns": 0.13693754590539434,
+        "odd_minus_ns": 0.07641495054999776,
+        "even_minus_odd": 0.06126999984634338
+      },
+      {
+        "time": 2.2,
+        "even_minus_ns": 0.1553519969779051,
+        "odd_minus_ns": 0.08378685469101989,
+        "even_minus_odd": 0.07258292257380543
+      },
+      {
+        "time": 2.4,
+        "even_minus_ns": 0.17319713733068706,
+        "odd_minus_ns": 0.09046934264201555,
+        "even_minus_odd": 0.08406591045209201
+      },
+      {
+        "time": 2.6,
+        "even_minus_ns": 0.19032165791367653,
+        "odd_minus_ns": 0.09648944135758408,
+        "even_minus_odd": 0.09554495713275477
+      },
+      {
+        "time": 2.8000000000000003,
+        "even_minus_ns": 0.20666638439084697,
+        "odd_minus_ns": 0.1019279689916423,
+        "even_minus_odd": 0.10688118193164095
+      },
+      {
+        "time": 3.0,
+        "even_minus_ns": 0.22230190291580765,
+        "odd_minus_ns": 0.10693183309535838,
+        "even_minus_odd": 0.117993629898614
+      },
+      {
+        "time": 3.2,
+        "even_minus_ns": 0.23743207415137815,
+        "odd_minus_ns": 0.11169300050789666,
+        "even_minus_odd": 0.12889091086576815
+      },
+      {
+        "time": 3.4,
+        "even_minus_ns": 0.25234221413938823,
+        "odd_minus_ns": 0.11640806824689269,
+        "even_minus_odd": 0.13967087849130805
+      },
+      {
+        "time": 3.6,
+        "even_minus_ns": 0.26728257672178257,
+        "odd_minus_ns": 0.12122588022269513,
+        "even_minus_odd": 0.15045898260788423
+      },
+      {
+        "time": 3.8000000000000003,
+        "even_minus_ns": 0.28235365044689076,
+        "odd_minus_ns": 0.1262075135900874,
+        "even_minus_odd": 0.16132639053524847
+      },
+      {
+        "time": 4.0,
+        "even_minus_ns": 0.29748490725872107,
+        "odd_minus_ns": 0.13133892229188626,
+        "even_minus_odd": 0.17224367841201702
+      },
+      {
+        "time": 4.2,
+        "even_minus_ns": 0.31257546166964256,
+        "odd_minus_ns": 0.13660140876679863,
+        "even_minus_odd": 0.18314016189715204
+      },
+      {
+        "time": 4.4,
+        "even_minus_ns": 0.3276342800731828,
+        "odd_minus_ns": 0.14203023300673784,
+        "even_minus_odd": 0.19399262337082057
+      },
+      {
+        "time": 4.6000000000000005,
+        "even_minus_ns": 0.34275321484103566,
+        "odd_minus_ns": 0.14770134505614368,
+        "even_minus_odd": 0.20482487321292922
+      },
+      {
+        "time": 4.8,
+        "even_minus_ns": 0.35803557545814607,
+        "odd_minus_ns": 0.15369980154110696,
+        "even_minus_odd": 0.21566509740080803
+      },
+      {
+        "time": 5.0,
+        "even_minus_ns": 0.3735654496385615,
+        "odd_minus_ns": 0.1601062939480741,
+        "even_minus_odd": 0.22652962351546221
+      },
+      {
+        "time": 5.2,
+        "even_minus_ns": 0.3893830849294191,
+        "odd_minus_ns": 0.16697431829159828,
+        "even_minus_odd": 0.23744079444276356
+      },
+      {
+        "time": 5.4,
+        "even_minus_ns": 0.40547461487318665,
+        "odd_minus_ns": 0.1742872104223839,
+        "even_minus_odd": 0.24846317970392207
+      },
+      {
+        "time": 5.6000000000000005,
+        "even_minus_ns": 0.4218219488919164,
+        "odd_minus_ns": 0.18194343455633732,
+        "even_minus_odd": 0.25971907204465877
+      },
+      {
+        "time": 5.8,
+        "even_minus_ns": 0.4385156086584551,
+        "odd_minus_ns": 0.18981699539997018,
+        "even_minus_odd": 0.27139916282455423
+      },
+      {
+        "time": 6.0,
+        "even_minus_ns": 0.45571624812344425,
+        "odd_minus_ns": 0.1978320356547708,
+        "even_minus_odd": 0.28368624471668613
+      },
+      {
+        "time": 6.2,
+        "even_minus_ns": 0.4734614281773555,
+        "odd_minus_ns": 0.20596331817215002,
+        "even_minus_odd": 0.2966261008797426
+      },
+      {
+        "time": 6.4,
+        "even_minus_ns": 0.49167455279137334,
+        "odd_minus_ns": 0.21420768015999556,
+        "even_minus_odd": 0.3101891714528365
+      },
+      {
+        "time": 6.6000000000000005,
+        "even_minus_ns": 0.5102289109374316,
+        "odd_minus_ns": 0.22255391243795947,
+        "even_minus_odd": 0.3243079670791931
+      },
+      {
+        "time": 6.8,
+        "even_minus_ns": 0.528961322740447,
+        "odd_minus_ns": 0.23091705384014688,
+        "even_minus_odd": 0.3388859552170162
+      },
+      {
+        "time": 7.0,
+        "even_minus_ns": 0.5478666612470063,
+        "odd_minus_ns": 0.23916844402965665,
+        "even_minus_odd": 0.3539180546884168
+      },
+      {
+        "time": 7.2,
+        "even_minus_ns": 0.5671648991051159,
+        "odd_minus_ns": 0.24735479502813176,
+        "even_minus_odd": 0.36941205600183513
+      },
+      {
+        "time": 7.4,
+        "even_minus_ns": 0.5870622468533595,
+        "odd_minus_ns": 0.25583788666142127,
+        "even_minus_odd": 0.3852810766823834
+      },
+      {
+        "time": 7.6000000000000005,
+        "even_minus_ns": 0.6075247387397695,
+        "odd_minus_ns": 0.26511411988585554,
+        "even_minus_odd": 0.4014745375654065
+      },
+      {
+        "time": 7.8,
+        "even_minus_ns": 0.6282044121761869,
+        "odd_minus_ns": 0.2754958316414843,
+        "even_minus_odd": 0.41801389606358225
+      },
+      {
+        "time": 8.0,
+        "even_minus_ns": 0.6485660485092416,
+        "odd_minus_ns": 0.2869441890182458,
+        "even_minus_odd": 0.43488455427132805
+      },
+      {
+        "time": 8.2,
+        "even_minus_ns": 0.6681205252001651,
+        "odd_minus_ns": 0.29912979690431235,
+        "even_minus_odd": 0.4520753274930471
+      },
+      {
+        "time": 8.4,
+        "even_minus_ns": 0.6865748776463583,
+        "odd_minus_ns": 0.31159053401344666,
+        "even_minus_odd": 0.46961069085277707
+      },
+      {
+        "time": 8.6,
+        "even_minus_ns": 0.7039043635268412,
+        "odd_minus_ns": 0.32387786534629004,
+        "even_minus_odd": 0.4873562471088935
+      },
+      {
+        "time": 8.8,
+        "even_minus_ns": 0.7204416058151778,
+        "odd_minus_ns": 0.33563912363975795,
+        "even_minus_odd": 0.5050357053937996
+      },
+      {
+        "time": 9.0,
+        "even_minus_ns": 0.7366900561902125,
+        "odd_minus_ns": 0.34662115566093427,
+        "even_minus_odd": 0.5225301668820526
+      },
+      {
+        "time": 9.200000000000001,
+        "even_minus_ns": 0.752863783405812,
+        "odd_minus_ns": 0.35668781825302026,
+        "even_minus_odd": 0.5398017363873132
+      },
+      {
+        "time": 9.4,
+        "even_minus_ns": 0.7687207418277545,
+        "odd_minus_ns": 0.36587612348865983,
+        "even_minus_odd": 0.5565229713011283
+      },
+      {
+        "time": 9.6,
+        "even_minus_ns": 0.7837231163014443,
+        "odd_minus_ns": 0.37436835497895676,
+        "even_minus_odd": 0.5721933003412021
+      },
+      {
+        "time": 9.8,
+        "even_minus_ns": 0.7972404537420558,
+        "odd_minus_ns": 0.38239049651385754,
+        "even_minus_odd": 0.5864031805864179
+      },
+      {
+        "time": 10.0,
+        "even_minus_ns": 0.8087635214052957,
+        "odd_minus_ns": 0.39016840502115685,
+        "even_minus_odd": 0.5988440238911509
+      },
+      {
+        "time": 10.200000000000001,
+        "even_minus_ns": 0.8181753848714395,
+        "odd_minus_ns": 0.3979164813365318,
+        "even_minus_odd": 0.6093784341850182
+      },
+      {
+        "time": 10.4,
+        "even_minus_ns": 0.8259098176385157,
+        "odd_minus_ns": 0.4058035880262845,
+        "even_minus_odd": 0.6182894300795854
+      },
+      {
+        "time": 10.6,
+        "even_minus_ns": 0.8328113483707434,
+        "odd_minus_ns": 0.4139855572409986,
+        "even_minus_odd": 0.6263865791794616
+      },
+      {
+        "time": 10.8,
+        "even_minus_ns": 0.839887112082725,
+        "odd_minus_ns": 0.4227066572060254,
+        "even_minus_odd": 0.63468620903901
+      },
+      {
+        "time": 11.0,
+        "even_minus_ns": 0.8480746479930019,
+        "odd_minus_ns": 0.43234617116628093,
+        "even_minus_odd": 0.643864915608269
+      },
+      {
+        "time": 11.200000000000001,
+        "even_minus_ns": 0.8578803608882388,
+        "odd_minus_ns": 0.4433775955587624,
+        "even_minus_odd": 0.6539098158968898
+      },
+      {
+        "time": 11.4,
+        "even_minus_ns": 0.8692777025039492,
+        "odd_minus_ns": 0.4562613145050715,
+        "even_minus_odd": 0.6642509600211769
+      },
+      {
+        "time": 11.6,
+        "even_minus_ns": 0.8820100325148362,
+        "odd_minus_ns": 0.47119206123441904,
+        "even_minus_odd": 0.6742942089610745
+      },
+      {
+        "time": 11.8,
+        "even_minus_ns": 0.8957583443318007,
+        "odd_minus_ns": 0.48778697769437446,
+        "even_minus_odd": 0.6839679698811306
+      },
+      {
+        "time": 12.0,
+        "even_minus_ns": 0.9100958869851679,
+        "odd_minus_ns": 0.5050537746530107,
+        "even_minus_odd": 0.6938136464181609
+      },
+      {
+        "time": 12.200000000000001,
+        "even_minus_ns": 0.9245385519821926,
+        "odd_minus_ns": 0.521712982730721,
+        "even_minus_odd": 0.7045191362133277
+      },
+      {
+        "time": 12.4,
+        "even_minus_ns": 0.9384783947962252,
+        "odd_minus_ns": 0.5366451438359306,
+        "even_minus_odd": 0.7162796253253652
+      },
+      {
+        "time": 12.6,
+        "even_minus_ns": 0.9510548979904235,
+        "odd_minus_ns": 0.5491961121480103,
+        "even_minus_odd": 0.728495730115881
+      },
+      {
+        "time": 12.8,
+        "even_minus_ns": 0.9613773063287586,
+        "odd_minus_ns": 0.5592533997650639,
+        "even_minus_odd": 0.7401576977039555
+      },
+      {
+        "time": 13.0,
+        "even_minus_ns": 0.9690776638781986,
+        "odd_minus_ns": 0.5671251661156071,
+        "even_minus_odd": 0.7507620437515348
+      },
+      {
+        "time": 13.200000000000001,
+        "even_minus_ns": 0.9748681472298161,
+        "odd_minus_ns": 0.5733138451121329,
+        "even_minus_odd": 0.7609667974498528
+      },
+      {
+        "time": 13.4,
+        "even_minus_ns": 0.9804189175691702,
+        "odd_minus_ns": 0.578343088956101,
+        "even_minus_odd": 0.772167372336338
+      },
+      {
+        "time": 13.6,
+        "even_minus_ns": 0.9871761977650946,
+        "odd_minus_ns": 0.5827519634367129,
+        "even_minus_odd": 0.785219467440127
+      },
+      {
+        "time": 13.8,
+        "even_minus_ns": 0.9955645122104532,
+        "odd_minus_ns": 0.5871586769973276,
+        "even_minus_odd": 0.7999862724883062
+      },
+      {
+        "time": 14.0,
+        "even_minus_ns": 1.005327689447146,
+        "odd_minus_ns": 0.592244655705362,
+        "even_minus_odd": 0.816007639739624
+      }
+    ],
+    "mean_flux_even_minus_odd_by_block": [
+      0.0012374704379920776,
+      0.0035566924851304325,
+      0.006405897825961444
+    ],
+    "mean_power_even_minus_odd_by_block": [
+      0.022532313725814625,
+      0.03691140248712633,
+      0.038359541237390216
+    ]
+  }
+]

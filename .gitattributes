@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.dat -text
+*.npz -text
+*.pdf -text

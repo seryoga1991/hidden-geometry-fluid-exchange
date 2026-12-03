@@ -1,0 +1,40 @@
+{
+  "continuum_ratio": 0.20648238776246575,
+  "ring_refinement": [
+    {
+      "sites": 8,
+      "lowest_odd_eigenvalue": 0.24680370769166451,
+      "static_odd_even_ratio": 0.21255410727579865
+    },
+    {
+      "sites": 12,
+      "lowest_odd_eigenvalue": 0.24857536406588854,
+      "static_odd_even_ratio": 0.20919559174093486
+    },
+    {
+      "sites": 24,
+      "lowest_odd_eigenvalue": 0.24964323028698607,
+      "static_odd_even_ratio": 0.20716290905102078
+    },
+    {
+      "sites": 48,
+      "lowest_odd_eigenvalue": 0.24991076935733286,
+      "static_odd_even_ratio": 0.20665265747488457
+    },
+    {
+      "sites": 96,
+      "lowest_odd_eigenvalue": 0.24997768995024716,
+      "static_odd_even_ratio": 0.2065249639122274
+    },
+    {
+      "sites": 192,
+      "lowest_odd_eigenvalue": 0.2499944223382332,
+      "static_odd_even_ratio": 0.20649303234515656
+    },
+    {
+      "sites": 384,
+      "lowest_odd_eigenvalue": 0.2499986055752251,
+      "static_odd_even_ratio": 0.20648504894221245
+    }
+  ]
+}

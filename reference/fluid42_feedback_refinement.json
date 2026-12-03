@@ -1,0 +1,40 @@
+{
+  "labels": [
+    "seed27",
+    "dt_half"
+  ],
+  "steps": [
+    0.04,
+    0.02
+  ],
+  "window": [
+    0.0,
+    2.0
+  ],
+  "max_differences_by_branch": {
+    "ns": {
+      "U": 1.174862419850431e-08,
+      "force": 0.0,
+      "fluid_energy": 9.009051671338142e-09,
+      "carrier_energy": 0.0,
+      "max_flux_difference_at_k8": 4.282360209842406e-08,
+      "max_cumulative_carrier_work_difference": 0.0
+    },
+    "even": {
+      "U": 1.0251546556094837e-08,
+      "force": 1.8339105234410624e-09,
+      "fluid_energy": 8.163434705998895e-09,
+      "carrier_energy": 6.935300528310151e-10,
+      "max_flux_difference_at_k8": 4.323212554960265e-08,
+      "max_cumulative_carrier_work_difference": 4.0685009441293607e-10
+    },
+    "odd": {
+      "U": 4.856524212781821e-07,
+      "force": 1.9030609955603128e-07,
+      "fluid_energy": 9.988786708881037e-08,
+      "carrier_energy": 2.470771329372845e-08,
+      "max_flux_difference_at_k8": 4.225273966471099e-08,
+      "max_cumulative_carrier_work_difference": 1.282450053808476e-07
+    }
+  }
+}

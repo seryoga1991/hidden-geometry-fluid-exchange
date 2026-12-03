@@ -1,0 +1,1488 @@
+{
+  "source": "https://www.openpipeflow.org/index.php?title=File:Re5300.Retau180.5D.tgz",
+  "state": "Re5300.Retau180.5D/state0005.cdf.dat",
+  "time": 507.0225297012659,
+  "Re_b": 5300.0,
+  "length_over_R": 9.99999253114992,
+  "steady": {
+    "working_grid": [
+      64,
+      288,
+      288
+    ],
+    "radial_derivative_width": 9,
+    "bulk_speed_over_Ub": 0.9996193303635166,
+    "kinetic_energy_over_Ub2": 0.6663917261948166,
+    "fluctuation_kinetic_energy_over_Ub2": 7.511122128889872e-32,
+    "viscous_loss_over_Ub3_per_R": 0.0030198923400215176,
+    "input_over_Ub3_per_R": 0.0030188679245283386,
+    "Darcy_friction": 0.012075471698113354,
+    "friction_Reynolds": 102.95630140987063,
+    "vortex_stretching_over_Ub3_per_R3": 0.0,
+    "helicity_over_Ub2_per_R": 0.0,
+    "relative_divergence_rms": 0.0,
+    "advective_global_error_over_Ub3_per_R": 0.0,
+    "axial_cutoff_harmonics": [
+      2,
+      4,
+      8,
+      12,
+      16,
+      24
+    ],
+    "axial_energy_flux_over_Ub3_per_R": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "turbulent": {
+    "working_grid": [
+      64,
+      288,
+      288
+    ],
+    "radial_derivative_width": 9,
+    "bulk_speed_over_Ub": 0.9997159190886595,
+    "kinetic_energy_over_Ub2": 0.5533815713080787,
+    "fluctuation_kinetic_energy_over_Ub2": 0.010108247372375685,
+    "viscous_loss_over_Ub3_per_R": 0.00901082505558824,
+    "input_over_Ub3_per_R": 0.009106357814909637,
+    "Darcy_friction": 0.03642543125963855,
+    "friction_Reynolds": 178.81470542883622,
+    "vortex_stretching_over_Ub3_per_R3": 5.925848275897341,
+    "helicity_over_Ub2_per_R": 0.0013312148058317965,
+    "relative_divergence_rms": 0.0029580281762841957,
+    "advective_global_error_over_Ub3_per_R": -1.452041782284701e-05,
+    "axial_cutoff_harmonics": [
+      2,
+      4,
+      8,
+      12,
+      16,
+      24
+    ],
+    "axial_energy_flux_over_Ub3_per_R": [
+      0.0022890134949775064,
+      0.0018261834012313488,
+      0.001071160913450315,
+      0.0007117760623000978,
+      0.0004953131656012189,
+      0.0002599315870177999
+    ]
+  },
+  "radial_derivative_check": {
+    "working_grid": [
+      64,
+      288,
+      288
+    ],
+    "radial_derivative_width": 7,
+    "bulk_speed_over_Ub": 0.9997159190886595,
+    "kinetic_energy_over_Ub2": 0.5533815713080787,
+    "fluctuation_kinetic_energy_over_Ub2": 0.010108247372375685,
+    "viscous_loss_over_Ub3_per_R": 0.009006819346103142,
+    "input_over_Ub3_per_R": 0.009106357606155083,
+    "Darcy_friction": 0.036425430424620334,
+    "friction_Reynolds": 178.81470337925805,
+    "vortex_stretching_over_Ub3_per_R3": 5.914709438152265,
+    "helicity_over_Ub2_per_R": 0.0013309097454982976,
+    "relative_divergence_rms": 0.0026193817871521382,
+    "advective_global_error_over_Ub3_per_R": -1.8917396503185565e-05,
+    "axial_cutoff_harmonics": [
+      2,
+      4,
+      8,
+      12,
+      16,
+      24
+    ],
+    "axial_energy_flux_over_Ub3_per_R": [
+      0.002293278675198543,
+      0.0018305625077634329,
+      0.0010756408387016373,
+      0.0007162655848080993,
+      0.0004997901357485632,
+      0.0002643450521268899
+    ]
+  },
+  "topology": [
+    {
+      "grid": [
+        36,
+        36,
+        144
+      ],
+      "fields": {
+        "laminar_vorticity_magnitude": [
+          {
+            "coverage": 0.10588235294117647,
+            "components": 32,
+            "largest_share_of_excursion": 0.07407407407407407,
+            "components_with_winding": 32,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.2019607843137255,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3058823529411765,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5098039215686274,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "vorticity_magnitude": [
+          {
+            "coverage": 0.1,
+            "components": 257,
+            "largest_share_of_excursion": 0.9547249455337691,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.04527505446623094
+            },
+            "compatible_components": {
+              "z": 256
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.2,
+            "components": 442,
+            "largest_share_of_excursion": 0.9574142156862745,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.04258578431372549
+            },
+            "compatible_components": {
+              "z": 441
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3,
+            "components": 543,
+            "largest_share_of_excursion": 0.9679103122730573,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.03208968772694263
+            },
+            "compatible_components": {
+              "z": 542
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 383,
+            "largest_share_of_excursion": 0.9846269063180828,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.015373093681917211
+            },
+            "compatible_components": {
+              "z": 382
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "fast_axial_fluctuation": [
+          {
+            "coverage": 0.1,
+            "components": 107,
+            "largest_share_of_excursion": 0.30644063180827885,
+            "components_with_winding": 0,
+            "ambient_winding_rank": 0,
+            "ambient_winding_basis": [],
+            "compatible_fraction": {
+              "z": 1.0
+            },
+            "compatible_components": {
+              "z": 107
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.2,
+            "components": 70,
+            "largest_share_of_excursion": 0.9922726034858388,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.00772739651416122
+            },
+            "compatible_components": {
+              "z": 69
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3,
+            "components": 49,
+            "largest_share_of_excursion": 0.9942356572258533,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.005764342774146696
+            },
+            "compatible_components": {
+              "z": 48
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 39,
+            "largest_share_of_excursion": 0.9968001089324618,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0031998910675381264
+            },
+            "compatible_components": {
+              "z": 38
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "slow_axial_fluctuation": [
+          {
+            "coverage": 0.1,
+            "components": 101,
+            "largest_share_of_excursion": 0.20349945533769062,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.9208877995642701
+            },
+            "compatible_components": {
+              "z": 100
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.2,
+            "components": 98,
+            "largest_share_of_excursion": 0.9789283769063181,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.021071623093681918
+            },
+            "compatible_components": {
+              "z": 97
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3,
+            "components": 50,
+            "largest_share_of_excursion": 0.9895152505446623,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.010484749455337691
+            },
+            "compatible_components": {
+              "z": 49
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 31,
+            "largest_share_of_excursion": 0.9968273420479303,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0031726579520697166
+            },
+            "compatible_components": {
+              "z": 30
+            },
+            "target_fraction": 0.5
+          }
+        ]
+      },
+      "matched_shell": {
+        "vorticity_magnitude": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 6.386753299145566,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.1000072337962963,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.03146105664488017,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 5.600791899045649,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2000144675925926,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.047882625272331156,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 5.036672397356219,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.3000217013888889,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.06414760348583878,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.3106559116960306
+          }
+        ],
+        "fast_axial_fluctuation": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 0.11605905512431508,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.1000072337962963,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.020894607843137254,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 0.0747882536789883,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2000144675925926,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.08383714596949891,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 0.045428094487845794,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.3000217013888889,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.2011097494553377,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.007955584142997393
+          }
+        ],
+        "slow_axial_fluctuation": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 0.10191264064890754,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.1000072337962963,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.05200844226579521,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 0.07847178225431024,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2000144675925926,
+            "shell_axial_wrap": true,
+            "shell_axial_compatible_fraction": 0.881374321880651,
+            "volume_coverage": 0.09209558823529412,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 0.056463226767897196,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.3000217013888889,
+            "shell_axial_wrap": true,
+            "shell_axial_compatible_fraction": 0.1933694996986136,
+            "volume_coverage": 0.15134803921568626,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.05164192532613585
+          }
+        ]
+      }
+    },
+    {
+      "grid": [
+        48,
+        48,
+        192
+      ],
+      "fields": {
+        "laminar_vorticity_magnitude": [
+          {
+            "coverage": 0.1008869179600887,
+            "components": 14,
+            "largest_share_of_excursion": 0.21428571428571427,
+            "components_with_winding": 14,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.20232815964523282,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.30376940133037694,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5033259423503326,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "vorticity_magnitude": [
+          {
+            "coverage": 0.10000057742054694,
+            "components": 370,
+            "largest_share_of_excursion": 0.9661344804688627,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.03386551953113722
+            },
+            "compatible_components": {
+              "z": 369
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.20000115484109388,
+            "components": 568,
+            "largest_share_of_excursion": 0.9680543927014464,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.03194560729855357
+            },
+            "compatible_components": {
+              "z": 567
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3000017322616408,
+            "components": 707,
+            "largest_share_of_excursion": 0.9710713976383636,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0289286023616364
+            },
+            "compatible_components": {
+              "z": 706
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 405,
+            "largest_share_of_excursion": 0.9890405580192165,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.010959441980783444
+            },
+            "compatible_components": {
+              "z": 404
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "fast_axial_fluctuation": [
+          {
+            "coverage": 0.10000057742054694,
+            "components": 77,
+            "largest_share_of_excursion": 0.3059733810664896,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.7604873401276092
+            },
+            "compatible_components": {
+              "z": 76
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.20000115484109388,
+            "components": 51,
+            "largest_share_of_excursion": 0.9939659901261657,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.006034009873834339
+            },
+            "compatible_components": {
+              "z": 50
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3000017322616408,
+            "components": 58,
+            "largest_share_of_excursion": 0.9945049128581189,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.005495087141881033
+            },
+            "compatible_components": {
+              "z": 57
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 36,
+            "largest_share_of_excursion": 0.9974593495934959,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.002540650406504065
+            },
+            "compatible_components": {
+              "z": 35
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "slow_axial_fluctuation": [
+          {
+            "coverage": 0.10000057742054694,
+            "components": 86,
+            "largest_share_of_excursion": 0.20122989866327914,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.9044085804197823
+            },
+            "compatible_components": {
+              "z": 85
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.20000115484109388,
+            "components": 69,
+            "largest_share_of_excursion": 0.9820134538210584,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.017986546178941593
+            },
+            "compatible_components": {
+              "z": 68
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3000017322616408,
+            "components": 49,
+            "largest_share_of_excursion": 0.9938120122027504,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.006187987797249569
+            },
+            "compatible_components": {
+              "z": 48
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 23,
+            "largest_share_of_excursion": 0.9993994826311899,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0006005173688100518
+            },
+            "compatible_components": {
+              "z": 22
+            },
+            "target_fraction": 0.5
+          }
+        ]
+      },
+      "matched_shell": {
+        "vorticity_magnitude": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 6.383393066690009,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.10001627604166667,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.029396480044345898,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 5.599633791283455,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2000054253472222,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.04535349685883223,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.6738812145903622
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 5.033687740097522,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2999945746527778,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.06141156226903178,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.26007239904094775
+          }
+        ],
+        "fast_axial_fluctuation": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 0.11625504662524036,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.10001627604166667,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.02067454268292683,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 0.07459286776626174,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2000054253472222,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.08485483647450111,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 0.04548272617362562,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2999945746527778,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.20145625461936437,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.0061767319212359196
+          }
+        ],
+        "slow_axial_fluctuation": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 0.10192726139085405,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.10001627604166667,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.052556818181818184,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 0.0785253375605802,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2000054253472222,
+            "shell_axial_wrap": true,
+            "shell_axial_compatible_fraction": 0.8814593788145938,
+            "volume_coverage": 0.09291274020694752,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 0.05634708842877235,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2999945746527778,
+            "shell_axial_wrap": true,
+            "shell_axial_compatible_fraction": 0.19405009494529343,
+            "volume_coverage": 0.15436183481152993,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.0308233269741518
+          }
+        ]
+      }
+    },
+    {
+      "grid": [
+        64,
+        64,
+        240
+      ],
+      "fields": {
+        "laminar_vorticity_magnitude": [
+          {
+            "coverage": 0.10285006195786865,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.20074349442379183,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3023543990086741,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5043370508054523,
+            "components": 1,
+            "largest_share_of_excursion": 1.0,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.0
+            },
+            "compatible_components": {
+              "z": 0
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "vorticity_magnitude": [
+          {
+            "coverage": 0.1,
+            "components": 392,
+            "largest_share_of_excursion": 0.978430916976456,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.02156908302354399
+            },
+            "compatible_components": {
+              "z": 391
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.2,
+            "components": 559,
+            "largest_share_of_excursion": 0.9759267864518794,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.02407321354812061
+            },
+            "compatible_components": {
+              "z": 558
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3,
+            "components": 755,
+            "largest_share_of_excursion": 0.9760601679746661,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.023939832025333885
+            },
+            "compatible_components": {
+              "z": 754
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 436,
+            "largest_share_of_excursion": 0.9915685667079719,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.008431433292028088
+            },
+            "compatible_components": {
+              "z": 435
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "fast_axial_fluctuation": [
+          {
+            "coverage": 0.1,
+            "components": 78,
+            "largest_share_of_excursion": 0.30503923998347793,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.7372857290375878
+            },
+            "compatible_components": {
+              "z": 77
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.2,
+            "components": 44,
+            "largest_share_of_excursion": 0.9966181330028914,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.003381866997108633
+            },
+            "compatible_components": {
+              "z": 43
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3,
+            "components": 35,
+            "largest_share_of_excursion": 0.9955596860801321,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.004440313919867823
+            },
+            "compatible_components": {
+              "z": 34
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 35,
+            "largest_share_of_excursion": 0.9966258777364725,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.003374122263527468
+            },
+            "compatible_components": {
+              "z": 34
+            },
+            "target_fraction": 0.5
+          }
+        ],
+        "slow_axial_fluctuation": [
+          {
+            "coverage": 0.1,
+            "components": 65,
+            "largest_share_of_excursion": 0.23680813713341595,
+            "components_with_winding": 2,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.6845957249070632
+            },
+            "compatible_components": {
+              "z": 63
+            },
+            "target_fraction": 0.1
+          },
+          {
+            "coverage": 0.2,
+            "components": 55,
+            "largest_share_of_excursion": 0.981283560512185,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.018716439487814953
+            },
+            "compatible_components": {
+              "z": 54
+            },
+            "target_fraction": 0.2
+          },
+          {
+            "coverage": 0.3,
+            "components": 40,
+            "largest_share_of_excursion": 0.9953875808894396,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.004612419110560375
+            },
+            "compatible_components": {
+              "z": 39
+            },
+            "target_fraction": 0.3
+          },
+          {
+            "coverage": 0.5,
+            "components": 25,
+            "largest_share_of_excursion": 0.9995766212308963,
+            "components_with_winding": 1,
+            "ambient_winding_rank": 1,
+            "ambient_winding_basis": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "compatible_fraction": {
+              "z": 0.00042337876910367617
+            },
+            "compatible_components": {
+              "z": 24
+            },
+            "target_fraction": 0.5
+          }
+        ]
+      },
+      "matched_shell": {
+        "vorticity_magnitude": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 6.385131892261061,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.1,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.03145007228418009,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 5.601205713177356,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.04873115448161917,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.6668873996768468
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 5.033923404384726,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.3,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.06532424617926477,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.0789400885235536
+          }
+        ],
+        "fast_axial_fluctuation": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 0.11637788358868795,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.1,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.020643587360594795,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 0.07468039901114738,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.08409748038000826,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 0.04553928467676888,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.3,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.19973022511358943,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.0035415387598151677
+          }
+        ],
+        "slow_axial_fluctuation": [
+          {
+            "target_shell_fraction": 0.1,
+            "threshold": 0.10193109422409441,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.1,
+            "shell_axial_wrap": false,
+            "shell_axial_compatible_fraction": 1.0,
+            "volume_coverage": 0.05183421106980587,
+            "volume_axial_wrap": false,
+            "volume_axial_compatible_fraction": 1.0
+          },
+          {
+            "target_shell_fraction": 0.2,
+            "threshold": 0.07847876370307867,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.2,
+            "shell_axial_wrap": true,
+            "shell_axial_compatible_fraction": 0.8812934027777778,
+            "volume_coverage": 0.09245921106980587,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.7797710456512634
+          },
+          {
+            "target_shell_fraction": 0.3,
+            "threshold": 0.05641728485328568,
+            "unfiltered_shell_r_over_R": 0.95,
+            "shell_coverage": 0.3,
+            "shell_axial_wrap": true,
+            "shell_axial_compatible_fraction": 0.1935763888888889,
+            "volume_coverage": 0.15372908921933084,
+            "volume_axial_wrap": true,
+            "volume_axial_compatible_fraction": 0.028195504504731437
+          }
+        ]
+      }
+    }
+  ]
+}

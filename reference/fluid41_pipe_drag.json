@@ -1,0 +1,256 @@
+{
+  "thresholds_for_fractions": [
+    "y+ \u2264 15",
+    "y+ \u2264 30",
+    "y/R \u2264 0.10",
+    "y/R \u2264 0.20"
+  ],
+  "profiles": [
+    {
+      "archive_case": 180,
+      "Re_b": 5300,
+      "Re_tau": 180.3,
+      "Darcy_friction": 0.037,
+      "laminar_Darcy_friction": 0.012075471698113207,
+      "reconstructed_friction": 0.03722177789595017,
+      "extra_friction": {
+        "integral": 0.025146306197836966,
+        "fraction_within": [
+          0.09627041853314004,
+          0.34512971513373913,
+          0.1436732611447263,
+          0.4400664040043986
+        ],
+        "half_integral_at_y_over_R": 0.2230245554853814
+      },
+      "production": {
+        "integral": 0.0032913344109277176,
+        "fraction_within": [
+          0.34160121809199173,
+          0.6816663919133376,
+          0.4403794095317426,
+          0.7484265424127721
+        ],
+        "half_integral_at_y_over_R": 0.11195945257047979
+      },
+      "production_fraction_of_input": 0.35581993631651004,
+      "production_from_subtracted_momentum_profile": 0.003236606125248186,
+      "mean_flow_viscous_dissipation": 0.005858863912265829,
+      "peak_production_y_plus": 12.35731125,
+      "bulk_from_archived_velocity": 0.9887739234459162,
+      "bulk_from_momentum_gradient": 0.9820725772422219,
+      "near_wall_production_exponent": 2.6238205667009495
+    },
+    {
+      "archive_case": 500,
+      "Re_b": 17000,
+      "Re_tau": 495.6,
+      "Darcy_friction": 0.02719,
+      "laminar_Darcy_friction": 0.0037647058823529413,
+      "reconstructed_friction": 0.027176830467787984,
+      "extra_friction": {
+        "integral": 0.023412124585435044,
+        "fraction_within": [
+          0.03592103022520014,
+          0.13332413411779329,
+          0.2649002805452807,
+          0.5389881813405772
+        ],
+        "half_integral_at_y_over_R": 0.18352381949821941
+      },
+      "production": {
+        "integral": 0.0031592573682669577,
+        "fraction_within": [
+          0.2674264596356994,
+          0.5219262813751602,
+          0.6572552919661955,
+          0.8117359153468018
+        ],
+        "half_integral_at_y_over_R": 0.05648116468527483
+      },
+      "production_fraction_of_input": 0.46476754222389965,
+      "production_from_subtracted_momentum_profile": 0.003187306319726935,
+      "mean_flow_viscous_dissipation": 0.0036398620856227947,
+      "peak_production_y_plus": 11.3988,
+      "bulk_from_archived_velocity": 0.9999186137206001,
+      "bulk_from_momentum_gradient": 1.0036200765415322,
+      "near_wall_production_exponent": 2.5296615647021286
+    },
+    {
+      "archive_case": 1140,
+      "Re_b": 44000,
+      "Re_tau": 1132.2,
+      "Darcy_friction": 0.02119,
+      "laminar_Darcy_friction": 0.0014545454545454545,
+      "reconstructed_friction": 0.021196062191248838,
+      "extra_friction": {
+        "integral": 0.019741516736703383,
+        "fraction_within": [
+          0.015786328454915798,
+          0.05899235399206679,
+          0.30711167735299855,
+          0.5662897596466366
+        ],
+        "half_integral_at_y_over_R": 0.17093599155929387
+      },
+      "production": {
+        "integral": 0.0028193247984174387,
+        "fraction_within": [
+          0.2175078586896829,
+          0.4219989942231818,
+          0.7017825111731613,
+          0.8380076690149025
+        ],
+        "half_integral_at_y_over_R": 0.03687376604456643
+      },
+      "production_fraction_of_input": 0.532199112490314,
+      "production_from_subtracted_momentum_profile": 0.002795708384742756,
+      "mean_flow_viscous_dissipation": 0.002485316174395773,
+      "peak_production_y_plus": 11.279542500000002,
+      "bulk_from_archived_velocity": 1.0007434612837995,
+      "bulk_from_momentum_gradient": 0.99578634782825,
+      "near_wall_production_exponent": 2.5283641368385124
+    },
+    {
+      "archive_case": 2000,
+      "Re_b": 82500,
+      "Re_tau": 1972.0,
+      "Darcy_friction": 0.01828,
+      "laminar_Darcy_friction": 0.0007757575757575758,
+      "reconstructed_friction": 0.018280868407146333,
+      "extra_friction": {
+        "integral": 0.017505110831388757,
+        "fraction_within": [
+          0.009075670136503903,
+          0.03395109130603591,
+          0.32146933726440835,
+          0.5757240809208097
+        ],
+        "half_integral_at_y_over_R": 0.1663999637867237
+      },
+      "production": {
+        "integral": 0.002588730010956056,
+        "fraction_within": [
+          0.19328243194464234,
+          0.3738950590875181,
+          0.7340852828110641,
+          0.8585328762389336
+        ],
+        "half_integral_at_y_over_R": 0.028473788558201117
+      },
+      "production_fraction_of_input": 0.5664617091807562,
+      "production_from_subtracted_momentum_profile": 0.0025867275422564607,
+      "mean_flow_viscous_dissipation": 0.0019827818961318374,
+      "peak_production_y_plus": 11.21575,
+      "bulk_from_archived_velocity": 0.9999090389200922,
+      "bulk_from_momentum_gradient": 0.9989722374239363,
+      "near_wall_production_exponent": 2.5274683117280987
+    },
+    {
+      "archive_case": 3000,
+      "Re_b": 133000,
+      "Re_tau": 3026.8,
+      "Darcy_friction": 0.01657,
+      "laminar_Darcy_friction": 0.000481203007518797,
+      "reconstructed_friction": 0.01659019329545575,
+      "extra_friction": {
+        "integral": 0.016108990287936952,
+        "fraction_within": [
+          0.005916548788445689,
+          0.02210873679858209,
+          0.32801560668941815,
+          0.5796419776487777
+        ],
+        "half_integral_at_y_over_R": 0.164413298978028
+      },
+      "production": {
+        "integral": 0.0024387617682688247,
+        "fraction_within": [
+          0.1787483076366352,
+          0.34496899916374923,
+          0.7623328564377913,
+          0.8760268737154506
+        ],
+        "half_integral_at_y_over_R": 0.023081108454429344
+      },
+      "production_fraction_of_input": 0.5887173852187868,
+      "production_from_subtracted_momentum_profile": 0.0022687752397281095,
+      "mean_flow_viscous_dissipation": 0.0017048995316608232,
+      "peak_production_y_plus": 11.236995,
+      "bulk_from_archived_velocity": 0.9996977419782939,
+      "bulk_from_momentum_gradient": 0.9581368832810467,
+      "near_wall_production_exponent": 2.5268209772610972
+    },
+    {
+      "archive_case": 6000,
+      "Re_b": 285000,
+      "Re_tau": 6006.4,
+      "Darcy_friction": 0.01421,
+      "laminar_Darcy_friction": 0.00022456140350877193,
+      "reconstructed_friction": 0.014189098905452618,
+      "extra_friction": {
+        "integral": 0.013964537501943847,
+        "fraction_within": [
+          0.0029875891817127036,
+          0.011162077120091382,
+          0.3359296685342418,
+          0.5857750561268256
+        ],
+        "half_integral_at_y_over_R": 0.16155317174616626
+      },
+      "production": {
+        "integral": 0.002197445804667974,
+        "fraction_within": [
+          0.1588682919722366,
+          0.3063811508063807,
+          0.7960875807062232,
+          0.8946136287914842
+        ],
+        "half_integral_at_y_over_R": 0.01643654727423564
+      },
+      "production_fraction_of_input": 0.6185632103217379,
+      "production_from_subtracted_momentum_profile": 0.0025318030406829006,
+      "mean_flow_viscous_dissipation": 0.0013512022844664028,
+      "peak_production_y_plus": 11.186919999999999,
+      "bulk_from_archived_velocity": 0.9987873855238913,
+      "bulk_from_momentum_gradient": 1.0931943360851835,
+      "near_wall_production_exponent": 2.526398985529483
+    },
+    {
+      "archive_case": 12000,
+      "Re_b": 612000,
+      "Re_tau": 12054.5,
+      "Darcy_friction": 0.01242,
+      "laminar_Darcy_friction": 0.0001045751633986928,
+      "reconstructed_friction": 0.01245207159270766,
+      "extra_friction": {
+        "integral": 0.012347496429308966,
+        "fraction_within": [
+          0.001486268921733949,
+          0.005541641517137877,
+          0.3384644209117648,
+          0.586187373255416
+        ],
+        "half_integral_at_y_over_R": 0.16108837932531453
+      },
+      "production": {
+        "integral": 0.00200841951456367,
+        "fraction_within": [
+          0.1428433414200583,
+          0.27511820457121583,
+          0.8215883395655798,
+          0.9048198723876167
+        ],
+        "half_integral_at_y_over_R": 0.011445009415316662
+      },
+      "production_fraction_of_input": 0.6468339821461094,
+      "production_from_subtracted_momentum_profile": 0.0010515758852052742,
+      "mean_flow_viscous_dissipation": 0.0011002665326234273,
+      "peak_production_y_plus": 11.1504125,
+      "bulk_from_archived_velocity": 1.000185328885897,
+      "bulk_from_momentum_gradient": 0.6931748583952968,
+      "near_wall_production_exponent": 2.5249686954033472
+    }
+  ],
+  "equal_area_square_to_circle_laminar_pressure_gradient": 1.1321548195372724
+}

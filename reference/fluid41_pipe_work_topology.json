@@ -1,0 +1,120 @@
+{
+  "production_overlap": [
+    {
+      "grid": [
+        48,
+        48,
+        192
+      ],
+      "mean_signed_production_over_Ub3_per_R": 0.0034225132036205096,
+      "mean_positive_production_over_Ub3_per_R": 0.004134502498711898,
+      "mean_negative_magnitude_over_Ub3_per_R": 0.0007119892950913894,
+      "observations": [
+        {
+          "selected_fraction": 0.1,
+          "compatible_fraction_of_selected": 0.03386551953113722,
+          "selected_fraction_of_total_positive_work": 0.12464869993496328,
+          "compatible_fraction_of_total_positive_work": 0.003855877671095675,
+          "selected_fraction_of_total_negative_work": 0.18742670293206296,
+          "compatible_fraction_of_total_negative_work": 0.007056717944191913,
+          "signed_work_selected": 0.0003819145552403925,
+          "signed_work_compatible": 1.0917828231128524e-05
+        },
+        {
+          "selected_fraction": 0.2,
+          "compatible_fraction_of_selected": 0.03194560729855357,
+          "selected_fraction_of_total_positive_work": 0.3320300457112445,
+          "compatible_fraction_of_total_positive_work": 0.004073416746093492,
+          "selected_fraction_of_total_negative_work": 0.3873454176013991,
+          "compatible_fraction_of_total_negative_work": 0.007656547554587798,
+          "signed_work_selected": 0.0010969932628056662,
+          "signed_work_compatible": 1.1390171818793765e-05
+        },
+        {
+          "selected_fraction": 0.3,
+          "compatible_fraction_of_selected": 0.0289286023616364,
+          "selected_fraction_of_total_positive_work": 0.543239699953636,
+          "compatible_fraction_of_total_positive_work": 0.0032149288598192884,
+          "selected_fraction_of_total_negative_work": 0.545685808076403,
+          "compatible_fraction_of_total_negative_work": 0.00595116946412533,
+          "signed_work_selected": 0.001857503443024116,
+          "signed_work_compatible": 9.054962452371849e-06
+        },
+        {
+          "selected_fraction": 0.5,
+          "compatible_fraction_of_selected": 0.010959441980783444,
+          "selected_fraction_of_total_positive_work": 0.7819894180792197,
+          "compatible_fraction_of_total_positive_work": 0.0008016408496920753,
+          "selected_fraction_of_total_negative_work": 0.7703035572422294,
+          "compatible_fraction_of_total_negative_work": 0.0014406887412705806,
+          "signed_work_selected": 0.0026846893162875123,
+          "signed_work_compatible": 2.2886311347780727e-06
+        }
+      ]
+    },
+    {
+      "grid": [
+        64,
+        64,
+        240
+      ],
+      "mean_signed_production_over_Ub3_per_R": 0.0034072562725387984,
+      "mean_positive_production_over_Ub3_per_R": 0.004106877021288375,
+      "mean_negative_magnitude_over_Ub3_per_R": 0.0006996207487495766,
+      "observations": [
+        {
+          "selected_fraction": 0.1,
+          "compatible_fraction_of_selected": 0.02156908302354399,
+          "selected_fraction_of_total_positive_work": 0.11938189029495404,
+          "compatible_fraction_of_total_positive_work": 0.0023747225894142116,
+          "selected_fraction_of_total_negative_work": 0.17410981467800463,
+          "compatible_fraction_of_total_negative_work": 0.00459102661219626,
+          "signed_work_selected": 0.00036847590310064076,
+          "signed_work_compatible": 6.540716158445675e-06
+        },
+        {
+          "selected_fraction": 0.2,
+          "compatible_fraction_of_selected": 0.02407321354812061,
+          "selected_fraction_of_total_positive_work": 0.32202540387616285,
+          "compatible_fraction_of_total_positive_work": 0.0030175061252819203,
+          "selected_fraction_of_total_negative_work": 0.3750014638765567,
+          "compatible_fraction_of_total_negative_work": 0.005965194196000996,
+          "signed_work_selected": 0.0010601599265106171,
+          "signed_work_compatible": 8.219152937674391e-06
+        },
+        {
+          "selected_fraction": 0.3,
+          "compatible_fraction_of_selected": 0.023939832025333885,
+          "selected_fraction_of_total_positive_work": 0.5393685770941172,
+          "compatible_fraction_of_total_positive_work": 0.0026846043278382207,
+          "selected_fraction_of_total_negative_work": 0.5382367407405054,
+          "compatible_fraction_of_total_negative_work": 0.005095237176263859,
+          "signed_work_selected": 0.0018385588237114336,
+          "signed_work_compatible": 7.460606176935712e-06
+        },
+        {
+          "selected_fraction": 0.5,
+          "compatible_fraction_of_selected": 0.008431433292028088,
+          "selected_fraction_of_total_positive_work": 0.7796756461068638,
+          "compatible_fraction_of_total_positive_work": 0.000640723572750317,
+          "selected_fraction_of_total_negative_work": 0.7644393287269261,
+          "compatible_fraction_of_total_negative_work": 0.0010738110656559293,
+          "signed_work_selected": 0.002667214379516889,
+          "signed_work_compatible": 1.8801124161562851e-06
+        }
+      ]
+    }
+  ],
+  "kinematic_reflection": {
+    "axial_energy_flux_over_Ub3_per_R": [
+      -0.002289013494977508,
+      -0.0018261834012313497,
+      -0.0010711609134503174,
+      -0.0007117760623000985,
+      -0.0004953131656012192,
+      -0.0002599315870177981
+    ],
+    "vortex_stretching_over_Ub3_per_R3": -5.925848275897342,
+    "Darcy_friction": 0.03642543125963855
+  }
+}

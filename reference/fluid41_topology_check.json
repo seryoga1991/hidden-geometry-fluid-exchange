@@ -1,0 +1,402 @@
+{
+  "exact": {
+    "empty": {
+      "coverage": 0.0,
+      "components": 0,
+      "largest_share_of_excursion": 0.0,
+      "components_with_winding": 0,
+      "ambient_winding_rank": 0,
+      "ambient_winding_basis": [],
+      "compatible_fraction": {
+        "x": null,
+        "z": null,
+        "xz": null
+      },
+      "compatible_components": {
+        "x": 0,
+        "z": 0,
+        "xz": 0
+      }
+    },
+    "ambient_torus": {
+      "coverage": 1.0,
+      "components": 1,
+      "largest_share_of_excursion": 1.0,
+      "components_with_winding": 1,
+      "ambient_winding_rank": 3,
+      "ambient_winding_basis": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "compatible_fraction": {
+        "x": 0.0,
+        "z": 0.0,
+        "xz": 0.0
+      },
+      "compatible_components": {
+        "x": 0,
+        "z": 0,
+        "xz": 0
+      }
+    },
+    "slab_xy_normal_y": {
+      "coverage": 0.25,
+      "components": 1,
+      "largest_share_of_excursion": 1.0,
+      "components_with_winding": 1,
+      "ambient_winding_rank": 2,
+      "ambient_winding_basis": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "compatible_fraction": {
+        "x": 0.0,
+        "z": 0.0,
+        "xz": 0.0
+      },
+      "compatible_components": {
+        "x": 0,
+        "z": 0,
+        "xz": 0
+      }
+    },
+    "blob_crossing_x_seam": {
+      "coverage": 0.015625,
+      "components": 1,
+      "largest_share_of_excursion": 1.0,
+      "components_with_winding": 0,
+      "ambient_winding_rank": 0,
+      "ambient_winding_basis": [],
+      "compatible_fraction": {
+        "x": 1.0,
+        "z": 1.0,
+        "xz": 1.0
+      },
+      "compatible_components": {
+        "x": 1,
+        "z": 1,
+        "xz": 1
+      }
+    },
+    "x_ring_with_isolated_blob": {
+      "coverage": 0.011574074074074073,
+      "components": 2,
+      "largest_share_of_excursion": 0.6,
+      "components_with_winding": 1,
+      "ambient_winding_rank": 1,
+      "ambient_winding_basis": [
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "compatible_fraction": {
+        "x": 0.4,
+        "z": 1.0,
+        "xz": 0.4
+      },
+      "compatible_components": {
+        "x": 1,
+        "z": 2,
+        "xz": 1
+      }
+    },
+    "diagonal_x_z": {
+      "coverage": 0.013888888888888888,
+      "components": 1,
+      "largest_share_of_excursion": 1.0,
+      "components_with_winding": 1,
+      "ambient_winding_rank": 1,
+      "ambient_winding_basis": [
+        [
+          -1,
+          0,
+          -1
+        ]
+      ],
+      "compatible_fraction": {
+        "x": 0.0,
+        "z": 0.0,
+        "xz": 1.0
+      },
+      "compatible_components": {
+        "x": 0,
+        "z": 0,
+        "xz": 1
+      }
+    },
+    "double_x_single_z": {
+      "coverage": 0.020833333333333332,
+      "components": 1,
+      "largest_share_of_excursion": 1.0,
+      "components_with_winding": 1,
+      "ambient_winding_rank": 1,
+      "ambient_winding_basis": [
+        [
+          -2,
+          0,
+          -1
+        ]
+      ],
+      "compatible_fraction": {
+        "x": 1.0,
+        "z": 0.0,
+        "xz": 0.0
+      },
+      "compatible_components": {
+        "x": 1,
+        "z": 0,
+        "xz": 0
+      }
+    }
+  },
+  "random_seam_characters": 720,
+  "fields": {
+    "shear": {
+      "0.1": {
+        "coverage": 0.125,
+        "components": 4,
+        "largest_share_of_excursion": 0.25,
+        "components_with_winding": 4,
+        "ambient_winding_rank": 2,
+        "ambient_winding_basis": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "compatible_fraction": {
+          "x": 0.0,
+          "z": 0.0
+        },
+        "compatible_components": {
+          "x": 0,
+          "z": 0
+        },
+        "threshold": 1.0,
+        "target_fraction": 0.1
+      },
+      "0.2": {
+        "coverage": 0.375,
+        "components": 4,
+        "largest_share_of_excursion": 0.25,
+        "components_with_winding": 4,
+        "ambient_winding_rank": 2,
+        "ambient_winding_basis": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "compatible_fraction": {
+          "x": 0.0,
+          "z": 0.0
+        },
+        "compatible_components": {
+          "x": 0,
+          "z": 0
+        },
+        "threshold": 0.7071067811865483,
+        "target_fraction": 0.2
+      },
+      "0.3": {
+        "coverage": 0.375,
+        "components": 4,
+        "largest_share_of_excursion": 0.25,
+        "components_with_winding": 4,
+        "ambient_winding_rank": 2,
+        "ambient_winding_basis": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "compatible_fraction": {
+          "x": 0.0,
+          "z": 0.0
+        },
+        "compatible_components": {
+          "x": 0,
+          "z": 0
+        },
+        "threshold": 0.7071067811865476,
+        "target_fraction": 0.3
+      }
+    },
+    "constant": {
+      "0.1": {
+        "coverage": 1.0,
+        "components": 1,
+        "largest_share_of_excursion": 1.0,
+        "components_with_winding": 1,
+        "ambient_winding_rank": 3,
+        "ambient_winding_basis": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "compatible_fraction": {
+          "x": 0.0,
+          "z": 0.0
+        },
+        "compatible_components": {
+          "x": 0,
+          "z": 0
+        },
+        "threshold": 0.0,
+        "target_fraction": 0.1
+      },
+      "0.2": {
+        "coverage": 1.0,
+        "components": 1,
+        "largest_share_of_excursion": 1.0,
+        "components_with_winding": 1,
+        "ambient_winding_rank": 3,
+        "ambient_winding_basis": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "compatible_fraction": {
+          "x": 0.0,
+          "z": 0.0
+        },
+        "compatible_components": {
+          "x": 0,
+          "z": 0
+        },
+        "threshold": 0.0,
+        "target_fraction": 0.2
+      },
+      "0.3": {
+        "coverage": 1.0,
+        "components": 1,
+        "largest_share_of_excursion": 1.0,
+        "components_with_winding": 1,
+        "ambient_winding_rank": 3,
+        "ambient_winding_basis": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "compatible_fraction": {
+          "x": 0.0,
+          "z": 0.0
+        },
+        "compatible_components": {
+          "x": 0,
+          "z": 0
+        },
+        "threshold": 0.0,
+        "target_fraction": 0.3
+      }
+    },
+    "shear_rms": {
+      "coverage": 0.125,
+      "components": 4,
+      "largest_share_of_excursion": 0.25,
+      "components_with_winding": 4,
+      "ambient_winding_rank": 2,
+      "ambient_winding_basis": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "compatible_fraction": {
+        "x": 0.0,
+        "z": 0.0
+      },
+      "compatible_components": {
+        "x": 0,
+        "z": 0
+      },
+      "threshold": 0.7778174593052026,
+      "rms": 0.7071067811865478,
+      "threshold_rms": 1.1
+    },
+    "time_20_cubical_32_fields": 0.9727712000003521
+  }
+}

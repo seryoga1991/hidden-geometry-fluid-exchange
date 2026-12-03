@@ -1,0 +1,736 @@
+{
+  "case": "exact_base_periodic",
+  "window": [
+    90.0,
+    170.0
+  ],
+  "grid": [
+    64,
+    64
+  ],
+  "time_step": 0.025,
+  "late_growth": 2.3534474404457817,
+  "late_growth_blocks": [
+    2.3534474404457826,
+    2.3534474404457826,
+    2.353447440445782,
+    2.353447440445782
+  ],
+  "mean_transfer": 0.0,
+  "final_relative_departure": 3.026422582114611e-15,
+  "snapshots": 41,
+  "summary": {
+    "positive_vorticity": {
+      "loops": 4.0,
+      "components": 4.0,
+      "x_wrap": 1.0,
+      "compatible_fraction": 0.0
+    },
+    "negative_vorticity": {
+      "loops": 4.0,
+      "components": 4.0,
+      "x_wrap": 1.0,
+      "compatible_fraction": 0.0
+    },
+    "transfer": null
+  },
+  "sampled": [
+    {
+      "time": 90.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 92.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 94.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 96.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 98.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 100.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 102.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 104.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 106.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 108.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 110.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 112.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 114.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 116.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 118.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 120.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 122.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 124.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 126.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 128.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 130.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 132.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 134.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 136.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 138.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 140.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 142.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 144.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 146.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 148.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 150.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 152.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 154.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 156.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 158.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 160.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 162.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 164.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 166.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 168.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    },
+    {
+      "time": 170.0,
+      "net_enstrophy_transfer": 0.0,
+      "positive_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "negative_vorticity": {
+        "loops": 4,
+        "components": 4,
+        "x_wrap": true,
+        "compatible_fraction": 0.0
+      },
+      "transfer": null
+    }
+  ]
+}
