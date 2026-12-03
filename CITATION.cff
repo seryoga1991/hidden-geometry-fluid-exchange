@@ -16,4 +16,5 @@ preferred-citation:
     - family-names: Trenkenschu
       given-names: Sergej
   year: 2026
-  url: "https://github.com/seryoga1991/hidden-geometry-fluid-exchange/blob/main/docs/paper.pdf"
+  doi: "10.5281/zenodo.24800766"
+  url: "https://doi.org/10.5281/zenodo.24800766"
