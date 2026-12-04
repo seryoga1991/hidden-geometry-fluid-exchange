@@ -6,7 +6,7 @@ A regional lift tested in three-dimensional flows and circular pipes
 
 A region-first lift separates measured volume and history averages from the comparisons carried by overlaps. Signed loop matching constrains coherent exchange. Matched three-dimensional flow simulations and public circular-pipe data test how that constraint relates to force, work and kinetic-energy transfer.
 
-[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo archive, all versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
+[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo v0.1.1](https://doi.org/10.5281/zenodo.24821662) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
 
 ## Reproduce the results
 
