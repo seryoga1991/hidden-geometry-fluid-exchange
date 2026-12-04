@@ -31,9 +31,12 @@ def block_summary(rows, flux_column, begin, end):
     assert abs(samples[0]["time"]-begin) < 1e-10
     assert abs(samples[-1]["time"]-end) < 1e-10
     times = [r["time"] for r in samples]
+    integrate = getattr(np, "trapezoid", None)
+    if integrate is None:
+        integrate = np.trapz
 
     def average(values):
-        return float(np.trapezoid(values, times)/(end-begin))
+        return float(integrate(values, times)/(end-begin))
 
     starts, ends = (samples[k]["cumulative_work"] for k in (0,-1))
     rates = {name:(ends[name]-value)/(end-begin) for name, value in starts.items()}
