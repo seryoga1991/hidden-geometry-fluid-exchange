@@ -1,6 +1,6 @@
 {
   "title": "The Hidden Geometry of Fluid Exchange",
-  "description": "<p>A regional lift tested in three-dimensional flows and circular pipes.</p><p>A region-first lift separates measured volume and history averages from the comparisons carried by overlaps. Signed loop matching constrains coherent exchange. Matched three-dimensional flow simulations and public circular-pipe data test how that constraint relates to force, work and kinetic-energy transfer.</p><p>Includes the CC BY 4.0 working manuscript and its MIT-licensed original reproduction code. Third-party data retain their cited terms.</p>",
+  "description": "<p>A regional lift tested in three-dimensional flows and circular pipes.</p><p>Signed matching of overlapping regions constrains which forces can be transmitted. Matched three-dimensional simulations and public pipe data relate this constraint to work and energy transfer. Paired backward histories distinguish shared and resampled shock launches, resolve a force-impulse crossover in stationary shear and quantify pressure compensation in two three-dimensional restarts. A controlled mixing example isolates a finite-window mechanism for vertical energy loss. A dissipation anomaly for the original fully three-dimensional contact remains open.</p><p>Includes the CC BY 4.0 working manuscript and its MIT-licensed original reproduction code. Third-party data retain their cited terms.</p>",
   "upload_type": "publication",
   "publication_type": "preprint",
   "creators": [
@@ -15,6 +15,8 @@
     "turbulence",
     "circular pipe",
     "energy transfer",
-    "signed gluing"
+    "signed gluing",
+    "anomalous dissipation",
+    "stochastic Lagrangian trajectories"
   ]
 }

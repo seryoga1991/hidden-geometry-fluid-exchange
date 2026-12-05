@@ -28,7 +28,7 @@
 \begin{document}
 \thispagestyle{plain}
 \begin{center}
-{\small\color{papermuted} WORKING MANUSCRIPT \enspace / \enspace v0.1.1 \enspace / \enspace 4 DECEMBER 2026\par}
+{\small\color{papermuted} WORKING MANUSCRIPT \enspace / \enspace v0.2.0 \enspace / \enspace 5 DECEMBER 2026\par}
 \vspace{8pt}
 {\LARGE\bfseries\color{paperblue} The Hidden Geometry of Fluid Exchange\par}
 \vspace{5pt}
@@ -39,6 +39,7 @@
 \vspace{4pt}
 \begin{abstract}
 We formulate a fluid lift in which regions and their overlaps carry data that can be invisible under ordinary measurements. A doubled contact has multiple microscopic limits over one measured limit, and signed matching around a loop can obstruct a coherent force carrier. We derive a reciprocal force law with memory, an exact wall-shape constraint, and controls distinguishing signed energy transfer from observed winding. In forced three-dimensional Kolmogorov flow the same disturbance gives mean forward flux at cutoff eight of \(0.02398\) and \(0.02281\) on \(48^3\) and \(64^3\) grids. The matched steady shear has zero transfer. A longer Arnold--Beltrami--Childress calculation shows positive late separation rates and forward flux in all 111 sampled frames. In a public pipe snapshot a near-wall shell can miss an axial connection in the volume. A velocity transformation preserves the excursion topology and wall drag while reversing the axial flux. In the coupled periodic runs an even loop sign delivers eight to nine times the carrier work of the finite odd sign under the same prescribed drive amplitude. These results identify a topological constraint on coherent exchange and quantify its effect in the specified fluid model.
+A shock calculation gives a measurable consequence of sharing one unresolved launch region: two backward tracers select different sides with probability \(2/5\), increasing to \(1/2\) when each resamples the launch. For incompressible flow we resolve the known Lagrangian fluctuation--dissipation relation into upstream velocity, pressure and applied forces. A reciprocal contact can supply the entire dissipated velocity component in a forced example with prescribed planar mixing. The fully three-dimensional runs test the decomposition at finite viscosity. The generation of a dissipation anomaly by their regional force remains open.
 \end{abstract}
 
 \section{Introduction}
@@ -531,6 +532,89 @@ Percentile sets need an amplitude control near the exact shear. For seed 94, the
 \label{fig:onset}
 \end{figure}
 
+\section{What two histories at one endpoint can measure}
+\label{sec:pair-records}
+
+A measured position can hide several compatible regional histories. A pair experiment must specify which part of the unresolved preparation is shared. Equation~\eqref{eq:history-observation} by itself assigns neither the probabilities of those histories nor the mechanical work they carry.
+
+\subsection{Two ways to sample a Burgers shock}
+Consider the stationary viscous shock \(u^\nu(x)=-A\tanh(Ax/(2\nu))\), \(A>0\), on the real line. A backward tracer with diffusivity equal to \(\nu\) has drift \(-u^\nu\). Its probability of eventual escape to the right is \(p(x)=(1+\exp(-Ax/\nu))^{-1}\). This follows by solving \(\nu p''-u^\nu p'=0\) with boundary values zero and one at the two infinities. Backward branching at Burgers shocks and its dependence on the launch convention were established by Eyink and Drivas \cite{burgershistory}.
+
+Draw a launch position from the quadratic-entropy loss \(\nu|u_x^\nu|^2dx\), normalized by its integral \(2A^3/3\). Since \(u^\nu=A(1-2p)\) and \(p'=Ap(1-p)/\nu\), this sampling gives \(6p(1-p)\,dp\) on \([0,1]\) at every viscosity. Two tracers with conditionally independent noises at the \emph{same} sampled position therefore have
+\[
+ \Pr(\text{different escape sides})=\int_0^1 2p(1-p)\,6p(1-p)\,dp=\frac25 .
+\]
+If each tracer independently redraws its position from the loss layer, its marginal escape probability is \(1/2\) and the disagreement is \(1/2\). Both positions converge in probability to the measured shock. The difference \(1/10=2\operatorname{Var}(p)\) records precisely which information the pair shared. The label is the eventual escape side. A finite-time sign test at positive viscosity measures a different event. The usual shock on the real line realizes both protocols.
+
+\subsection{Pressure and signed contact impulses in three dimensions}
+Fix a smooth periodic incompressible solution over \([0,T]\) at viscosity \(\nu>0\), with normalized volume, deterministic forcing \(f=f_b+f_c\), and pressure per unit mass \(P\). In lag time \(s\), start from \(Y_0=x\) and solve \(dY_s=-u(Y_s,T-s)\,ds+\sqrt{2\nu}\,dW_s\). For one trajectory set
+\[
+ Z=u(Y_T,0)+\int_0^T (f_b+f_c-\nabla P)(Y_s,T-s)\,ds .
+\]
+For two independent noises at a common endpoint, write \(\Delta Z=Z_1-Z_2\); brackets average over the uniform endpoint. The velocity form of the Lagrangian fluctuation--dissipation relation of Drivas and Eyink \cite{drivaseyink}, with an applied body force, gives
+\begin{equation}
+ D_\nu(T):=\nu\!\int_0^T\!\langle|\nabla u|^2\rangle\,dt
+ =\tfrac14\langle{\mathbb E}_x|\Delta Z|^2\rangle .
+ \label{eq:pair-dissipation}
+\end{equation}
+Indeed \(u(Y_s,T-s)\) plus the accumulated force minus pressure gradient is a martingale with differential \(\sqrt{2\nu}\nabla u\,dW_s\). Its isometry, conditional independence and preservation of uniform volume give the factor \(1/4\). For a random common driving environment the trajectory calculation conditions on that environment. Fixing a solenoidal applied-force convention also fixes the pressure split. Adding a gradient to the applied force and the same potential to the pressure leaves the combined record invariant.
+
+Split \(Z\) into its four vector contributions \(Z_j\) and define \(G_{jk}=\langle{\mathbb E}_x[\Delta Z_j\cdot\Delta Z_k]\rangle/4\). The matrix is positive semidefinite and \(D_\nu=\sum_{jk}G_{jk}\). Individual cross terms are signed. To evaluate them without tracer sampling, let \(m_j\) solve the advection--diffusion equation with the same \(u,\nu\), its corresponding source and zero initial data, except that the upstream field starts at \(u(\cdot,0)\) with zero source. Then \(\sum_jm_j=u\), and polarization of the martingale isometry gives
+\[
+ G_{jk}=\nu\int_0^T\langle\nabla m_j:\nabla m_k\rangle\,dt .
+\]
+One sufficient finite-window condition can be tested on a unit vector \(e\). If \(|e\cdot\Delta Z_c|\ge d\) and the magnitude of the projected sum of the other three differences is at most \(r<d\) on an event of joint probability at least \(\eta\), then \(D_\nu(T)\ge\eta(d-r)^2/4\). Uniform positive \(\eta\) and \(d-r\) would give a dissipation anomaly. The contact law fixes the integrand in \(Z_c\). An allowed signed mode alone does not supply that probability or rule out compensation by pressure. In particular dissipation-scale pressure gradients can become singular as \(\nu\) falls \cite{drivaseyink}.
+
+An exactly decaying ABC field provides a pressure check. For \(u=e^{-\nu t}b\), with \(b=(\sin z+\cos y,\sin x+\cos z,\sin y+\cos x)\), we have \(f=0\), \(P=-|u|^2/2\), and \(D_\nu=\tfrac32(1-e^{-2\nu T})\). At \(\nu=0.1,\ T=0.5\), the exact loss is \(0.142744\). With 32,768 independent endpoint pairs and 64 time steps, Eq.~\eqref{eq:pair-dissipation} yields \(0.142258\pm0.000758\) (one Monte Carlo standard error). Omitting pressure on the identical paths gives \(0.147924\pm0.000839\), a paired shift of \(0.005666\pm0.000333\). This smooth solution has vanishing loss at fixed \(T\) as \(\nu\to0\).
+
+For a fully three-dimensional check we continued the two periodic checkpoints of the driven-ring experiment over \(T=0.8\), holding the initial field fixed in each viscosity series and using the same force profiles. The entries below use \(48^3\), \(\Delta t=0.04\), and the even sector. Each triple lists decreasing viscosities \(0.025,\ 0.0125,\ 0.00625\).
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Checkpoint & Total \(D_\nu\) & Pressure \(G_{PP}\) & Contact \(10^5G_{cc}\)\\
+\midrule
+First & \(0.2173,\ 0.1349,\ 0.07810\) & \(0.1035,\ 0.08554,\ 0.05955\) & \(2.674,\ 1.439,\ 0.7574\)\\
+Seed 94 & \(0.1711,\ 0.1049,\ 0.06005\) & \(0.06593,\ 0.05342,\ 0.03684\) & \(3.125,\ 1.677,\ 0.8796\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+At the smallest viscosity the \(64^3,\ \Delta t=0.02\) totals were \(0.07822,\ 0.06009\), respectively. Across both checkpoints and all three viscosities the finite odd comparison lowered \(G_{cc}\) by about \(44\%\) relative to the even comparison. The pressure--contact covariance was negative in every active run. The contact diagonal describes the variance of one source record. Its ratio to total loss has no interpretation as a fraction of heat supplied by the reservoir. All three tabulated quantities decrease over each sequence. A fixed-window positive lower limit for the original contact is unestablished.
+
+There is a local prediction for these continuations. For the normalized constant ring profile \(c\), put \(s=g(\rho-gU(0))\) and \(\delta=\langle c,(L_{-}-L_{+})c\rangle_r\). After the zero-carrier reset the applied coefficient is \(F(t)=st+O(t^2)\) in both finite sectors. The even-minus-odd difference is \(\lambda s\delta t^2/2+O(t^3)\), from the regional relaxation. Integrating the source equation gives \(m_c=st^2 b/2+O(t^3)\) and a difference \(\lambda s\delta t^3 b/6+O(t^4)\). Thus at each fixed positive viscosity and smooth start,
+\[
+ G_{cc}=\nu\|\nabla b\|_2^2s^2T^5/20+O_\nu(T^6),\qquad
+ G_{cc,+}-G_{cc,-}=\nu\|\nabla b\|_2^2\lambda s^2\delta T^6/36+O_\nu(T^7).
+\]
+In the pressure--contact entry the possible \(T^4\) coefficient is proportional to \(\langle\nabla(-\nabla P(0)):\nabla b\rangle=0\), by periodicity and \(\nabla\cdot b=0\). At later times the two source components evolve under common advection and their cross term can be nonzero. These expansions concern short time at fixed mesh or a smooth continuum solution. Uniformity in the inviscid limit requires a separate estimate.
+
+\subsection{A contact whose impulse can be recovered after mixing}
+Two distinct time limits clarify what a contact can produce. In the smooth stationary shear model of Section~\ref{sec:contact}, two tracers released from a common endpoint remain close over any fixed backward lag as \(\nu\to0\). Indeed the drift projected onto \(x,y\) is Lipschitz, so their mean-square separation there is \(O_T(\nu)\). The contact uses Lipschitz sine and cosine profiles in \(x\), and the stationary bath amplitudes have bounded second moments and are independent of the tracer noises in those coordinates. The mean-square difference of their integrated contact forces over this fixed lag is therefore \(O_T(\nu)\). A stationary energy input can still be recorded through the upstream velocities accumulated over earlier times. Increasing the observation lag with decreasing \(\nu\) asks a different physical question.
+
+For the stationary complex shear port, write \(Q_\nu(t)={\mathbb E}J^2/(4t)\), where \(J\) is the vertical force-impulse difference between two tracers in the \emph{same} bath realization. Set \(g=\alpha=T_{\rm bath}=1\) for the numerical values. At fixed lag \(t=1\), \(Q_\nu\) decreases from \(0.0041972\) to \(0.000004354\) as \(\nu\) decreases from \(10^{-2}\) to \(10^{-5}\), while the stationary total power decreases from \(0.32725\) to \(0.28957\). At \(t=2\nu^{-1/3}\), \(Q_\nu\) at \(\nu=10^{-2},10^{-3},10^{-4},10^{-5}\) is \(0.17555,\ 0.13794,\ 0.12455,\ 0.11985\). These numbers come from the stationary covariance and the finite-lag propagator, with Fourier-cutoff comparisons.
+
+The scaling is explained by Brownian motion across the shear, which produces a difference in streamwise phase of order \(\sqrt{\nu}\,t^{3/2}\) away from critical streamlines. More precisely, let \(S_\nu\) be the complex carrier spectrum in Section~\ref{sec:contact}. Under the local uniform spectral limit \(S_\nu(\omega)\to S_0(\omega)\) for \(|\omega|<1\), with \(R_0(i\omega)=(1-\omega^2)^{-1/2}\) substituted into that spectrum, the corresponding limit at \(t=L\nu^{-1/3}\) is
+\[
+ \Phi(L)=\frac{g^2}{2}\left\langle S_0(\sin y)
+ \left[1-\int_0^1 e^{-2L^3r^3\cos^2 y/3}\,dr\right]\right\rangle_y .
+\]
+To see how the spectral assumption enters, rescale lag by \(\nu^{1/3}\). After removing the common oscillation at frequency \(\sin y\), each tracer phase converges on bounded rescaled intervals to \(-\sqrt2\cos y\int_0^r B_s\,ds\) with an independent standard Brownian motion \(B\). Taylor's quadratic remainder vanishes there. The two phase envelopes converge in \(L^2[0,L]\); Plancherel, the bound \(S_\nu\le4T_{\rm bath}/\alpha\) and the assumed interior limit permit passage under the spectral integral. The two critical streamlines have zero volume. The variance of the integrated Brownian motion is \(r^3/3\), giving the displayed exponential. Thus the reduced model predicts \(\Phi(2)=0.11643\) and \(\Phi(4)=0.19947\). The limiting conditional Gaussian mixture at \(L=2\) gave \(\Pr(|J|>\sqrt t)\simeq0.12645\pm0.00065\) by sampling 60,000 independent endpoint and phase pairs (one standard error). This tests an open impulse threshold on a growing observation window. A stationary ensemble has supplied the prehistory.
+
+There is also a finite-window positive example in which an earlier regional force supplies exactly the velocity component that later dissipates. Use the product of the planar periodic domain in \cite{hessrowan} with a circle, let \(z\) be the ignorable coordinate, and normalize volume to one. During preparation on \([-\tau,0]\), take a vertical unit-rms Fourier profile \(b(x_h)=\sqrt2\cos(k\cdot x_h)\), no horizontal motion and \(u_z=q_\nu b\). A time gate \(h(t)\ge0\) multiplies \emph{both} sides of the reciprocal coupling. With a hard even sign and zero initial amplitudes the equations are
+\[
+ \dot q_\nu=-\nu |k|^2q_\nu+h a,\qquad
+ \dot a=\rho-\gamma a-hq_\nu .
+\]
+The work \(h a q_\nu\) cancels between the two energy balances. Choose \(\rho,\gamma>0\) and a smooth gate positive inside a sufficiently short preparation. Then \(q_\nu(0)\to q_*>0\) by continuous dependence at \(\nu=0\): initially \(\dot a=\rho>0\), and \(q_*\) is the integral of \(ha\). The hard odd projection kills the drive and both amplitudes remain zero. At time zero close the gate. Continue both systems on \([0,1]\) with the same prescribed horizontal stirring field \(w_\nu(x_h,t)\). The vertical velocity solves a passive advection--diffusion equation, \(\partial_zP=0\), and an applied horizontal force realizes the prescribed smooth \(w_\nu\) in the three-component Navier--Stokes equation.
+
+Take the total dissipator \(w\) of Hess-Childs and Rowan \cite{hessrowan}, which sends any given bounded, mean-zero initial scalar to zero in terminal \(L^2\) as \(\nu\to0\). Choose smooth solenoidal \(w_\nu\), zero near the start, with \(\|w_\nu-w\|_{L^2_{t,x}}=o(\sqrt\nu)\). Testing the difference of the two scalar equations and using the maximum principle bounds the terminal \(L^2\) difference by \(\|b\|_\infty\|w_\nu-w\|_{L^2_{t,x}}/\sqrt{\nu}\). The scalar energy identity now gives
+\[
+ \lim_{\nu\to0}\nu\int_{-\tau}^{1}\|\nabla u_z\|_2^2\,dt
+ =q_*^2/2\ \text{(even)},\qquad 0\ \text{(hard odd)} .
+\]
+The preparation costs \(O(\nu)\) viscous loss. Since the initial vertical velocity and vertical pressure gradient vanish, the entire vertical record in Eq.~\eqref{eq:pair-dissipation} is the regional force integral from the preparation. Its pair mean-square difference tends to \(2q_*^2\) in the even sector. With the same preparation followed by zero stirring the loss tends to zero. The sign thus governs loading and the prescribed stirrer governs its subsequent dissipation.
+
+Anomalous loss in forced three-component flows with a planar advector has earlier constructions \cite{bruedel,cheskidov}. The example above couples this mechanism to a specified reciprocal preparation, with a changed port orientation, time gate, periodic cell and manufactured horizontal force. The latter can depend strongly on viscosity. Pressure drops out of the measured component by symmetry. The example gives neither a pressure-driven mechanism in fully three-dimensional turbulence nor a derivation of the stirrer from the regional gluing. Equalizing the prepared vertical energy would remove the even-sector advantage in subsequent mixing. A Hausdorff signed-network model with the same force and comparison realizes the same statistics.
+
 \section{Discussion and outlook}
 \label{sec:outlook}
 
@@ -554,13 +638,15 @@ For a second-order stationary regional scalar on \(\mathbb R^d\) with absolutely
 \]
 Thus the mean concentrates as the averaging volume grows. Spatial continuity of an effective field requires separate regularity assumptions. A loop comparison can in principle persist if a physically coupled carrier retains its transport phase. The origin of the continuum and the proposed hierarchy of changes in physical topology remain open.
 
+The three-dimensional history calculation poses a sharper question for the regional hypothesis. Can its reciprocal law generate, on a fixed time interval and for a forcing family controlled independently of viscosity, two impulses that remain different after the contributions of pressure and upstream velocity are included? The shear lag and the separately stirred preparation give distinct positive comparisons. The original ring runs constrain the size and sign of the terms a proposed mechanism would have to explain. The present derivations concern viscous dissipation persisting as viscosity vanishes. Identifying an energy defect of a limiting Euler solution also requires control of the limiting velocities and force work \cite{cheskidov}. The shared-launch calculation and the regional short-time coefficients are model-specific deductions. Publication priority for the combined construction remains unverified.
+
 \paragraph{Data and reproducibility.}
 The \href{https://github.com/seryoga1991/hidden-geometry-fluid-exchange}{public source repository} contains solver scripts, recorded diagnostics, sign-graph checks, and the manuscript source with vector plots. The ideal and steady comparisons use the same measured geometry as their matched perturbations. The pipe profiles and restart fields are publicly archived by the original providers \cite{pipedata,openpipe5300,openpipe1900}. The regional lift, coupled tests, and reanalysis in this manuscript are separate from the original pipe simulations.
 
 \paragraph{Licenses.}
 The manuscript is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. The accompanying original numerical code is licensed under the \href{https://opensource.org/license/mit}{MIT License}. Third-party data retain their original attribution and terms.
 
-\begin{thebibliography}{16}
+\begin{thebibliography}{19}
 \bibitem{goubault} J. Goubault-Larrecq, \emph{Non-Hausdorff Topology and Domain Theory}, Cambridge University Press (2013).
 \href{https://www.cambridge.org/core/books/nonhausdorff-topology-and-domain-theory/47A93B1951D60717E2E71030CB0A4441}{Publisher page}.
 \bibitem{arnoldkhesin} V. I. Arnold and B. A. Khesin, \emph{Topological Methods in Hydrodynamics}, 2nd ed., Springer (2021).
@@ -589,6 +675,16 @@ The manuscript is licensed under \href{https://creativecommons.org/licenses/by/4
 \href{https://www.openpipeflow.org/index.php?title=File:Re5300.Retau180.5D.tgz}{Data archive}.
 \bibitem{openpipe1900} A. P. Willis, Openpipeflow localized-puff restart, \(Re_b=1900\).
 \href{https://www.openpipeflow.org/index.php?title=File:Re1900a0.0625.tgz}{Data archive}.
+\bibitem{burgershistory} G. L. Eyink and T. D. Drivas, Spontaneous stochasticity and anomalous dissipation for Burgers equation, \emph{J. Stat. Phys.} \textbf{158}, 386--432 (2015).
+\href{https://arxiv.org/abs/1401.5541}{Author manuscript}.
+\bibitem{drivaseyink} T. D. Drivas and G. L. Eyink, A Lagrangian fluctuation--dissipation relation for scalar turbulence, Part I. Flows with no bounding walls, \emph{J. Fluid Mech.} \textbf{829}, 153--189 (2017), especially Section~5.
+\href{https://doi.org/10.1017/jfm.2017.567}{DOI}.
+\bibitem{bruedel} E. Bru\`e and C. De Lellis, Anomalous dissipation for the forced 3D Navier--Stokes equations, \emph{Commun. Math. Phys.} (2023).
+\href{https://doi.org/10.1007/s00220-022-04626-0}{DOI}.
+\bibitem{cheskidov} A. Cheskidov, Dissipation anomaly and anomalous dissipation in incompressible fluid flows, arXiv:2311.04182 (2023, revised 2024).
+\href{https://arxiv.org/abs/2311.04182}{Author manuscript}.
+\bibitem{hessrowan} E. Hess-Childs and K. Rowan, A universal total anomalous dissipator, \emph{Commun. Math. Phys.} \textbf{407}, 257 (2026).
+\href{https://doi.org/10.1007/s00220-026-05771-6}{DOI}.
 \end{thebibliography}
 \appendix
 \small
@@ -639,4 +735,13 @@ Onset & Compare paired threshold shifts and the same-grid linearized crossing be
 \end{center}
 
 The reference directory stores both means and time-resolved records for the two feedback seeds and the onset topology. The code keeps the ambient winding rank and the parity test as separate fields. A cycle that crosses the seam in the displayed coordinates can be contractible, and a component can contain cycles of even winding that do not obstruct an odd comparison. This distinction is checked on synthetic masks before applying it to velocity data.
+\subsection{Reproducing the endpoint and force calculations}
+
+From the repository root, run the scripts in \texttt{numerical/history\_records/} using the numerical environment above. \texttt{shock\_pairs.py} checks the shared and independent launch probabilities. \texttt{hopf\_cole.py} gives the complementary time-dependent Burgers calculation from smooth periodic initial data. \texttt{abc\_pair.py} uses a common random seed across resolutions, reusing the same Brownian increments for the pressure-omission control. \texttt{shear\_crossover.py} builds the stationary linear covariance and propagates the force and upstream records over each indicated lag. The checkpoints and ring implementation used by \texttt{impulse\_covariance.py} are included with the periodic simulations.
+
+\begin{verbatim}
+python numerical/history_records/impulse_covariance.py --seed coarse --nu .025
+python numerical/history_records/impulse_covariance.py --help
+\end{verbatim}
+To reproduce the three-dimensional table, use the two seed labels \texttt{coarse} and \texttt{seed94}, the three listed viscosities, \texttt{--n 48 --dt .04 --end .8}, and the even sector. Select \texttt{--sectors even odd none} for the sign and disconnected controls. Refine the smallest viscosity to \texttt{--n 64 --dt .02} with the same initial Fourier coefficients. The second-moment balance checks every entry of the covariance matrix independently of its gradient integral. The total is also compared to the change in kinetic energy plus realized force work. Reference outputs are supplied in \texttt{reference/history\_records/}. The prescribed total-dissipator example is an analytical application of an existence theorem; the simulation results in Section~\ref{sec:pair-records} use the stated smooth shear and periodic flows.
 \end{document}
