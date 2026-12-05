@@ -8,7 +8,7 @@ A region-first lift separates measured volume and history averages from the comp
 
 The manuscript follows pairs of tracer histories ending at one observed position and tests which distinctions survive when the energy supply is matched. In two three-dimensional restarts, equalizing both fluid work inputs reverses the ordering of contact-impulse variance between seam signs. The measured cutoff-eight flux differences are below 0.005% over the tested window. An exact control shows that the odd carrier can reproduce the full applied-force history at a greater reservoir cost. Establishing persistent contact-induced dissipation in fully three-dimensional flow remains open.
 
-[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [All archived versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
+[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo v0.3.0](https://doi.org/10.5281/zenodo.24873185) · [All archived versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
 
 ## Reproduce the results
 
