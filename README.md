@@ -8,7 +8,7 @@ A region-first lift separates measured volume and history averages from the comp
 
 The new section follows pairs of tracer histories ending at one observed position. It derives a shared-launch measurement at a Burgers shock, resolves the time needed to see contact work in a stationary shear, and measures the signed pressure and force contributions in two three-dimensional restarts. The fully three-dimensional runs show a finite-viscosity gluing effect. Establishing persistent contact-induced dissipation in that setting remains open.
 
-[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo archive, all versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
+[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.24872282) · [All archived versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
 
 ## Reproduce the results
 
