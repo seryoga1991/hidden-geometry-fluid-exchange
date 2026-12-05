@@ -1,14 +1,14 @@
 # The Hidden Geometry of Fluid Exchange
 
-**Sergej Trenkenschu** · Working manuscript v0.2.0, 5 December 2026
+**Sergej Trenkenschu** · Working manuscript v0.3.0, 5 December 2026
 
 A regional lift tested in three-dimensional flows and circular pipes
 
 A region-first lift separates measured volume and history averages from the comparisons carried by overlaps. Signed loop matching constrains coherent exchange. Matched three-dimensional flow simulations and public circular-pipe data test how that constraint relates to force, work and kinetic-energy transfer.
 
-The new section follows pairs of tracer histories ending at one observed position. It derives a shared-launch measurement at a Burgers shock, resolves the time needed to see contact work in a stationary shear, and measures the signed pressure and force contributions in two three-dimensional restarts. The fully three-dimensional runs show a finite-viscosity gluing effect. Establishing persistent contact-induced dissipation in that setting remains open.
+The manuscript follows pairs of tracer histories ending at one observed position and tests which distinctions survive when the energy supply is matched. In two three-dimensional restarts, equalizing both fluid work inputs reverses the ordering of contact-impulse variance between seam signs. The measured cutoff-eight flux differences are below 0.005% over the tested window. An exact control shows that the odd carrier can reproduce the full applied-force history at a greater reservoir cost. Establishing persistent contact-induced dissipation in fully three-dimensional flow remains open.
 
-[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo v0.2.0](https://doi.org/10.5281/zenodo.24872282) · [All archived versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
+[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [All archived versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
 
 ## Reproduce the results
 
@@ -23,6 +23,10 @@ The other groups are audit2d, periodic, pipe, feedback, and onset. The feedback 
 The reference directory contains machine-readable outputs for comparison. Chaotic trajectories can decorrelate after small numerical differences. Use the energy budgets, finite-window statistics and refinement checks for comparison.
 
 The paired-history experiments use the same periodic checkpoints. Their [reproduction instructions](numerical/history_records/README.md) and [reference results](reference/history_records/) cover the shock, the exactly decaying ABC flow, the stationary shear and the signed contact in the coupled three-dimensional solver.
+
+The matched-work controls have their own [reproduction instructions](numerical/work_match/README.md) and [numerical results](reference/work_match/).
+
+Section 2 distinguishes closed origins with inseparable neighborhoods from ordered evidence records with upper opens. Section 10 gives a two-force example in which the same instantaneous power produces different forward flux. Its applied rotations are specified transport data.
 
 ## Cite and reuse
 

@@ -5,7 +5,7 @@ title: "The Hidden Geometry of Fluid Exchange — Reproduction code"
 authors:
   - family-names: Trenkenschu
     given-names: Sergej
-version: 0.2.0
+version: 0.3.0
 date-released: 2026-12-05
 license: MIT
 repository-code: "https://github.com/seryoga1991/hidden-geometry-fluid-exchange"
@@ -16,5 +16,5 @@ preferred-citation:
     - family-names: Trenkenschu
       given-names: Sergej
   year: 2026
-  doi: "10.5281/zenodo.24872282"
-  url: "https://doi.org/10.5281/zenodo.24872282"
+  doi: "10.5281/zenodo.24800765"
+  url: "https://github.com/seryoga1991/hidden-geometry-fluid-exchange/releases/tag/v0.3.0"
