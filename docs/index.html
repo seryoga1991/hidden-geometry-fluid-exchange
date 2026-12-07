@@ -8,7 +8,6 @@
 <meta name="citation_title" content="The Hidden Geometry of Fluid Exchange">
 <meta name="citation_author" content="Trenkenschu, Sergej">
 <meta name="citation_publication_date" content="2026/12/03">
-<meta name="citation_doi" content="10.5281/zenodo.24873185">
 <meta name="citation_pdf_url" content="https://seryoga1991.github.io/hidden-geometry-fluid-exchange/paper.pdf">
 <link rel="canonical" href="https://seryoga1991.github.io/hidden-geometry-fluid-exchange/">
 <style>
@@ -25,7 +24,7 @@ nav {display:flex;flex-wrap:wrap;gap:.45rem 1.5rem}
 <body><main>
 <h1>The Hidden Geometry of Fluid Exchange</h1>
 <p class="subtitle">A regional lift tested in three-dimensional flows and circular pipes</p>
-<p class="byline">Sergej Trenkenschu · Working manuscript v0.3.0 · Revised 5 December 2026 · First published 3 December 2026</p>
+<p class="byline">Sergej Trenkenschu · Working manuscript v0.3.1 · Revised 7 December 2026 · First published 3 December 2026</p>
 <nav aria-label="Paper and reproducibility">
 <a href="paper.pdf">Paper PDF</a>
 <a href="https://doi.org/10.5281/zenodo.24873185">Zenodo archive (v0.3.0)</a>
@@ -35,7 +34,8 @@ nav {display:flex;flex-wrap:wrap;gap:.45rem 1.5rem}
 <p>We formulate a fluid lift in which regions and their overlaps carry data that can be invisible under ordinary measurements. A doubled contact has multiple microscopic limits over one measured limit, and signed matching around a loop can obstruct a coherent force carrier. We derive a reciprocal force law with memory, an exact wall-shape constraint, and controls distinguishing signed energy transfer from observed winding. In forced three-dimensional Kolmogorov flow the same disturbance gives mean forward flux at cutoff eight of 0.02398 and 0.02281 on 48<sup>3</sup> and 64<sup>3</sup> grids. The matched steady shear has zero transfer. A longer Arnold–Beltrami–Childress calculation shows positive late separation rates and forward flux in all 111 sampled frames. In a public pipe snapshot a near-wall shell can miss an axial connection in the volume. A velocity transformation preserves the excursion topology and wall drag while reversing the axial flux. In the coupled periodic runs an even loop sign delivers eight to nine times the carrier work of the finite odd sign under the same prescribed drive amplitude. These results identify a topological constraint on coherent exchange and quantify its effect in the specified fluid model.</p>
 <h2>Paired histories and matched energy supply</h2>
 <p>Version 0.2.0 follows two backward histories ending at one measured position. At a Burgers shock their side-disagreement probability is 40% for a shared launch and 50% for independently redrawn launches. In stationary shear the regional force becomes visible on an observation time that grows as viscosity falls. In coupled three-dimensional restarts the gluing sign changes the contact impulse, pressure partly offsets it, and the total loss decreases across the three tested viscosities. A separate controlled mixing construction proves finite-window loss for a prepared vertical mode.</p>
-<p>Version 0.3.0 tests equal delivered work in two three-dimensional flows. Matching both work inputs reverses which seam gives the larger contact-impulse variance. The cutoff-eight flux changes by less than 0.005% over the tested window. A finite spectral gap gives a lower bound on the extra reservoir work needed to reproduce exactly the same fluid force through the odd seam.</p>
+<p>Version 0.3.0 tests equal delivered work in two three-dimensional flows. Matching both work inputs reverses which seam gives the larger contact-impulse variance. The cutoff-eight flux changes by less than 0.005% over the tested window. At identical applied-force histories, the odd carrier requires additional reservoir work without changing the fluid response.</p>
+<p>Version 0.3.1 sharpens that lower bound by fixing the measured carrier projection. In eight archived replays it accounts for about 95% of the observed extra reservoir work, versus 79% for the spectral-gap bound. This is a result about the carrier at matched force, not a change in advective flux.</p>
 <p>Section 2 explains how closed origins and open evidence records constrain a continuous force readout. An additional smooth three-dimensional test shows how two force directions can send different amounts of energy across a scale cut while maintaining the same total instantaneous power.</p>
 <h2>Data and reproduction</h2>
 <p>The paper's appendix explains the numerical method. The repository contains the scripts, two periodic-flow checkpoints, and machine-readable reference results. The pipe computations cite and verify the original public archives.</p>

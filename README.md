@@ -1,12 +1,12 @@
 # The Hidden Geometry of Fluid Exchange
 
-**Sergej Trenkenschu** · Working manuscript v0.3.0, 5 December 2026
+**Sergej Trenkenschu** · Working manuscript v0.3.1, 7 December 2026
 
 A regional lift tested in three-dimensional flows and circular pipes
 
 A region-first lift separates measured volume and history averages from the comparisons carried by overlaps. Signed loop matching constrains coherent exchange. Matched three-dimensional flow simulations and public circular-pipe data test how that constraint relates to force, work and kinetic-energy transfer.
 
-The manuscript follows pairs of tracer histories ending at one observed position and tests which distinctions survive when the energy supply is matched. In two three-dimensional restarts, equalizing both fluid work inputs reverses the ordering of contact-impulse variance between seam signs. The measured cutoff-eight flux differences are below 0.005% over the tested window. An exact control shows that the odd carrier can reproduce the full applied-force history at a greater reservoir cost. Establishing persistent contact-induced dissipation in fully three-dimensional flow remains open.
+The manuscript follows pairs of tracer histories ending at one observed position and tests which distinctions survive when the energy supply is matched. In two three-dimensional restarts, equalizing both fluid work inputs reverses the ordering of contact-impulse variance between seam signs. The measured cutoff-eight flux differences are below 0.005% over the tested window. At identical applied-force histories the odd carrier requires more reservoir work without changing the fluid response. A lower bound using the fixed carrier projection accounts for about 95% of that extra work across eight archived replays, compared with 79% for the spectral-gap bound. Establishing persistent contact-induced dissipation in fully three-dimensional flow remains open.
 
 [Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo v0.3.0](https://doi.org/10.5281/zenodo.24873185) · [All archived versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
 
