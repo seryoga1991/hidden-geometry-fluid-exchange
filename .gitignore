@@ -3,3 +3,10 @@ __pycache__/
 *.tgz
 *.q.gz
 .DS_Store
+/tmp/
+/numerical/regional/cores/build/
+/numerical/regional/cores/loop_data/
+/numerical/regional/signals/data/
+/numerical/regional/flow/data/
+/numerical/regional/*.log
+/numerical/regional/*.tex

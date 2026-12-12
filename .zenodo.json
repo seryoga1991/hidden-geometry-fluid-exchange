@@ -1,6 +1,6 @@
 {
   "title": "The Hidden Geometry of Fluid Exchange",
-  "description": "<p>A regional lift tested in three-dimensional flows and circular pipes.</p><p>Signed comparisons constrain which fluid forces can be transmitted. Paired backward histories distinguish shock-release protocols and resolve the contribution of pressure and contact forces. Matching ordinary and contact work in two three-dimensional restarts reverses the ordering of contact-impulse variance between seams, while cutoff-eight flux differences remain below 0.005% over the tested window. When a single applied-force history is reproduced exactly, the finite odd carrier has a strictly greater reservoir cost. An anomalous dissipation mechanism for the fully three-dimensional contact remains open.</p><p>Includes the CC BY 4.0 working manuscript and its MIT-licensed original reproduction code. Third-party data retain their cited terms.</p>",
+  "description": "<p>What can two material histories with the same measured mass and energy input tell us about turbulent transfer? We study a regional description in which orientations are compared on overlaps and observables are averaged over volume or histories. In periodic flows and public pipe data, winding and drag alone do not determine the direction of nonlinear transfer. We construct a mobile element with two contacts and prove that reversing the side after a circuit strictly changes its relaxation at every positive time when the contacts have different strengths. Accessible mass and instantaneous drag agree. In ten paired three-dimensional flows at equal external power, the untwisted elements increase mean integrated transfer across wavenumber six by 1.20% from rest and 0.355% from co-motion over the specified window. Used passively, the same comparison yields a positive lag weight. Adding an integral over response speeds to an endpoint term recovers viscous loss on stochastic characteristics of diffusivity equal to the viscosity. A pressure calculation predicts a 3.53% sampling excess against 3.60% measured in the ten flows. Tests on water-tank trajectories show how processing can shift a response peak. A laminar counterexample with divergent forcing shows that every fixed response speed can miss a loss concentrated at zero lag. The observations establish a finite-time response within the model. For this model, the selection of a microscopic law and persistent dissipation under common regular forcing remain open.</p><p>Includes the CC BY 4.0 working manuscript and its MIT-licensed original reproduction code. Third-party data retain their cited terms.</p>",
   "upload_type": "publication",
   "publication_type": "preprint",
   "creators": [
@@ -17,6 +17,8 @@
     "energy transfer",
     "signed gluing",
     "anomalous dissipation",
-    "stochastic Lagrangian trajectories"
+    "stochastic Lagrangian trajectories",
+    "material memory",
+    "Lagrangian velocity increments"
   ]
 }
