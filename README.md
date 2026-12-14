@@ -1,10 +1,10 @@
 # The Hidden Geometry of Fluid Exchange
 
-**Sergej Trenkenschu** · Working manuscript v0.4.0, 12 December 2026
+**Sergej Trenkenschu** · Working manuscript v0.4.1, 14 December 2026
 
 A regional lift tested in three-dimensional flows and circular pipes
 
-A material element can have the same accessible mass, drag and applied power in two experiments while its internal connections differ. We prove that reversing sides around one circuit changes the relaxation curve at every positive time when the two contacts have unequal strengths. Equal contacts give an exact null. Ten paired three-dimensional starts show a mean increase in integrated nonlinear transfer above wavenumber six of 1.20% from rest and 0.355% from co-motion for the untwisted layout over two time units.
+A material element can have the same accessible mass, drag and applied power in two experiments while its internal connections differ. We prove that reversing sides around one circuit changes the relaxation curve at every positive time when the two contacts have unequal strengths. Equal contacts give an exact null. Ten paired three-dimensional starts show a mean increase in integrated nonlinear transfer above wavenumber six of 1.20% from rest and 0.355% from co-motion for the untwisted layout over two time units. Despite greater fluid viscous loss, the untwisted layout dissipates less energy in the fluid and material combined in all 20 pairs: the mean paired reduction is 0.509% from rest and 0.996% from co-motion.
 
 The same comparison can be used as a passive measurement. A response equation relates an integral over relaxation speeds to viscous loss on specified stochastic trajectories. The independently calculated pressure and forcing correction predicts a 3.53% sampling excess against 3.60% observed. The measured spatial loss fell in both short viscosity sweeps. Persistent anomalous dissipation and the physical necessity of a non-Hausdorff representation remain open.
 
