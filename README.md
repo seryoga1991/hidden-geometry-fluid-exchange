@@ -8,7 +8,7 @@ A material element can have the same accessible mass, drag and applied power in 
 
 The same comparison can be used as a passive measurement. A response equation relates an integral over relaxation speeds to viscous loss on specified stochastic trajectories. The independently calculated pressure and forcing correction predicts a 3.53% sampling excess against 3.60% observed. The measured spatial loss fell in both short viscosity sweeps. Persistent anomalous dissipation and the physical necessity of a non-Hausdorff representation remain open.
 
-[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo v0.3.0](https://doi.org/10.5281/zenodo.24873185) · [All archived versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
+[Paper page](https://seryoga1991.github.io/hidden-geometry-fluid-exchange/) · [PDF](docs/paper.pdf) · [Zenodo v0.4.1](https://doi.org/10.5281/zenodo.25184502) · [All archived versions](https://doi.org/10.5281/zenodo.24800765) · [LaTeX source](paper.tex) · [Numerical code](numerical/) · [Reference outputs](reference/)
 
 ## Earlier comparisons
 
